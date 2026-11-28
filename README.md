@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 28 Nov 2026, 21.38 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 28 Nov 2026, 21.43 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Indah | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 20.50 | 12.190 |
-| Nayla | IDN Live | (^^) | 28 Nov 2026, 21.16 | 2.620 |
+| Nayla | IDN Live | (^^) | 28 Nov 2026, 21.16 | 3.274 |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Indah | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 20.50 | 51m | 12.595 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 28 Nov 2026, 20.50 | 32m | 6.478 | 0 | — | — | 0 |
 | Lulu | IDN Live | p | 28 Nov 2026, 17.18 | 32m | 2.251 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 16.28 | 61m | 3.044 | 0 | — | — | 0 |
@@ -92,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Indah | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 15.20 | 87m | 11.685 | 0 | — | — | 0 |
 | Gita | IDN Live | Gits | 27 Nov 2026, 14.56 | 34m | 4.915 | 0 | — | — | 0 |
 | Virgi | IDN Live | iya | 27 Nov 2026, 14.44 | 104m | 8.053 | 0 | — | — | 0 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 08.37 | 59m | 1.011 | 0 | — | — | 0 |
 
 ## Lisensi
 
