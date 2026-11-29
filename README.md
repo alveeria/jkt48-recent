@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 29 Nov 2026, 20.43 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 29 Nov 2026, 20.48 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/11/29 | 29 Nov 2026, 18.45 | 1.424 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 19.37 | 4.804 |
-| Eli | IDN Live | Letsgow | 29 Nov 2026, 20.43 | 2 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/11/29 | 29 Nov 2026, 18.45 | 1.461 |
+| Eli | IDN Live | Letsgow | 29 Nov 2026, 20.43 | 353 |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Raisha | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 19.37 | 66m | 4.804 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 19.34 | 2m | 123 | 0 | — | — | 0 |
 | Ribka | IDN Live | P | 29 Nov 2026, 19.30 | 64m | 5.829 | 0 | — | — | 0 |
 | Lulu | IDN Live | mlm | 29 Nov 2026, 19.08 | 31m | 2.188 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Rara | IDN Live | Haii | 27 Nov 2026, 17.33 | 68m | 3.100 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 17.25 | 38m | 4.301 | 0 | — | — | 0 |
 | Lyn | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 17.24 | 34m | 2.336 | 0 | — | — | 0 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 17.24 | 70m | 3.734 | 0 | — | — | 0 |
 
 ## Lisensi
 
