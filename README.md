@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 29 Nov 2026, 09.52 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 29 Nov 2026, 09.57 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lia | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 09.18 | 1.909 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lia | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 09.18 | 35m | 1.960 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 29 Nov 2026, 08.13 | 60m | 2.839 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 07.33 | 62m | 4.846 | 0 | — | — | 0 |
 | Nayla | IDN Live | (^^) | 28 Nov 2026, 21.16 | 69m | 5.383 | 0 | — | — | 0 |
@@ -91,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Daisy | IDN Live | Hi | 27 Nov 2026, 15.22 | 84m | 3.873 | 0 | — | — | 0 |
 | Michie | IDN Live | hello | 27 Nov 2026, 15.21 | 74m | 11.328 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 27 Nov 2026, 15.21 | 87m | 7.777 | 0 | — | — | 0 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 15.21 | 87m | 8.950 | 0 | — | — | 0 |
 
 ## Lisensi
 
