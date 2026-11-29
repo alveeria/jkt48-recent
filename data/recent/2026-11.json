@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3321",
+    "platform": "idn",
+    "member": {
+      "name": "Ribka",
+      "username": "jkt48_ribka",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/7c3e9142730d1eb21db56de1eaa161d2.webp?v=1778755827"
+    },
+    "title": "P",
+    "url": "https://www.idn.app/jkt48_ribka/live/p-261129193012",
+    "image": "https://cdn.idn.app/livestream/a472d38a27adfdb82923d9a6edcfd9bb.webp",
+    "started_at": "2026-11-29T12:30:16.000Z",
+    "last_seen_at": "2026-11-29T13:34:30.367Z",
+    "peak_viewers": 5829,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 42], [2, 153], [3, 225], [4, 293], [5, 372], [6, 464], [7, 553], [8, 590], [9, 684], [10, 790], [11, 909], [12, 1037], [13, 1371], [14, 1570], [15, 1723], [16, 1859], [17, 1976], [18, 2115], [19, 2221], [20, 2317], [21, 2415], [22, 2515], [23, 2609], [24, 2680], [25, 2730], [26, 2834], [27, 2918], [28, 2995], [29, 3065], [30, 3253], [31, 3345], [32, 3442], [33, 3520], [34, 3680], [35, 3790], [36, 3884], [37, 3972], [38, 4065], [39, 4145], [40, 4214], [41, 4253], [42, 4314], [43, 4375], [44, 4446], [45, 4514], [46, 4579], [47, 4656], [48, 4747], [49, 4833], [50, 4896], [51, 4962], [52, 5020], [53, 5098], [54, 5183], [55, 5256], [56, 5340], [57, 5370], [58, 5443], [59, 5507], [60, 5561], [61, 5627], [62, 5682], [63, 5727], [64, 5801]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/HgGOy8kyuLXB",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-11-29T13:34:30.367Z",
+    "duration_minutes": 64,
+    "last_viewers": 5829,
+    "unique_gifters": 0,
+    "source_id": "idn:p-261129193012"
+  },
+  {
     "id": "idn:alveeria-3319",
     "platform": "idn",
     "member": {
