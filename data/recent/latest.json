@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3330",
+    "platform": "idn",
+    "member": {
+      "name": "Aralie",
+      "username": "jkt48_aralie",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/71e9df185dcc84e99ddf1dc97cc37467.webp?v=1778755244"
+    },
+    "title": "absen dulu ",
+    "url": "https://www.idn.app/jkt48_aralie/live/absen-dulu-261130153915",
+    "image": "https://cdn.idn.app/livestream/756e5cf22ad2f0c590fa58144c95ffc2.webp",
+    "started_at": "2026-11-30T08:39:20.000Z",
+    "last_seen_at": "2026-11-30T09:40:15.580Z",
+    "peak_viewers": 8132,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 4], [1, 71], [2, 260], [3, 630], [4, 727], [5, 1088], [6, 1425], [7, 1821], [8, 2079], [9, 2262], [10, 2450], [11, 2642], [12, 2831], [13, 2926], [14, 3080], [15, 3223], [16, 3360], [17, 3501], [18, 3657], [19, 3782], [20, 3917], [21, 4064], [22, 4205], [23, 4386], [24, 4544], [25, 4695], [26, 4832], [27, 4955], [28, 5048], [29, 5148], [30, 5269], [31, 5328], [32, 5445], [33, 5548], [34, 5648], [35, 5744], [36, 5841], [37, 5921], [38, 6023], [39, 6156], [40, 6269], [41, 6454], [42, 6577], [43, 6670], [44, 6761], [45, 6865], [46, 6916], [47, 7004], [48, 7049], [49, 7138], [50, 7202], [51, 7281], [52, 7359], [53, 7448], [54, 7529], [55, 7606], [56, 7718], [57, 7802], [58, 7879], [59, 7961], [60, 8045], [61, 8132]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-11-30T09:40:15.580Z",
+    "duration_minutes": 61,
+    "last_viewers": 8132,
+    "unique_gifters": 0,
+    "source_id": "idn:absen-dulu-261130153915"
+  },
+  {
     "id": "idn:alveeria-3329",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 5189,
     "unique_gifters": 0,
     "source_id": "idn:haaaii-261122173051"
-  },
-  {
-    "id": "idn:alveeria-3130",
-    "platform": "idn",
-    "member": {
-      "name": "Aralie",
-      "username": "jkt48_aralie",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/71e9df185dcc84e99ddf1dc97cc37467.webp?v=1778755244"
-    },
-    "title": "hai ",
-    "url": "https://www.idn.app/jkt48_aralie/live/hai-261122161758",
-    "image": "https://cdn.idn.app/livestream/5e6ec9a7399252715d598b64305525b7.webp",
-    "started_at": "2026-11-22T09:18:03.000Z",
-    "last_seen_at": "2026-11-22T10:26:15.761Z",
-    "peak_viewers": 5333,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 10], [1, 67], [2, 126], [3, 239], [4, 335], [5, 451], [6, 612], [7, 725], [8, 818], [9, 914], [10, 1001], [11, 1102], [12, 1200], [13, 1280], [14, 1351], [15, 1428], [16, 1510], [17, 1577], [18, 1637], [19, 1713], [20, 1786], [21, 1862], [22, 1900], [23, 1967], [24, 2044], [25, 2120], [26, 2173], [27, 2247], [28, 2315], [29, 2389], [30, 2453], [31, 2520], [32, 2593], [33, 2671], [34, 2736], [35, 2818], [36, 2898], [37, 2961], [38, 3032], [39, 3124], [40, 3194], [41, 3278], [42, 3314], [43, 3413], [44, 3511], [45, 3583], [46, 3713], [47, 3817], [48, 3914], [49, 3997], [50, 4069], [51, 4135], [52, 4213], [53, 4283], [54, 4362], [55, 4443], [56, 4510], [57, 4578], [58, 4635], [59, 4705], [60, 4772], [61, 4813], [62, 4875], [63, 4938], [64, 5001], [65, 5054], [66, 5131], [67, 5202], [68, 5299]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-22T10:26:15.761Z",
-    "duration_minutes": 68,
-    "last_viewers": 5333,
-    "unique_gifters": 0,
-    "source_id": "idn:hai-261122161758"
   }
 ]
