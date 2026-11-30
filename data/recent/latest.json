@@ -31,6 +31,37 @@
     "source_id": "idn:gits-261130190916"
   },
   {
+    "id": "idn:alveeria-3338",
+    "platform": "idn",
+    "member": {
+      "name": "Fahira",
+      "username": "jkt48_fahira",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3257c82d1a8b5e2b20c9930001735f3.webp?v=1780919570"
+    },
+    "title": "ada apa???",
+    "url": "https://www.idn.app/jkt48_fahira/live/ada-apa-261130190124",
+    "image": "https://cdn.idn.app/livestream/cf1041d5226d66d365b461d6c432cc8e.webp",
+    "started_at": "2026-11-30T12:01:29.000Z",
+    "last_seen_at": "2026-11-30T13:27:15.058Z",
+    "peak_viewers": 7548,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 13], [1, 66], [2, 212], [3, 306], [4, 352], [5, 444], [6, 529], [7, 626], [8, 724], [9, 851], [10, 960], [11, 1061], [12, 1153], [13, 1303], [14, 1410], [15, 1502], [16, 1600], [17, 1709], [18, 1831], [19, 1935], [20, 1978], [21, 2078], [22, 2173], [23, 2266], [24, 2358], [25, 2439], [26, 2540], [27, 2636], [28, 2728], [29, 2827], [30, 2940], [31, 3014], [32, 3122], [33, 3217], [34, 3322], [35, 3388], [36, 3522], [37, 3604], [38, 3732], [39, 3836], [40, 3922], [41, 4011], [42, 4108], [43, 4230], [44, 4317], [45, 4409], [46, 4527], [47, 4576], [48, 4758], [49, 5072], [50, 5238], [51, 5348], [52, 5462], [53, 5546], [54, 5624], [55, 5714], [56, 5783], [57, 5853], [58, 5933], [59, 6005], [60, 6067], [61, 6146], [62, 6189], [63, 6263], [64, 6315], [65, 6382], [66, 6443], [67, 6507], [68, 6573], [69, 6634], [70, 6693], [71, 6741], [72, 6792], [73, 6854], [74, 6902], [75, 6985], [76, 7040], [77, 7096], [78, 7160], [79, 7193], [80, 7240], [81, 7296], [82, 7355], [83, 7409], [84, 7466], [85, 7505], [86, 7548]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-11-30T13:27:15.058Z",
+    "duration_minutes": 86,
+    "last_viewers": 7548,
+    "unique_gifters": 0,
+    "source_id": "idn:ada-apa-261130190124"
+  },
+  {
     "id": "idn:alveeria-3336",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 4146,
     "unique_gifters": 0,
     "source_id": "idn:gits-261122202314"
-  },
-  {
-    "id": "idn:alveeria-3135",
-    "platform": "idn",
-    "member": {
-      "name": "Olla",
-      "username": "jkt48_olla",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/76a2fcff460e27571b5abe640d269819.webp?v=1778755935"
-    },
-    "title": "Ayo ngobrol bareng!",
-    "url": "https://www.idn.app/jkt48_olla/live/ayo-ngobrol-bareng-261122185744",
-    "image": "https://cdn.idn.app/livestream/e48b95982be4428e67e2bd4185dadc05.webp",
-    "started_at": "2026-11-22T11:57:50.000Z",
-    "last_seen_at": "2026-11-22T12:30:29.715Z",
-    "peak_viewers": 1747,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 2], [1, 38], [2, 118], [3, 205], [4, 266], [5, 344], [6, 407], [7, 463], [8, 513], [9, 553], [10, 621], [11, 672], [12, 717], [13, 766], [14, 825], [15, 872], [16, 934], [17, 996], [18, 1045], [19, 1118], [20, 1164], [21, 1210], [22, 1259], [23, 1300], [24, 1344], [25, 1410], [26, 1460], [27, 1498], [28, 1525], [29, 1572], [30, 1615], [31, 1658], [32, 1709], [33, 1747]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/SK28AfS4UtdL",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-22T12:30:29.715Z",
-    "duration_minutes": 33,
-    "last_viewers": 1747,
-    "unique_gifters": 0,
-    "source_id": "idn:ayo-ngobrol-bareng-261122185744"
   }
 ]
