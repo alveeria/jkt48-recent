@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3333",
+    "platform": "idn",
+    "member": {
+      "name": "Maxine",
+      "username": "jkt48_maxine",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2047774f0cf81a814865c9e0923b4709.webp?v=1779088248"
+    },
+    "title": "shimmer shimmer",
+    "url": "https://www.idn.app/jkt48_maxine/live/shimmer-shimmer-261130180029",
+    "image": "https://cdn.idn.app/livestream/151d45371bc9410820ba7e2d1aabf911.webp",
+    "started_at": "2026-11-30T11:00:34.000Z",
+    "last_seen_at": "2026-11-30T12:12:45.655Z",
+    "peak_viewers": 6415,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 14], [2, 195], [3, 271], [4, 343], [5, 412], [6, 484], [7, 543], [8, 588], [9, 655], [10, 724], [11, 786], [12, 859], [13, 905], [14, 954], [15, 1016], [16, 1083], [17, 1148], [18, 1177], [19, 1232], [20, 1292], [21, 1353], [22, 1419], [23, 1577], [24, 1653], [25, 1744], [26, 1824], [27, 1898], [28, 1964], [29, 2026], [30, 2087], [31, 2143], [32, 2205], [33, 2263], [34, 2331], [35, 2393], [36, 2429], [37, 2482], [38, 2526], [39, 2596], [40, 2656], [41, 2724], [42, 2774], [43, 2855], [44, 2920], [45, 3012], [46, 3151], [47, 3262], [48, 3364], [49, 3503], [50, 3591], [51, 3686], [52, 3726], [53, 3816], [54, 3959], [55, 4086], [56, 4209], [57, 4360], [58, 4500], [59, 4631], [60, 4757], [61, 4900], [62, 5080], [63, 5221], [64, 5336], [65, 5471], [66, 5579], [67, 5636], [68, 5762], [69, 5881], [70, 6073], [71, 6206], [72, 6364]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-11-30T12:12:45.655Z",
+    "duration_minutes": 72,
+    "last_viewers": 6415,
+    "unique_gifters": 0,
+    "source_id": "idn:shimmer-shimmer-261130180029"
+  },
+  {
     "id": "idn:alveeria-3332",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 5833,
     "unique_gifters": 0,
     "source_id": "idn:hi-261122182938"
-  },
-  {
-    "id": "idn:alveeria-3131",
-    "platform": "idn",
-    "member": {
-      "name": "Jazzy",
-      "username": "jkt48_jazzy",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/3295fea28675bc331f3a2138013693d5.webp?v=1786712915"
-    },
-    "title": "ehhhh rame nic",
-    "url": "https://www.idn.app/jkt48_jazzy/live/ehhhh-rame-nic-261122173707",
-    "image": "https://cdn.idn.app/livestream/ecfb30f4218e2e5d90e1d1a4c5dc37f1.webp",
-    "started_at": "2026-11-22T10:37:12.000Z",
-    "last_seen_at": "2026-11-22T11:44:09.644Z",
-    "peak_viewers": 3689,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[33, 2153], [34, 2175], [35, 2212], [36, 2241], [37, 2282], [38, 2315], [39, 2359], [40, 2394], [41, 2440], [42, 2474], [43, 2514], [44, 2564], [45, 2603], [46, 2642], [47, 2691], [48, 2734], [49, 2774], [50, 2810], [51, 2832], [52, 2885], [53, 2935], [54, 2971], [55, 3009], [56, 3056], [57, 3079], [58, 3117], [59, 3159], [60, 3189], [61, 3242], [62, 3288], [63, 3344], [64, 3386], [65, 3432], [66, 3576], [67, 3689]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/AxffR6zxB39X",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-22T11:44:09.644Z",
-    "duration_minutes": 67,
-    "last_viewers": 3689,
-    "unique_gifters": 0,
-    "source_id": "idn:ehhhh-rame-nic-261122173707"
   }
 ]

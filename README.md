@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 19.11 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 19.16 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | shimmer shimmer | 30 Nov 2026, 18.00 | 6.291 |
-| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 6.076 |
-| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 9.784 |
-| Fera | IDN Live | Ayo masuk | 30 Nov 2026, 19.00 | 719 |
-| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 1.018 |
-| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 242 |
+| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 6.757 |
+| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 10.792 |
+| Fera | IDN Live | Ayo masuk | 30 Nov 2026, 19.00 | 1.008 |
+| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 1.545 |
+| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 759 |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maxine | IDN Live | shimmer shimmer | 30 Nov 2026, 18.00 | 72m | 6.415 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 17.42 | 65m | 4.664 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 30 Nov 2026, 16.30 | 64m | 3.077 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 30 Nov 2026, 15.39 | 61m | 8.132 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Jessi | IDN Live | josjis | 28 Nov 2026, 09.21 | 68m | 8.066 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 28 Nov 2026, 09.20 | 32m | 5.747 | 0 | — | — | 0 |
 | Michie | IDN Live | grwm | 28 Nov 2026, 09.20 | 76m | 12.249 | 0 | — | — | 0 |
-| Fahira | IDN Live | ada apa??? | 27 Nov 2026, 20.47 | 5m | 327 | 0 | — | — | 0 |
 
 ## Lisensi
 
