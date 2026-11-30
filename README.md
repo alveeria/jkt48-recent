@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 19.32 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 19.37 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 8.821 |
-| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 13.725 |
-| Fera | IDN Live | Ayo masuk | 30 Nov 2026, 19.00 | 1.938 |
-| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 3.014 |
-| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 2.605 |
-| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 224 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 253 |
-| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 231 |
+| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 9.700 |
+| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 15.148 |
+| Fera | IDN Live | Ayo masuk | 30 Nov 2026, 19.00 | 2.276 |
+| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 3.522 |
+| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 3.174 |
+| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 462 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 649 |
+| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 602 |
 
 ## Live terakhir — Nov 2026
 
