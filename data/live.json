@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:03:11.544Z",
+  "updated_at": "2026-11-30T02:08:19.304Z",
   "lives": [
     {
       "id": "idn:hi-261130090134",
@@ -13,16 +13,16 @@
       "url": "https://www.idn.app/jkt48_muthe/live/hi-261130090134",
       "image": "https://cdn.idn.app/livestream/558c1addaef9eb89f2dfce7c1830f817.webp",
       "started_at": "2026-11-30T02:01:38.000Z",
-      "viewers": 100,
-      "last_seen_at": "2026-11-30T02:03:10.607Z",
-      "peak_viewers": 100,
+      "viewers": 363,
+      "last_seen_at": "2026-11-30T02:08:18.451Z",
+      "peak_viewers": 363,
       "gifts": 0,
       "gift_points": 0,
       "stars": 0,
       "comments": 0,
       "gift_breakdown": {},
       "top_gifters": [],
-      "viewer_series": [[0, 0], [1, 15], [2, 100]],
+      "viewer_series": [[0, 0], [1, 15], [2, 100], [3, 146], [4, 195], [5, 229], [6, 278], [7, 363]],
       "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/vhoHIReOw6Av",
       "estimated_gift_value_idr": null,
       "gift_rate_idr": null,
