@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 20.13 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 20.18 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 6.820 |
-| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 6.704 |
-| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 1.680 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 2.970 |
-| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 2.501 |
-| Ralyne | IDN Live | HAIII | 30 Nov 2026, 19.58 | 917 |
-| Eli | IDN Live | Letsgow | 30 Nov 2026, 19.59 | 825 |
-| Jazzy | IDN Live | simer simer | 30 Nov 2026, 20.01 | 1.137 |
+| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 7.132 |
+| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 1.899 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 3.316 |
+| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 2.790 |
+| Ralyne | IDN Live | HAIII | 30 Nov 2026, 19.58 | 1.315 |
+| Eli | IDN Live | Letsgow | 30 Nov 2026, 19.59 | 1.164 |
+| Jazzy | IDN Live | simer simer | 30 Nov 2026, 20.01 | 1.478 |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 64m | 6.704 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 30 Nov 2026, 19.00 | 68m | 4.154 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 64m | 17.500 | 0 | — | — | 0 |
 | Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 69m | 11.894 | 0 | — | — | 0 |
@@ -98,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lily | IDN Live | Hii | 28 Nov 2026, 11.32 | 49m | 14.452 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 28 Nov 2026, 11.18 | 65m | 7.462 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 10.00 | 48m | 4.106 | 0 | — | — | 0 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 09.22 | 37m | 3.701 | 0 | — | — | 0 |
 
 ## Lisensi
 

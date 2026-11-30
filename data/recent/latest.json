@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3337",
+    "platform": "idn",
+    "member": {
+      "name": "Gita",
+      "username": "jkt48_gita",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/449dae836a829fdd6767c3268ac51d93.webp?v=1778756058"
+    },
+    "title": "Gits",
+    "url": "https://www.idn.app/jkt48_gita/live/gits-261130190916",
+    "image": "https://cdn.idn.app/livestream/d2bd4b604bc6040b118d2944219addc7.webp",
+    "started_at": "2026-11-30T12:09:22.000Z",
+    "last_seen_at": "2026-11-30T13:13:48.456Z",
+    "peak_viewers": 6704,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 2], [1, 52], [2, 173], [3, 292], [4, 387], [5, 488], [6, 592], [7, 686], [8, 833], [9, 914], [10, 1116], [11, 1276], [12, 1385], [13, 1509], [14, 1632], [15, 1741], [16, 1843], [17, 1932], [18, 2042], [19, 2187], [20, 2307], [21, 2411], [22, 2508], [23, 2605], [24, 2668], [25, 2790], [26, 2874], [27, 3011], [28, 3174], [29, 3232], [30, 3348], [31, 3449], [32, 3526], [33, 3614], [34, 3704], [35, 3758], [36, 3836], [37, 3902], [38, 4012], [39, 4111], [40, 4259], [41, 4464], [42, 4658], [43, 4784], [44, 4910], [45, 5020], [46, 5115], [47, 5224], [48, 5318], [49, 5423], [50, 5517], [51, 5565], [52, 5653], [53, 5728], [54, 5809], [55, 5884], [56, 5967], [57, 6048], [58, 6120], [59, 6225], [60, 6328], [61, 6413], [62, 6510], [63, 6587], [64, 6668]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/jmcS5HF2Xazj",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-11-30T13:13:48.456Z",
+    "duration_minutes": 64,
+    "last_viewers": 6704,
+    "unique_gifters": 0,
+    "source_id": "idn:gits-261130190916"
+  },
+  {
     "id": "idn:alveeria-3336",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 1747,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261122185744"
-  },
-  {
-    "id": "idn:alveeria-3137",
-    "platform": "idn",
-    "member": {
-      "name": "Sona",
-      "username": "jkt48_sona",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
-    },
-    "title": "HMMMM",
-    "url": "https://www.idn.app/jkt48_sona/live/hmmmm-261122184502",
-    "image": "https://cdn.idn.app/livestream/20e2811b64acc92c9baf2cb18eae9fb3.webp",
-    "started_at": "2026-11-22T11:45:06.000Z",
-    "last_seen_at": "2026-11-22T12:45:55.993Z",
-    "peak_viewers": 4056,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 37], [2, 230], [3, 320], [4, 395], [5, 464], [6, 533], [7, 617], [8, 692], [9, 805], [10, 958], [11, 1055], [12, 1138], [13, 1207], [14, 1236], [15, 1328], [16, 1417], [17, 1489], [18, 1569], [19, 1635], [20, 1708], [21, 1778], [22, 1851], [23, 1906], [24, 1963], [25, 2022], [26, 2089], [27, 2142], [28, 2202], [29, 2269], [30, 2332], [31, 2377], [32, 2414], [33, 2461], [34, 2526], [35, 2576], [36, 2612], [37, 2669], [38, 2717], [39, 2774], [40, 2820], [41, 2875], [42, 2927], [43, 2969], [44, 3017], [45, 3068], [46, 3113], [47, 3167], [48, 3218], [49, 3279], [50, 3306], [51, 3368], [52, 3492], [53, 3590], [54, 3668], [55, 3720], [56, 3763], [57, 3807], [58, 3893], [59, 3964], [60, 4015], [61, 4056]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-22T12:45:55.993Z",
-    "duration_minutes": 61,
-    "last_viewers": 4056,
-    "unique_gifters": 0,
-    "source_id": "idn:hmmmm-261122184502"
   }
 ]
