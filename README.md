@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 16.01 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 16.06 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maira | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 14.46 | 4.361 |
-| Virgi | IDN Live | iya | 30 Nov 2026, 14.45 | 4.963 |
-| Oniel | IDN Live | saya kembali | 30 Nov 2026, 15.10 | 4.954 |
-| Aralie | IDN Live | absen dulu  | 30 Nov 2026, 15.39 | 4.205 |
+| Oniel | IDN Live | saya kembali | 30 Nov 2026, 15.10 | 5.397 |
+| Aralie | IDN Live | absen dulu  | 30 Nov 2026, 15.39 | 4.955 |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maira | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 14.46 | 75m | 4.389 | 0 | — | — | 0 |
+| Virgi | IDN Live | iya | 30 Nov 2026, 14.45 | 75m | 4.963 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 12.16 | 23m | 1.683 | 0 | — | — | 0 |
 | Muthe | IDN Live | Hi | 30 Nov 2026, 09.01 | 62m | 2.578 | 0 | — | — | 0 |
 | Eli | IDN Live | Letsgow | 29 Nov 2026, 20.43 | 36m | 2.295 | 0 | — | — | 0 |
@@ -93,8 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Sona | IDN Live | haiiii | 27 Nov 2026, 20.30 | 21m | 1.183 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 27 Nov 2026, 20.08 | 43m | 4.597 | 0 | — | — | 0 |
 | Ralyne | IDN Live | HAIII | 27 Nov 2026, 19.58 | 53m | 3.151 | 0 | — | — | 0 |
-| Jessi | IDN Live | josjis | 27 Nov 2026, 19.47 | 64m | 6.075 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 27 Nov 2026, 19.01 | 73m | 4.027 | 0 | — | — | 0 |
 
 ## Lisensi
 
