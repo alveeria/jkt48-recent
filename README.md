@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 18.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 18.51 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Olla | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 17.42 | 4.517 |
-| Maxine | IDN Live | shimmer shimmer | 30 Nov 2026, 18.00 | 3.068 |
-| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 976 |
-| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 577 |
+| Maxine | IDN Live | shimmer shimmer | 30 Nov 2026, 18.00 | 3.644 |
+| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 2.417 |
+| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 3.404 |
 
 ## Live terakhir — Nov 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Olla | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 17.42 | 65m | 4.664 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 30 Nov 2026, 16.30 | 64m | 3.077 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 30 Nov 2026, 15.39 | 61m | 8.132 | 0 | — | — | 0 |
 | Oniel | IDN Live | saya kembali | 30 Nov 2026, 15.10 | 69m | 6.259 | 0 | — | — | 0 |
@@ -94,7 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Anindya | IDN Live | hlo | 28 Nov 2026, 09.20 | 32m | 5.747 | 0 | — | — | 0 |
 | Michie | IDN Live | grwm | 28 Nov 2026, 09.20 | 76m | 12.249 | 0 | — | — | 0 |
 | Fahira | IDN Live | ada apa??? | 27 Nov 2026, 20.47 | 5m | 327 | 0 | — | — | 0 |
-| Levi | IDN Live | hai | 27 Nov 2026, 20.40 | 12m | 1.533 | 0 | — | — | 0 |
 
 ## Lisensi
 
