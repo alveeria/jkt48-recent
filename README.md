@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 20.29 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Nov 2026, 20.34 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 2.305 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 3.891 |
-| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 3.269 |
-| Ralyne | IDN Live | HAIII | 30 Nov 2026, 19.58 | 2.130 |
-| Eli | IDN Live | Letsgow | 30 Nov 2026, 19.59 | 1.692 |
-| Jazzy | IDN Live | simer simer | 30 Nov 2026, 20.01 | 2.303 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 20.24 | 682 |
-| Marsha | IDN Live | Plisss | 30 Nov 2026, 20.24 | 969 |
+| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 2.532 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 4.131 |
+| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 3.503 |
+| Ralyne | IDN Live | HAIII | 30 Nov 2026, 19.58 | 2.491 |
+| Eli | IDN Live | Letsgow | 30 Nov 2026, 19.59 | 1.956 |
+| Jazzy | IDN Live | simer simer | 30 Nov 2026, 20.01 | 2.676 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 20.24 | 1.319 |
+| Marsha | IDN Live | Plisss | 30 Nov 2026, 20.24 | 2.422 |
 
 ## Live terakhir — Nov 2026
 
