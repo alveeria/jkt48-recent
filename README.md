@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 19.02 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 19.07 WIB.
 
 ## Interval pembaruan
 
@@ -46,21 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 5.005 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 8.093 |
-| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 10.188 |
-| Lana | IDN Live | Haii | 1 Des 2026, 18.25 | 6.838 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 4.968 |
-| Lily | IDN Live | Ha | 1 Des 2026, 18.29 | 10.294 |
-| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 2.929 |
-| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 3.250 |
-| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 2.758 |
+| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 5.656 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 9.060 |
+| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 11.599 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 5.565 |
+| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 3.439 |
+| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 3.756 |
+| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 3.305 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lily | IDN Live | Ha | 1 Des 2026, 18.29 | 34m | 10.403 | 0 | — | — | 0 |
 | Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.26 | 7m | 847 | 0 | — | — | 0 |
+| Lana | IDN Live | Haii | 1 Des 2026, 18.25 | 37m | 6.838 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 3m | 301 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 1 Des 2026, 17.00 | 64m | 2.936 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 1 Des 2026, 16.57 | 61m | 3.832 | 0 | — | — | 0 |
