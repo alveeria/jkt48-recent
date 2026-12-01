@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 19.12 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 19.18 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 6.016 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 9.684 |
-| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 12.320 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 5.962 |
-| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 3.843 |
-| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 4.127 |
-| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 3.839 |
+| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 6.391 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 10.309 |
+| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 12.997 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 6.369 |
+| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 4.245 |
+| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 4.577 |
+| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 4.505 |
 
 ## Live terakhir — Des 2026
 
