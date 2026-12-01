@@ -31,6 +31,37 @@
     "source_id": "idn:yayyy-261201220123"
   },
   {
+    "id": "idn:alveeria-3368",
+    "platform": "idn",
+    "member": {
+      "name": "Heidi",
+      "username": "jkt48_heidi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3c7e04aaf311e80759ac3cc2acf6569.webp?v=1779088220"
+    },
+    "title": "malemm",
+    "url": "https://www.idn.app/jkt48_heidi/live/malemm-261201212124",
+    "image": "https://cdn.idn.app/livestream/3add4a999c7e0aef8f1e12ed78b62b59.webp",
+    "started_at": "2026-12-01T14:21:32.000Z",
+    "last_seen_at": "2026-12-01T15:38:42.578Z",
+    "peak_viewers": 3530,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 17], [1, 60], [2, 103], [3, 184], [4, 229], [5, 285], [6, 357], [7, 432], [8, 483], [9, 526], [10, 572], [11, 633], [12, 683], [13, 729], [14, 775], [15, 821], [16, 861], [17, 900], [18, 930], [19, 960], [20, 978], [21, 1009], [22, 1045], [23, 1080], [24, 1116], [25, 1149], [26, 1179], [27, 1223], [28, 1269], [29, 1300], [30, 1336], [31, 1384], [32, 1417], [33, 1449], [34, 1493], [35, 1549], [36, 1590], [37, 1634], [38, 1653], [39, 1708], [40, 1754], [41, 1810], [42, 1858], [43, 1904], [44, 1952], [45, 2004], [46, 2041], [47, 2082], [48, 2141], [49, 2195], [50, 2251], [51, 2309], [52, 2377], [53, 2406], [54, 2461], [55, 2514], [56, 2559], [57, 2627], [58, 2704], [59, 2772], [60, 2825], [61, 2877], [62, 2934], [63, 2974], [64, 3018], [65, 3068], [66, 3126], [67, 3162], [68, 3203], [69, 3256], [70, 3298], [71, 3327], [72, 3347], [73, 3384], [74, 3424], [75, 3450], [76, 3479], [77, 3516]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/RlEQ5n2DKXVz",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-01T15:38:42.578Z",
+    "duration_minutes": 77,
+    "last_viewers": 3530,
+    "unique_gifters": 0,
+    "source_id": "idn:malemm-261201212124"
+  },
+  {
     "id": "idn:alveeria-3366",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 9301,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261123184642"
-  },
-  {
-    "id": "idn:alveeria-3171",
-    "platform": "idn",
-    "member": {
-      "name": "Marsha",
-      "username": "jkt48_marsha",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/fca5baa79d491e3ae5767af905c1b25b.webp?v=1778756256"
-    },
-    "title": "Plisss",
-    "url": "https://www.idn.app/jkt48_marsha/live/plisss-261123184612",
-    "image": "https://cdn.idn.app/livestream/65376d5e365d99600833ad51b1b80dd3.webp",
-    "started_at": "2026-11-23T11:46:17.000Z",
-    "last_seen_at": "2026-11-23T12:51:29.788Z",
-    "peak_viewers": 10626,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 3], [1, 58], [2, 222], [3, 397], [4, 503], [5, 628], [6, 776], [7, 955], [8, 1131], [9, 1193], [10, 1332], [11, 1593], [12, 1859], [13, 2075], [14, 2260], [15, 2400], [16, 2571], [17, 2747], [18, 2897], [19, 3034], [20, 3180], [21, 3303], [22, 3525], [23, 3760], [24, 3938], [25, 4086], [26, 4236], [27, 4368], [28, 4428], [29, 4533], [30, 4667], [31, 4790], [32, 4915], [33, 5055], [34, 5185], [35, 5295], [36, 5440], [37, 5534], [38, 5645], [39, 5776], [40, 5899], [41, 6026], [42, 6157], [43, 6261], [44, 6422], [45, 6648], [46, 6762], [47, 6916], [48, 6986], [49, 7105], [50, 7307], [51, 7492], [52, 7644], [53, 7801], [54, 7919], [55, 8151], [56, 8511], [57, 8812], [58, 9224], [59, 9468], [60, 9553], [61, 9777], [62, 9912], [63, 10146], [64, 10276], [65, 10509]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-23T12:51:29.788Z",
-    "duration_minutes": 65,
-    "last_viewers": 10626,
-    "unique_gifters": 0,
-    "source_id": "idn:plisss-261123184612"
   }
 ]
