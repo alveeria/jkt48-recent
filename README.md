@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 21.00 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 21.06 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ralyne | IDN Live | HAIII | 1 Des 2026, 19.55 | 3.712 |
-| Daisy | IDN Live | Hi | 1 Des 2026, 20.09 | 1.938 |
-| Marsha | IDN Live | Plisss | 1 Des 2026, 20.47 | 3.357 |
-| Lyn | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 21.00 | 5 |
+| Daisy | IDN Live | Hi | 1 Des 2026, 20.09 | 2.224 |
+| Marsha | IDN Live | Plisss | 1 Des 2026, 20.47 | 4.658 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lyn | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 21.00 | 3m | 280 | 0 | — | — | 0 |
+| Ralyne | IDN Live | HAIII | 1 Des 2026, 19.55 | 65m | 3.712 | 0 | — | — | 0 |
 | Lulu | IDN Live | mlm | 1 Des 2026, 19.41 | 62m | 4.416 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 63m | 7.951 | 0 | — | — | 0 |
 | Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 60m | 6.029 | 0 | — | — | 0 |
