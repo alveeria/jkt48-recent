@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 19.23 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 19.28 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,11 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 6.677 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 10.807 |
-| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 13.589 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 6.816 |
-| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 4.539 |
-| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 5.014 |
-| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 4.998 |
+| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 7.239 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 7.541 |
+| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 5.102 |
+| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 5.561 |
+| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 5.704 |
 
 ## Live terakhir — Des 2026
 
@@ -62,6 +60,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.26 | 7m | 847 | 0 | — | — | 0 |
 | Lana | IDN Live | Haii | 1 Des 2026, 18.25 | 37m | 6.838 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 3m | 301 | 0 | — | — | 0 |
+| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 62m | 14.194 | 0 | — | — | 0 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 60m | 10.962 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 1 Des 2026, 17.00 | 64m | 2.936 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 1 Des 2026, 16.57 | 61m | 3.832 | 0 | — | — | 0 |
 | Carissa | IDN Live | ☺️✌🏻 | 1 Des 2026, 16.40 | 81m | 3.838 | 0 | — | — | 0 |
