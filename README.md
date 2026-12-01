@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 18.31 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 18.36 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 1.542 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 1.315 |
-| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 1.680 |
-| Lana | IDN Live | Haii | 1 Des 2026, 18.25 | 1.048 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 727 |
-| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.26 | 534 |
-| Lily | IDN Live | Ha | 1 Des 2026, 18.29 | 528 |
+| Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 2.276 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 3.250 |
+| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 3.721 |
+| Lana | IDN Live | Haii | 1 Des 2026, 18.25 | 2.726 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 2.031 |
+| Lily | IDN Live | Ha | 1 Des 2026, 18.29 | 3.397 |
+| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 393 |
+| Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 733 |
+| Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 4 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.26 | 7m | 847 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 3m | 301 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 1 Des 2026, 17.00 | 64m | 2.936 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 1 Des 2026, 16.57 | 61m | 3.832 | 0 | — | — | 0 |
