@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 06.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 07.00 WIB.
 
 ## Interval pembaruan
 
@@ -17,7 +17,7 @@ Data publik, bebas dipakai. Terakhir diperbarui: 1 Des 2026, 06.55 WIB.
 |---|---|
 | [`data/live.json`](https://raw.githubusercontent.com/alveeria/jkt48-recent/main/data/live.json) | Yang sedang live sekarang |
 | [`data/recent/latest.json`](https://raw.githubusercontent.com/alveeria/jkt48-recent/main/data/recent/latest.json) | Live selesai dalam bulan UTC berjalan |
-| `data/recent/YYYY-MM.json` | Arsip bulan UTC berjalan, contoh [`2026-11.json`](https://raw.githubusercontent.com/alveeria/jkt48-recent/main/data/recent/2026-11.json) |
+| `data/recent/YYYY-MM.json` | Arsip bulan UTC berjalan, contoh [`2026-12.json`](https://raw.githubusercontent.com/alveeria/jkt48-recent/main/data/recent/2026-12.json) |
 
 ```js
 const recent = await fetch("https://raw.githubusercontent.com/alveeria/jkt48-recent/main/data/recent/latest.json").then((r) => r.json());
@@ -48,50 +48,11 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|
 | _Belum ada yang live_ | | | | |
 
-## Live terakhir — Nov 2026
+## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
-| Marsha | IDN Live | Plisss | 30 Nov 2026, 20.24 | 14m | 3.646 | 0 | — | — | 0 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 20.24 | 14m | 1.790 | 0 | — | — | 0 |
-| Jazzy | IDN Live | simer simer | 30 Nov 2026, 20.01 | 37m | 3.022 | 0 | — | — | 0 |
-| Eli | IDN Live | Letsgow | 30 Nov 2026, 19.59 | 39m | 2.221 | 0 | — | — | 0 |
-| Ralyne | IDN Live | HAIII | 30 Nov 2026, 19.58 | 40m | 2.826 | 0 | — | — | 0 |
-| Daisy | IDN Live | Hi | 30 Nov 2026, 19.26 | 67m | 3.503 | 0 | — | — | 0 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 19.26 | 69m | 4.200 | 0 | — | — | 0 |
-| Rara | IDN Live | Hallloo | 30 Nov 2026, 19.26 | 73m | 2.794 | 0 | — | — | 0 |
-| Gita | IDN Live | Gits | 30 Nov 2026, 19.09 | 64m | 6.704 | 0 | — | — | 0 |
-| Fahira | IDN Live | ada apa??? | 30 Nov 2026, 19.01 | 86m | 7.548 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 30 Nov 2026, 19.00 | 68m | 4.154 | 0 | — | — | 0 |
-| Erine | IDN Live | hai | 30 Nov 2026, 18.44 | 64m | 17.500 | 0 | — | — | 0 |
-| Ribka | IDN Live | P | 30 Nov 2026, 18.40 | 69m | 11.894 | 0 | — | — | 0 |
-| Maxine | IDN Live | shimmer shimmer | 30 Nov 2026, 18.00 | 72m | 6.415 | 0 | — | — | 0 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 17.42 | 65m | 4.664 | 0 | — | — | 0 |
-| Bella | IDN Live | Hellooo | 30 Nov 2026, 16.30 | 64m | 3.077 | 0 | — | — | 0 |
-| Aralie | IDN Live | absen dulu  | 30 Nov 2026, 15.39 | 61m | 8.132 | 0 | — | — | 0 |
-| Oniel | IDN Live | saya kembali | 30 Nov 2026, 15.10 | 69m | 6.259 | 0 | — | — | 0 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 14.46 | 75m | 4.389 | 0 | — | — | 0 |
-| Virgi | IDN Live | iya | 30 Nov 2026, 14.45 | 75m | 4.963 | 0 | — | — | 0 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 30 Nov 2026, 12.16 | 23m | 1.683 | 0 | — | — | 0 |
-| Muthe | IDN Live | Hi | 30 Nov 2026, 09.01 | 62m | 2.578 | 0 | — | — | 0 |
-| Eli | IDN Live | Letsgow | 29 Nov 2026, 20.43 | 36m | 2.295 | 0 | — | — | 0 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 19.37 | 66m | 4.804 | 0 | — | — | 0 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 19.34 | 2m | 123 | 0 | — | — | 0 |
-| Ribka | IDN Live | P | 29 Nov 2026, 19.30 | 64m | 5.829 | 0 | — | — | 0 |
-| Lulu | IDN Live | mlm | 29 Nov 2026, 19.08 | 31m | 2.188 | 0 | — | — | 0 |
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/11/29 | 29 Nov 2026, 18.45 | 141m | 1.540 | 0 | — | — | 0 |
-| Lyn | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 18.07 | 63m | 3.602 | 0 | — | — | 0 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 09.18 | 35m | 1.960 | 0 | — | — | 0 |
-| Daisy | IDN Live | Hi | 29 Nov 2026, 08.13 | 60m | 2.839 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 29 Nov 2026, 07.33 | 62m | 4.846 | 0 | — | — | 0 |
-| Nayla | IDN Live | (^^) | 28 Nov 2026, 21.16 | 69m | 5.383 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 20.50 | 51m | 12.595 | 0 | — | — | 0 |
-| Anindya | IDN Live | hlo | 28 Nov 2026, 20.50 | 32m | 6.478 | 0 | — | — | 0 |
-| Lulu | IDN Live | p | 28 Nov 2026, 17.18 | 32m | 2.251 | 0 | — | — | 0 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 16.28 | 61m | 3.044 | 0 | — | — | 0 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 28 Nov 2026, 16.12 | 112m | 6.202 | 0 | — | — | 0 |
-| JKT48 | IDN Live | JKT48 2nd Generation Special Stage | 28 Nov 2026, 15.44 | 167m | 3.593 | 0 | — | — | 0 |
-| Levi | IDN Live | hai | 28 Nov 2026, 14.33 | 0m | 7 | 0 | — | — | 0 |
+| _Belum ada data_ | | | | | | | | | |
 
 ## Lisensi
 
