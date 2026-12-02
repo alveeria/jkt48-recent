@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3380",
+    "platform": "idn",
+    "member": {
+      "name": "Daisy",
+      "username": "jkt48_daisy",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6d067c899ba88ed2f4ca8f09d384501b.webp?v=1778755316"
+    },
+    "title": "Hi",
+    "url": "https://www.idn.app/jkt48_daisy/live/hi-261202165329",
+    "image": "https://cdn.idn.app/livestream/7001e0581cfd0c81a906be823fa07fd1.webp",
+    "started_at": "2026-12-02T09:53:35.000Z",
+    "last_seen_at": "2026-12-02T10:26:33.200Z",
+    "peak_viewers": 1585,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 5], [1, 19], [2, 70], [3, 136], [4, 209], [5, 258], [6, 281], [7, 335], [8, 397], [9, 443], [10, 475], [11, 527], [12, 570], [13, 619], [14, 666], [15, 724], [16, 803], [17, 885], [18, 935], [19, 957], [20, 997], [21, 1054], [22, 1106], [23, 1145], [24, 1185], [25, 1237], [26, 1285], [27, 1320], [28, 1362], [29, 1419], [30, 1468], [31, 1521], [32, 1558], [33, 1585]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-02T10:26:33.200Z",
+    "duration_minutes": 33,
+    "last_viewers": 1585,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261202165329"
+  },
+  {
     "id": "idn:alveeria-3379",
     "platform": "idn",
     "member": {
