@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 20.51 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 20.56 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 1.089 |
-| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 8.167 |
-| Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 9.885 |
-| Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 9.998 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 1.097 |
+| Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 11.344 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
-| Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 14m | 5.065 | 0 | — | — | 0 |
+| Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 34m | 10.605 | 0 | — | — | 0 |
 | Giaa | IDN Live | p  | 2 Des 2026, 20.02 | 37m | 2.789 | 0 | — | — | 0 |
+| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 61m | 8.167 | 0 | — | — | 0 |
 | Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 62m | 8.616 | 0 | — | — | 0 |
 | Ribka | IDN Live | P | 2 Des 2026, 19.41 | 31m | 5.643 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 33m | 5.870 | 0 | — | — | 0 |
@@ -94,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Delynn | IDN Live | HAI | 1 Des 2026, 21.59 | 85m | 12.260 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 21.53 | 64m | 5.808 | 0 | — | — | 0 |
 | Heidi | IDN Live | malemm | 1 Des 2026, 21.21 | 77m | 3.530 | 0 | — | — | 0 |
-| Jessi | IDN Live | josjis | 1 Des 2026, 21.09 | 68m | 5.830 | 0 | — | — | 0 |
 
 ## Lisensi
 
