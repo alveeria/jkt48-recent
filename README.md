@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.33 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.39 WIB.
 
 ## Interval pembaruan
 
@@ -46,9 +46,9 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 860 |
-| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 4.095 |
-| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 4.727 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 899 |
+| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 4.639 |
+| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 5.431 |
 
 ## Live terakhir — Des 2026
 
