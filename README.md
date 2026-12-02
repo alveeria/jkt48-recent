@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.37 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.42 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 11.718 |
-| Ribka | IDN Live | P | 2 Des 2026, 17.59 | 6.500 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 3.188 |
-| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 5.677 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 2 |
+| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 12.936 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 3.957 |
+| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 6.865 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 1.302 |
+| Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 1.410 |
+| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 186 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lulu | IDN Live | hii | 2 Des 2026, 18.38 | 0m | 1 | 0 | — | — | 0 |
+| Ribka | IDN Live | P | 2 Des 2026, 17.59 | 36m | 6.500 | 0 | — | — | 0 |
 | Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 37m | 10.459 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 64m | 12.907 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 2 Des 2026, 17.29 | 64m | 16.291 | 0 | — | — | 0 |
@@ -94,8 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Michie | IDN Live | hi | 1 Des 2026, 18.24 | 62m | 14.194 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 60m | 10.962 | 0 | — | — | 0 |
 | Maxine | IDN Live | hii | 1 Des 2026, 18.00 | 103m | 8.584 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 1 Des 2026, 17.00 | 64m | 2.936 | 0 | — | — | 0 |
-| Bella | IDN Live | Hellooo | 1 Des 2026, 16.57 | 61m | 3.832 | 0 | — | — | 0 |
 
 ## Lisensi
 
