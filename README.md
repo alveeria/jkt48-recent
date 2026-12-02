@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.49 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.54 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 928 |
-| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 5.910 |
-| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 6.936 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 1.987 |
-| Ribka | IDN Live | P | 2 Des 2026, 19.41 | 1.900 |
-| Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 982 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 946 |
+| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 6.475 |
+| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 7.673 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 3.040 |
+| Ribka | IDN Live | P | 2 Des 2026, 19.41 | 2.982 |
+| Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 1.925 |
+| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 485 |
 
 ## Live terakhir — Des 2026
 
