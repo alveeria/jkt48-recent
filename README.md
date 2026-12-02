@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.16 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.21 WIB.
 
 ## Interval pembaruan
 
@@ -46,21 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 9.523 |
-| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 8.221 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 5.772 |
-| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 9.797 |
-| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 12.922 |
-| Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 7.068 |
-| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 6.482 |
-| Ribka | IDN Live | P | 2 Des 2026, 17.59 | 3.342 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 1.464 |
-| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 2.648 |
+| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 8.881 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 6.331 |
+| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 10.510 |
+| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 13.824 |
+| Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 8.240 |
+| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 7.551 |
+| Ribka | IDN Live | P | 2 Des 2026, 17.59 | 4.001 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 1.852 |
+| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 3.301 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 75m | 9.657 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 2 Des 2026, 16.53 | 33m | 1.585 | 0 | — | — | 0 |
 | Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 63m | 5.776 | 0 | — | — | 0 |
 | Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 67m | 4.840 | 0 | — | — | 0 |
