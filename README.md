@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.42 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.47 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 12.936 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 3.957 |
-| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 6.865 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 1.302 |
-| Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 1.410 |
-| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 186 |
+| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 14.140 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 4.716 |
+| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 7.984 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 2.947 |
+| Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 3.818 |
+| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 1.245 |
+| Lulu | IDN Live | hii | 2 Des 2026, 18.42 | 792 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 109 |
 
 ## Live terakhir — Des 2026
 
