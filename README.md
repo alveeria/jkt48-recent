@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 17.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 18.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 6.204 |
-| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 4.746 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 2.848 |
-| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 5.767 |
-| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 8.029 |
-| Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 444 |
-| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 298 |
+| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 7.079 |
+| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 5.613 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 3.454 |
+| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 6.727 |
+| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 9.269 |
+| Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 2.406 |
+| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 1.674 |
+| Ribka | IDN Live | P | 2 Des 2026, 17.59 | 75 |
 
 ## Live terakhir — Des 2026
 
