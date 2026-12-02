@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 17.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 17.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 4.051 |
-| Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 5.428 |
-| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 4.645 |
-| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 3.268 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 1.942 |
-| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 3.851 |
-| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 5.205 |
+| Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 4.520 |
+| Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 5.776 |
+| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 5.352 |
+| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 3.992 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 2.368 |
+| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 4.847 |
+| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 6.714 |
 
 ## Live terakhir — Des 2026
 
