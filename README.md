@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.13 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.18 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 6.139 |
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 761 |
-| Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 211 |
-| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 159 |
-| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 42 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 788 |
+| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 2.004 |
+| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 1.957 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 1m | 600 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 2 Des 2026, 18.42 | 26m | 3.321 | 0 | — | — | 0 |
+| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 32m | 6.139 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 30m | 10.490 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 2 Des 2026, 18.38 | 0m | 1 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 32m | 7.768 | 0 | — | — | 0 |
@@ -94,8 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lulu | IDN Live | mlm | 1 Des 2026, 19.41 | 62m | 4.416 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 1 Des 2026, 18.36 | 63m | 7.951 | 0 | — | — | 0 |
 | Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.33 | 60m | 6.029 | 0 | — | — | 0 |
-| Lily | IDN Live | Ha | 1 Des 2026, 18.29 | 34m | 10.403 | 0 | — | — | 0 |
-| Anindya | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.26 | 7m | 847 | 0 | — | — | 0 |
 
 ## Lisensi
 
