@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 16.58 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 17.03 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Gracie | IDN Live | hiii | 2 Des 2026, 15.58 | 5.339 |
-| Oniel | IDN Live | saya kembali | 2 Des 2026, 16.15 | 4.864 |
-| Muthe | IDN Live | Hi | 2 Des 2026, 16.18 | 3.910 |
-| Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 936 |
-| Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 1.451 |
-| Daisy | IDN Live | Hi | 2 Des 2026, 16.53 | 258 |
+| Gracie | IDN Live | hiii | 2 Des 2026, 15.58 | 5.660 |
+| Oniel | IDN Live | saya kembali | 2 Des 2026, 16.15 | 5.226 |
+| Muthe | IDN Live | Hi | 2 Des 2026, 16.18 | 4.280 |
+| Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 1.282 |
+| Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 1.972 |
+| Daisy | IDN Live | Hi | 2 Des 2026, 16.53 | 502 |
+| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 123 |
 
 ## Live terakhir — Des 2026
 
