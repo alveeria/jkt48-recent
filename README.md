@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.02 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.08 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 6.756 |
-| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 10.396 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 6.255 |
-| Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 8.738 |
-| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 3.925 |
-| Lulu | IDN Live | hii | 2 Des 2026, 18.42 | 2.473 |
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 678 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 7.601 |
+| Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 10.239 |
+| Levi | IDN Live | hai | 2 Des 2026, 18.40 | 4.872 |
+| Lulu | IDN Live | hii | 2 Des 2026, 18.42 | 3.243 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 728 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Lulu | IDN Live | hii | 2 Des 2026, 18.38 | 0m | 1 | 0 | — | — | 0 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 61m | 6.835 | 0 | — | — | 0 |
+| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 61m | 10.454 | 0 | — | — | 0 |
 | Ribka | IDN Live | P | 2 Des 2026, 17.59 | 36m | 6.500 | 0 | — | — | 0 |
 | Michie | IDN Live | hi | 2 Des 2026, 17.54 | 60m | 15.375 | 0 | — | — | 0 |
 | Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 37m | 10.459 | 0 | — | — | 0 |
@@ -96,8 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.25 | 64m | 7.780 | 0 | — | — | 0 |
 | Lana | IDN Live | Haii | 1 Des 2026, 18.25 | 37m | 6.838 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 1 Des 2026, 18.25 | 73m | 7.051 | 0 | — | — | 0 |
-| Michie | IDN Live | hi | 1 Des 2026, 18.24 | 62m | 14.194 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 18.24 | 60m | 10.962 | 0 | — | — | 0 |
 
 ## Lisensi
 
