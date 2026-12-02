@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 17.50 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 17.55 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 4.520 |
-| Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 5.776 |
-| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 5.352 |
-| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 3.992 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 2.368 |
-| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 4.847 |
-| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 6.714 |
+| Lana | IDN Live | Haii | 2 Des 2026, 17.02 | 6.204 |
+| Greesel | IDN Live | helow | 2 Des 2026, 17.26 | 4.746 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 17.27 | 2.848 |
+| Aralie | IDN Live | absen dulu  | 2 Des 2026, 17.29 | 5.767 |
+| Erine | IDN Live | hai | 2 Des 2026, 17.29 | 8.029 |
+| Lily | IDN Live | Haii makan | 2 Des 2026, 17.53 | 444 |
+| Michie | IDN Live | hi | 2 Des 2026, 17.54 | 298 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Daisy | IDN Live | Hi | 2 Des 2026, 16.53 | 33m | 1.585 | 0 | — | — | 0 |
+| Gita | IDN Live | Gits | 2 Des 2026, 16.47 | 63m | 5.776 | 0 | — | — | 0 |
+| Eli | IDN Live | Letsgow | 2 Des 2026, 16.46 | 67m | 4.840 | 0 | — | — | 0 |
 | Muthe | IDN Live | Hi | 2 Des 2026, 16.18 | 61m | 5.496 | 0 | — | — | 0 |
 | Oniel | IDN Live | saya kembali | 2 Des 2026, 16.15 | 62m | 6.257 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 2 Des 2026, 15.58 | 70m | 5.941 | 0 | — | — | 0 |
