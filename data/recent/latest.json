@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3376",
+    "platform": "idn",
+    "member": {
+      "name": "Lyn",
+      "username": "jkt48_lyn",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ee2e0cc39430cd350beff149bf93ee6d.webp?v=1778756223"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_lyn/live/ayo-ngobrol-bareng-261202152135",
+    "image": "https://cdn.idn.app/livestream/e66a5373802fd0c30fa7b3e84a0cfb32.webp",
+    "started_at": "2026-12-02T08:21:41.000Z",
+    "last_seen_at": "2026-12-02T09:23:30.416Z",
+    "peak_viewers": 2400,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[30, 1202], [31, 1220], [32, 1236], [33, 1255], [34, 1280], [35, 1318], [36, 1355], [37, 1364], [38, 1395], [39, 1445], [40, 1468], [41, 1517], [42, 1555], [43, 1603], [44, 1650], [45, 1703], [46, 1752], [47, 1786], [48, 1822], [49, 1863], [50, 1909], [51, 1946], [52, 1984], [53, 2001], [54, 2050], [55, 2082], [56, 2125], [57, 2161], [58, 2192], [59, 2233], [60, 2265], [61, 2322], [62, 2400]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-02T09:23:30.416Z",
+    "duration_minutes": 62,
+    "last_viewers": 2400,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261202152135"
+  },
+  {
     "id": "idn:alveeria-3375",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 3738,
     "unique_gifters": 0,
     "source_id": "idn:ayo-masuk-261123203652"
-  },
-  {
-    "id": "idn:alveeria-3176",
-    "platform": "idn",
-    "member": {
-      "name": "Fahira",
-      "username": "jkt48_fahira",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3257c82d1a8b5e2b20c9930001735f3.webp?v=1780919570"
-    },
-    "title": "ada apa???",
-    "url": "https://www.idn.app/jkt48_fahira/live/ada-apa-261123203127",
-    "image": "https://cdn.idn.app/livestream/bf07e5d7b80ee0507e489f9bc539cb2b.webp",
-    "started_at": "2026-11-23T13:31:32.000Z",
-    "last_seen_at": "2026-11-23T14:35:37.256Z",
-    "peak_viewers": 4910,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 1], [1, 37], [2, 208], [3, 305], [4, 405], [5, 484], [6, 575], [7, 650], [8, 752], [9, 850], [10, 942], [11, 1040], [12, 1125], [13, 1161], [14, 1225], [15, 1303], [16, 1379], [17, 1454], [18, 1515], [19, 1574], [20, 1633], [21, 1726], [22, 1804], [23, 1874], [24, 1961], [25, 2051], [26, 2113], [27, 2203], [28, 2279], [29, 2313], [30, 2385], [31, 2456], [32, 2517], [33, 2578], [34, 2664], [35, 2746], [36, 2825], [37, 2905], [38, 3011], [39, 3130], [40, 3228], [41, 3325], [42, 3403], [43, 3457], [44, 3518], [45, 3579], [46, 3647], [47, 3725], [48, 3794], [49, 3873], [50, 3963], [51, 4034], [52, 4096], [53, 4171], [54, 4247], [55, 4307], [56, 4363], [57, 4466], [58, 4545], [59, 4620], [60, 4661], [61, 4711], [62, 4765], [63, 4822], [64, 4877]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-23T14:35:37.256Z",
-    "duration_minutes": 64,
-    "last_viewers": 4910,
-    "unique_gifters": 0,
-    "source_id": "idn:ada-apa-261123203127"
   }
 ]

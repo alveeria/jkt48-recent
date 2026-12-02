@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 16.22 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 16.27 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lyn | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 15.21 | 2.322 |
-| Gracie | IDN Live | hiii | 2 Des 2026, 15.58 | 2.508 |
-| Oniel | IDN Live | saya kembali | 2 Des 2026, 16.15 | 794 |
-| Muthe | IDN Live | Hi | 2 Des 2026, 16.18 | 290 |
+| Gracie | IDN Live | hiii | 2 Des 2026, 15.58 | 3.141 |
+| Oniel | IDN Live | saya kembali | 2 Des 2026, 16.15 | 1.906 |
+| Muthe | IDN Live | Hi | 2 Des 2026, 16.18 | 1.313 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lyn | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 15.21 | 62m | 2.400 | 0 | — | — | 0 |
 | Muthe | IDN Live | Hi | 1 Des 2026, 23.13 | 11m | 749 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 22.56 | 28m | 862 | 0 | — | — | 0 |
 | Ribka | IDN Live | P | 1 Des 2026, 22.55 | 29m | 2.269 | 0 | — | — | 0 |
