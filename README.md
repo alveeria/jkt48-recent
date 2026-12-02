@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 19.59 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 20.05 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 965 |
-| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 7.010 |
-| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 8.373 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 4.003 |
-| Ribka | IDN Live | P | 2 Des 2026, 19.41 | 3.925 |
-| Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 2.920 |
-| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 1.115 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 978 |
+| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 7.690 |
+| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 9.093 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 4.832 |
+| Ribka | IDN Live | P | 2 Des 2026, 19.41 | 4.722 |
+| Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 3.570 |
+| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 1.833 |
+| Giaa | IDN Live | p  | 2 Des 2026, 20.02 | 215 |
 
 ## Live terakhir — Des 2026
 
