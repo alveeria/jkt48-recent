@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3378",
+    "platform": "idn",
+    "member": {
+      "name": "Oniel",
+      "username": "jkt48_oniel",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/b00afb482407c122800161b0bab0d04b.webp?v=1778755673"
+    },
+    "title": "saya kembali",
+    "url": "https://www.idn.app/jkt48_oniel/live/saya-kembali-261202161502",
+    "image": "https://cdn.idn.app/livestream/0e5bcb83071ada5f68932b557d915c75.webp",
+    "started_at": "2026-12-02T09:15:08.000Z",
+    "last_seen_at": "2026-12-02T10:16:45.139Z",
+    "peak_viewers": 6257,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 29], [2, 168], [3, 311], [4, 414], [5, 516], [6, 625], [7, 742], [8, 885], [9, 1245], [10, 1522], [11, 1689], [12, 1844], [13, 2014], [14, 2092], [15, 2229], [16, 2355], [17, 2474], [18, 2566], [19, 2677], [20, 2841], [21, 2950], [22, 3046], [23, 3136], [24, 3231], [25, 3342], [26, 3419], [27, 3500], [28, 3571], [29, 3640], [30, 3666], [31, 3739], [32, 3844], [33, 3911], [34, 4004], [35, 4085], [36, 4173], [37, 4254], [38, 4331], [39, 4404], [40, 4483], [41, 4598], [42, 4721], [43, 4822], [44, 4904], [45, 4938], [46, 5011], [47, 5099], [48, 5167], [49, 5226], [50, 5302], [51, 5379], [52, 5472], [53, 5564], [54, 5722], [55, 5812], [56, 5900], [57, 5975], [58, 6044], [59, 6071], [60, 6135], [61, 6196], [62, 6257]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-02T10:16:45.139Z",
+    "duration_minutes": 62,
+    "last_viewers": 6257,
+    "unique_gifters": 0,
+    "source_id": "idn:saya-kembali-261202161502"
+  },
+  {
     "id": "idn:alveeria-3377",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 2393,
     "unique_gifters": 0,
     "source_id": "idn:hayy-hihu-261123204546"
-  },
-  {
-    "id": "idn:alveeria-3178",
-    "platform": "idn",
-    "member": {
-      "name": "Michie",
-      "username": "jkt48_michie",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/618c8c824495bd9efea619a7fee89482.webp?v=1778761704"
-    },
-    "title": "hello",
-    "url": "https://www.idn.app/jkt48_michie/live/hello-261123204332",
-    "image": "https://cdn.idn.app/livestream/129c3cd0e8f59668b01d341c89fdf511.webp",
-    "started_at": "2026-11-23T13:43:38.000Z",
-    "last_seen_at": "2026-11-23T14:35:37.256Z",
-    "peak_viewers": 7679,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 73], [1, 205], [2, 419], [3, 635], [4, 729], [5, 926], [6, 1105], [7, 1309], [8, 1494], [9, 1709], [10, 1884], [11, 2078], [12, 2274], [13, 2481], [14, 2651], [15, 2814], [16, 2952], [17, 3125], [18, 3274], [19, 3400], [20, 3463], [21, 3584], [22, 3744], [23, 3865], [24, 4003], [25, 4129], [26, 4270], [27, 4443], [28, 4626], [29, 4775], [30, 4922], [31, 5044], [32, 5150], [33, 5276], [34, 5412], [35, 5534], [36, 5597], [37, 5715], [38, 5844], [39, 5998], [40, 6143], [41, 6270], [42, 6386], [43, 6519], [44, 6634], [45, 6839], [46, 6994], [47, 7139], [48, 7251], [49, 7350], [50, 7469], [51, 7573], [52, 7679]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-23T14:35:37.256Z",
-    "duration_minutes": 52,
-    "last_viewers": 7679,
-    "unique_gifters": 0,
-    "source_id": "idn:hello-261123204332"
   }
 ]
