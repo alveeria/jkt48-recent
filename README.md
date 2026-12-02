@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 20.20 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 20.25 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 1.013 |
-| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 9.455 |
-| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 10.824 |
-| Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 5.624 |
-| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 3.741 |
-| Giaa | IDN Live | p  | 2 Des 2026, 20.02 | 1.032 |
-| Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 288 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 1.026 |
+| Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 6.245 |
+| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 4.515 |
+| Giaa | IDN Live | p  | 2 Des 2026, 20.02 | 1.538 |
+| Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 1.804 |
+| Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 1.980 |
 
 ## Live terakhir — Des 2026
 
@@ -60,7 +59,9 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Ribka | IDN Live | P | 2 Des 2026, 19.41 | 31m | 5.643 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 33m | 5.870 | 0 | — | — | 0 |
+| Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 68m | 10.904 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 1m | 600 | 0 | — | — | 0 |
+| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 69m | 9.521 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 2 Des 2026, 18.42 | 26m | 3.321 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 2 Des 2026, 18.40 | 32m | 6.139 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 30m | 10.490 | 0 | — | — | 0 |
@@ -96,8 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lyn | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 21.00 | 3m | 280 | 0 | — | — | 0 |
 | Marsha | IDN Live | Plisss | 1 Des 2026, 20.47 | 30m | 7.367 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 1 Des 2026, 20.09 | 67m | 2.888 | 0 | — | — | 0 |
-| Ralyne | IDN Live | HAIII | 1 Des 2026, 19.55 | 65m | 3.712 | 0 | — | — | 0 |
-| Lulu | IDN Live | mlm | 1 Des 2026, 19.41 | 62m | 4.416 | 0 | — | — | 0 |
 
 ## Lisensi
 
