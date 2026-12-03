@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Des 2026, 21.31 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 18.27 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 1.162 |
-| Elin | IDN Live | Hai | 2 Des 2026, 21.09 | 1.320 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 18.00 | 1.552 |
+| Elin | IDN Live | Hai | 3 Des 2026, 18.12 | 803 |
+| Daisy | IDN Live | Hi | 3 Des 2026, 18.00 | 1.989 |
+| Kathrina | IDN Live | wup | 3 Des 2026, 18.00 | 3.557 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Elin | IDN Live | Hai | 2 Des 2026, 21.09 | 22m | 1.320 | 0 | — | — | 0 |
 | Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 43m | 11.387 | 0 | — | — | 0 |
 | Giaa | IDN Live | p  | 2 Des 2026, 20.02 | 37m | 2.789 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 61m | 8.167 | 0 | — | — | 0 |
@@ -62,6 +65,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 68m | 10.904 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 132m | 17.352 | 0 | — | — | 0 |
 | Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 69m | 9.521 | 0 | — | — | 0 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/02 | 2 Des 2026, 18.43 | 168m | 1.162 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 2 Des 2026, 18.42 | 26m | 3.321 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 2 Des 2026, 18.40 | 32m | 6.139 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 30m | 10.490 | 0 | — | — | 0 |
@@ -91,8 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Giaa | IDN Live | p  | 1 Des 2026, 22.41 | 43m | 1.521 | 0 | — | — | 0 |
 | Sona | IDN Live | yayyy | 1 Des 2026, 22.01 | 29m | 2.317 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 1 Des 2026, 21.59 | 85m | 12.260 | 0 | — | — | 0 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 1 Des 2026, 21.53 | 64m | 5.808 | 0 | — | — | 0 |
-| Heidi | IDN Live | malemm | 1 Des 2026, 21.21 | 77m | 3.530 | 0 | — | — | 0 |
 
 ## Lisensi
 
