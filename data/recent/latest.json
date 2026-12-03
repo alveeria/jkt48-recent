@@ -186,6 +186,37 @@
     "source_id": "idn:helow-261203215435"
   },
   {
+    "id": "idn:alveeria-3438",
+    "platform": "idn",
+    "member": {
+      "name": "Jemima",
+      "username": "jkt48_jemima",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/54c286f829c7ff60a713e07d607edcc2.webp?v=1743097513"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_jemima/live/ayo-ngobrol-bareng-261203215230",
+    "image": "https://cdn.idn.app/livestream/617010dd57f7170c59305ef2e5a2f8d8.webp",
+    "started_at": "2026-12-03T14:52:35.000Z",
+    "last_seen_at": "2026-12-03T16:06:32.570Z",
+    "peak_viewers": 6905,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 2], [1, 48], [2, 203], [3, 362], [4, 497], [5, 658], [6, 728], [7, 870], [8, 986], [9, 1110], [10, 1224], [11, 1267], [12, 1403], [13, 1488], [14, 1646], [15, 1833], [16, 1897], [17, 1975], [18, 2152], [19, 2306], [20, 2438], [21, 2587], [22, 2716], [23, 2849], [24, 2973], [25, 3063], [26, 3159], [27, 3269], [28, 3349], [29, 3424], [30, 3510], [31, 3561], [32, 3647], [33, 3738], [34, 3809], [35, 3900], [36, 3978], [37, 4045], [38, 4125], [39, 4224], [40, 4323], [41, 4390], [42, 4491], [43, 4580], [44, 4683], [45, 4752], [46, 4813], [47, 4890], [48, 4976], [49, 5044], [50, 5109], [51, 5175], [52, 5218], [53, 5284], [54, 5345], [55, 5408], [56, 5471], [57, 5533], [58, 5591], [59, 5659], [60, 5723], [61, 5800], [62, 5881], [63, 5954], [64, 6029], [65, 6096], [66, 6123], [67, 6190], [68, 6272], [69, 6362], [70, 6462], [71, 6538], [72, 6614], [73, 6785], [74, 6905]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-03T16:06:32.570Z",
+    "duration_minutes": 74,
+    "last_viewers": 6905,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261203215230"
+  },
+  {
     "id": "idn:alveeria-3430",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 6749,
     "unique_gifters": 0,
     "source_id": "idn:haai-261125222551"
-  },
-  {
-    "id": "idn:alveeria-3234",
-    "platform": "idn",
-    "member": {
-      "name": "Kathrina",
-      "username": "jkt48_kathrina",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/4be4288584db41e48aad4777ce9fa167.webp?v=1778755501"
-    },
-    "title": "yipyip",
-    "url": "https://www.idn.app/jkt48_kathrina/live/yipyip-261125221911",
-    "image": "https://cdn.idn.app/livestream/9d2f388bd335e67f60ec2a062cd947f5.webp",
-    "started_at": "2026-11-25T15:19:17.000Z",
-    "last_seen_at": "2026-11-25T15:36:14.008Z",
-    "peak_viewers": 1192,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 22], [1, 76], [2, 175], [3, 269], [4, 345], [5, 384], [6, 463], [7, 530], [8, 595], [9, 657], [10, 711], [11, 777], [12, 841], [13, 901], [14, 971], [15, 1049], [16, 1127], [17, 1192]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-25T15:36:14.008Z",
-    "duration_minutes": 17,
-    "last_viewers": 1192,
-    "unique_gifters": 0,
-    "source_id": "idn:yipyip-261125221911"
   }
 ]
