@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.15 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.20 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Sona | IDN Live | eh muncul lagi | 3 Des 2026, 21.04 | 5.089 |
-| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 3.600 |
-| Anindya | IDN Live | hlo | 3 Des 2026, 21.35 | 3.966 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 2.849 |
-| Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 4.865 |
-| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 4.221 |
-| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 5.284 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 4.393 |
-| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 2.211 |
-| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 3.333 |
-| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 1.160 |
+| Sona | IDN Live | eh muncul lagi | 3 Des 2026, 21.04 | 5.494 |
+| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 4.002 |
+| Anindya | IDN Live | hlo | 3 Des 2026, 21.35 | 4.457 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 3.349 |
+| Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 5.645 |
+| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 4.994 |
+| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 6.106 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 5.282 |
+| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 2.720 |
+| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 4.260 |
+| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 1.566 |
+| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 359 |
 
 ## Live terakhir — Des 2026
 
