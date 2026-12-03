@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.57 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 23.02 WIB.
 
 ## Interval pembaruan
 
@@ -46,23 +46,24 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 6.684 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 6.055 |
-| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 9.252 |
-| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 10.662 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 9.989 |
-| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 5.430 |
-| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 9.235 |
-| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 3.806 |
-| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 5.393 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 1.652 |
-| Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 679 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 228 |
+| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 6.993 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 6.462 |
+| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 5.902 |
+| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 10.099 |
+| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 4.098 |
+| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 6.062 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 1.975 |
+| Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 868 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 1.394 |
+| Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 328 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 65m | 10.494 | 0 | — | — | 0 |
+| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 65m | 11.167 | 0 | — | — | 0 |
+| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 61m | 9.252 | 0 | — | — | 0 |
 | Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 62m | 10.138 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 3 Des 2026, 21.35 | 64m | 6.112 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 3 Des 2026, 21.30 | 2m | 111 | 0 | — | — | 0 |
@@ -100,9 +101,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Levi | IDN Live | hai | 2 Des 2026, 18.40 | 32m | 6.139 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 18.38 | 30m | 10.490 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 2 Des 2026, 18.38 | 0m | 1 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.36 | 32m | 7.768 | 0 | — | — | 0 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 18.02 | 61m | 6.835 | 0 | — | — | 0 |
-| Ella | IDN Live | yey | 2 Des 2026, 18.02 | 61m | 10.454 | 0 | — | — | 0 |
 
 ## Lisensi
 
