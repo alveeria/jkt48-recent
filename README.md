@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 20.36 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 20.41 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/03 | 3 Des 2026, 18.43 | 925 |
-| Fera | IDN Live | Ayo masuk | 3 Des 2026, 19.02 | 4.516 |
-| Fritzy | IDN Live | packing bwangg | 3 Des 2026, 19.35 | 5.692 |
-| Rara | IDN Live | Hai hai | 3 Des 2026, 19.40 | 2.238 |
-| Lana | IDN Live | Haii | 3 Des 2026, 20.09 | 2.938 |
+| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/03 | 3 Des 2026, 18.43 | 949 |
+| Fritzy | IDN Live | packing bwangg | 3 Des 2026, 19.35 | 6.094 |
+| Rara | IDN Live | Hai hai | 3 Des 2026, 19.40 | 2.554 |
+| Lana | IDN Live | Haii | 3 Des 2026, 20.09 | 3.441 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Maira | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 19.05 | 82m | 3.753 | 0 | — | — | 0 |
+| Fera | IDN Live | Ayo masuk | 3 Des 2026, 19.02 | 97m | 4.661 | 0 | — | — | 0 |
 | Maxine | IDN Live | haai | 3 Des 2026, 19.01 | 79m | 4.055 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 3 Des 2026, 18.12 | 71m | 3.990 | 0 | — | — | 0 |
 | Kathrina | IDN Live | wup | 3 Des 2026, 18.00 | 63m | 7.824 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Oniel | IDN Live | saya kembali | 2 Des 2026, 16.15 | 62m | 6.257 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 2 Des 2026, 15.58 | 70m | 5.941 | 0 | — | — | 0 |
 | Lyn | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 15.21 | 62m | 2.400 | 0 | — | — | 0 |
-| Muthe | IDN Live | Hi | 1 Des 2026, 23.13 | 11m | 749 | 0 | — | — | 0 |
 
 ## Lisensi
 
