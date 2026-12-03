@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 20.10 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 20.15 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/03 | 3 Des 2026, 18.43 | 805 |
-| Maxine | IDN Live | haai | 3 Des 2026, 19.01 | 3.610 |
-| Fera | IDN Live | Ayo masuk | 3 Des 2026, 19.02 | 3.157 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 19.05 | 2.894 |
-| Fritzy | IDN Live | packing bwangg | 3 Des 2026, 19.35 | 3.427 |
-| Rara | IDN Live | Hai hai | 3 Des 2026, 19.40 | 804 |
-| Lana | IDN Live | Haii | 3 Des 2026, 20.09 | 117 |
+| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/03 | 3 Des 2026, 18.43 | 831 |
+| Maxine | IDN Live | haai | 3 Des 2026, 19.01 | 3.806 |
+| Fera | IDN Live | Ayo masuk | 3 Des 2026, 19.02 | 3.471 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 19.05 | 3.186 |
+| Fritzy | IDN Live | packing bwangg | 3 Des 2026, 19.35 | 4.024 |
+| Rara | IDN Live | Hai hai | 3 Des 2026, 19.40 | 1.075 |
+| Lana | IDN Live | Haii | 3 Des 2026, 20.09 | 919 |
 
 ## Live terakhir — Des 2026
 
