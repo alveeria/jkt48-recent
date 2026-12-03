@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 23.59 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 00.02 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 7.263 |
-| Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 2.830 |
-| Eli | IDN Live | Annyeong | 3 Des 2026, 23.06 | 7.474 |
+| Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 2.965 |
+| Eli | IDN Live | Annyeong | 3 Des 2026, 23.06 | 7.821 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 65m | 7.300 | 0 | — | — | 0 |
 | Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 69m | 2.286 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 65m | 4.168 | 0 | — | — | 0 |
 | Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 74m | 9.257 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 61m | 8.167 | 0 | — | — | 0 |
 | Fritzy | IDN Live | fomo | 2 Des 2026, 19.44 | 62m | 8.616 | 0 | — | — | 0 |
 | Ribka | IDN Live | P | 2 Des 2026, 19.41 | 31m | 5.643 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 33m | 5.870 | 0 | — | — | 0 |
 
 ## Lisensi
 
