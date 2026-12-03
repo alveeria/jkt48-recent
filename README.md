@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.25 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.31 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 4.493 |
-| Anindya | IDN Live | hlo | 3 Des 2026, 21.35 | 4.960 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 3.771 |
-| Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 6.367 |
-| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 5.674 |
-| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 6.890 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 6.084 |
-| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 3.147 |
-| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 5.134 |
-| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 1.974 |
-| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 1.610 |
+| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 4.786 |
+| Anindya | IDN Live | hlo | 3 Des 2026, 21.35 | 5.315 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 4.125 |
+| Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 6.920 |
+| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 6.191 |
+| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 7.449 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 6.611 |
+| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 3.509 |
+| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 5.757 |
+| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 2.249 |
+| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 2.390 |
 
 ## Live terakhir — Des 2026
 
