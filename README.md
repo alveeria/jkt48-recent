@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.46 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 22.51 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 6.017 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 5.376 |
-| Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 9.231 |
-| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 8.253 |
-| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 9.477 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 8.797 |
-| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 4.730 |
-| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 8.004 |
-| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 3.349 |
-| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 4.262 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 1.142 |
-| Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 417 |
+| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 6.332 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.52 | 5.691 |
+| Gita | IDN Live | Gits | 3 Des 2026, 21.52 | 9.779 |
+| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 8.764 |
+| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 9.945 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 9.303 |
+| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 5.054 |
+| Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 8.572 |
+| Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 3.577 |
+| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 4.795 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 1.374 |
+| Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 534 |
 
 ## Live terakhir — Des 2026
 
