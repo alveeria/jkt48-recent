@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 23.28 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 23.33 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 8.986 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 3.567 |
-| Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 1.873 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 5.104 |
-| Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 1.683 |
-| Eli | IDN Live | Annyeong | 3 Des 2026, 23.06 | 4.084 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.32 | 3.914 |
+| Giaa | IDN Live | p  | 3 Des 2026, 22.34 | 1.995 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 5.650 |
+| Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 1.847 |
+| Eli | IDN Live | Annyeong | 3 Des 2026, 23.06 | 4.713 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 74m | 9.257 | 0 | — | — | 0 |
 | Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 63m | 4.203 | 0 | — | — | 0 |
 | Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 63m | 10.199 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 65m | 6.049 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Indah | IDN Live | Ayo ngobrol bareng! | 2 Des 2026, 19.40 | 33m | 5.870 | 0 | — | — | 0 |
 | Ekin | IDN Live | sm kak intann | 2 Des 2026, 19.12 | 68m | 10.904 | 0 | — | — | 0 |
 | Delynn | IDN Live | HAI | 2 Des 2026, 19.12 | 132m | 17.352 | 0 | — | — | 0 |
-| Intan | IDN Live | lg sm ekiinn | 2 Des 2026, 19.12 | 69m | 9.521 | 0 | — | — | 0 |
 
 ## Lisensi
 
