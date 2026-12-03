@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 21.23 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 3 Des 2026, 21.28 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jazzy | IDN Live | oi | 3 Des 2026, 20.52 | 2.406 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 20.57 | 3.257 |
-| Ribka | IDN Live | P | 3 Des 2026, 20.57 | 4.513 |
-| Levi | IDN Live | hai | 3 Des 2026, 21.00 | 3.997 |
-| Sona | IDN Live | eh muncul lagi | 3 Des 2026, 21.04 | 1.817 |
-| Erine | IDN Live | hai | 3 Des 2026, 21.07 | 6.127 |
-| Lulu | IDN Live | mlm | 3 Des 2026, 21.12 | 2.042 |
-| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 434 |
+| Jazzy | IDN Live | oi | 3 Des 2026, 20.52 | 2.793 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 20.57 | 3.815 |
+| Ribka | IDN Live | P | 3 Des 2026, 20.57 | 5.364 |
+| Levi | IDN Live | hai | 3 Des 2026, 21.00 | 4.625 |
+| Sona | IDN Live | eh muncul lagi | 3 Des 2026, 21.04 | 2.191 |
+| Erine | IDN Live | hai | 3 Des 2026, 21.07 | 7.397 |
+| Lulu | IDN Live | mlm | 3 Des 2026, 21.12 | 2.637 |
+| Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 654 |
 
 ## Live terakhir — Des 2026
 
