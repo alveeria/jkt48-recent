@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 20.29 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 23.59 WIB.
 
 ## Interval pembaruan
 
@@ -46,20 +46,22 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/04 | 4 Des 2026, 18.44 | 648 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 19.25 | 5.199 |
-| Maxine | IDN Live | iketdua | 4 Des 2026, 19.30 | 3.495 |
-| Giaa | IDN Live | makan  | 4 Des 2026, 19.42 | 1.965 |
-| Ralyne | IDN Live | HAIII | 4 Des 2026, 19.56 | 1.575 |
-| Delynn | IDN Live | Malam  | 4 Des 2026, 20.00 | 5.793 |
-| Fera | IDN Live | Ayo masuk | 4 Des 2026, 20.03 | 926 |
-| Jazzy | IDN Live | 🥷🥷🥷 | 4 Des 2026, 20.13 | 778 |
-| Fahira | IDN Live | ada apa??? | 4 Des 2026, 20.18 | 693 |
+| Nayla | IDN Live | (^^) | 4 Des 2026, 23.03 | 2.408 |
+| Lily | IDN Live | Hai    | 4 Des 2026, 23.19 | 5.748 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Fahira | IDN Live | ada apa??? | 4 Des 2026, 20.18 | 10m | 693 | 0 | — | — | 0 |
+| Jazzy | IDN Live | 🥷🥷🥷 | 4 Des 2026, 20.13 | 15m | 778 | 0 | — | — | 0 |
+| Fera | IDN Live | Ayo masuk | 4 Des 2026, 20.03 | 26m | 926 | 0 | — | — | 0 |
+| Delynn | IDN Live | Malam  | 4 Des 2026, 20.00 | 28m | 5.793 | 0 | — | — | 0 |
+| Ralyne | IDN Live | HAIII | 4 Des 2026, 19.56 | 32m | 1.575 | 0 | — | — | 0 |
+| Giaa | IDN Live | makan  | 4 Des 2026, 19.42 | 46m | 1.965 | 0 | — | — | 0 |
+| Maxine | IDN Live | iketdua | 4 Des 2026, 19.30 | 59m | 3.495 | 0 | — | — | 0 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 19.25 | 63m | 5.199 | 0 | — | — | 0 |
+| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/04 | 4 Des 2026, 18.44 | 105m | 648 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 4 Des 2026, 18.19 | 62m | 4.995 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 4 Des 2026, 18.11 | 33m | 7.291 | 0 | — | — | 0 |
 | Ribka | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.27 | 64m | 11.039 | 0 | — | — | 0 |
@@ -91,15 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Anindya | IDN Live | hlo | 3 Des 2026, 21.35 | 64m | 6.112 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 3 Des 2026, 21.30 | 2m | 111 | 0 | — | — | 0 |
 | Carissa | IDN Live | Poni reveal 🤭✌🏻 | 3 Des 2026, 21.14 | 107m | 6.993 | 0 | — | — | 0 |
-| Lulu | IDN Live | mlm | 3 Des 2026, 21.12 | 60m | 6.850 | 0 | — | — | 0 |
-| Erine | IDN Live | hai | 3 Des 2026, 21.07 | 62m | 14.963 | 0 | — | — | 0 |
-| Sona | IDN Live | eh muncul lagi | 3 Des 2026, 21.04 | 79m | 5.631 | 0 | — | — | 0 |
-| Levi | IDN Live | hai | 3 Des 2026, 21.00 | 64m | 8.293 | 0 | — | — | 0 |
-| Ribka | IDN Live | P | 3 Des 2026, 20.57 | 66m | 10.266 | 0 | — | — | 0 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 20.57 | 65m | 6.882 | 0 | — | — | 0 |
-| Jazzy | IDN Live | oi | 3 Des 2026, 20.52 | 67m | 4.751 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 3 Des 2026, 20.50 | 20m | 1.078 | 0 | — | — | 0 |
-| Lana | IDN Live | Haii | 3 Des 2026, 20.09 | 71m | 7.048 | 0 | — | — | 0 |
 
 ## Lisensi
 
