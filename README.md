@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 18.25 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 18.30 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Danella | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.26 | 4.382 |
-| Muthe | IDN Live | Hi | 4 Des 2026, 17.26 | 10.006 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.26 | 8.045 |
-| Ribka | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.27 | 9.566 |
-| Aralie | IDN Live | absen dulu  | 4 Des 2026, 18.11 | 3.286 |
-| Lulu | IDN Live | hii | 4 Des 2026, 18.19 | 598 |
+| Ribka | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.27 | 10.769 |
+| Aralie | IDN Live | absen dulu  | 4 Des 2026, 18.11 | 4.623 |
+| Lulu | IDN Live | hii | 4 Des 2026, 18.19 | 1.297 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Levi | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.26 | 62m | 8.529 | 0 | — | — | 0 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.26 | 62m | 4.665 | 0 | — | — | 0 |
+| Muthe | IDN Live | Hi | 4 Des 2026, 17.26 | 62m | 10.426 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 4 Des 2026, 17.12 | 66m | 4.811 | 0 | — | — | 0 |
 | Lyn | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.10 | 64m | 4.752 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 4 Des 2026, 16.44 | 77m | 17.915 | 0 | — | — | 0 |
@@ -94,9 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Rara | IDN Live | Hai hai | 3 Des 2026, 19.40 | 65m | 2.803 | 0 | — | — | 0 |
 | Fritzy | IDN Live | packing bwangg | 3 Des 2026, 19.35 | 66m | 6.133 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 19.05 | 82m | 3.753 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 3 Des 2026, 19.02 | 97m | 4.661 | 0 | — | — | 0 |
-| Maxine | IDN Live | haai | 3 Des 2026, 19.01 | 79m | 4.055 | 0 | — | — | 0 |
-| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/03 | 3 Des 2026, 18.43 | 149m | 1.113 | 0 | — | — | 0 |
 
 ## Lisensi
 
