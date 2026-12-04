@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 16.06 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 4 Des 2026, 16.11 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Intan | IDN Live | grwm | 4 Des 2026, 15.00 | 6.831 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 15.02 | 6.813 |
-| Ekin | IDN Live | sm kak intann | 4 Des 2026, 15.02 | 6.869 |
-| Lana | IDN Live | Haii | 4 Des 2026, 15.21 | 4.495 |
+| Lana | IDN Live | Haii | 4 Des 2026, 15.21 | 5.253 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Ekin | IDN Live | sm kak intann | 4 Des 2026, 15.02 | 64m | 6.869 | 0 | — | — | 0 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 15.02 | 63m | 6.813 | 0 | — | — | 0 |
+| Intan | IDN Live | grwm | 4 Des 2026, 15.00 | 67m | 7.023 | 0 | — | — | 0 |
 | Eli | IDN Live | Annyeong | 3 Des 2026, 23.06 | 56m | 7.821 | 0 | — | — | 0 |
 | Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 64m | 2.965 | 0 | — | — | 0 |
 | Nachia | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 22.55 | 65m | 7.300 | 0 | — | — | 0 |
@@ -92,9 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Danella | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 18.00 | 62m | 3.626 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 3 Des 2026, 18.00 | 62m | 4.704 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 2 Des 2026, 21.09 | 22m | 1.320 | 0 | — | — | 0 |
-| Marsha | IDN Live | Plisss | 2 Des 2026, 20.19 | 43m | 11.387 | 0 | — | — | 0 |
-| Giaa | IDN Live | p  | 2 Des 2026, 20.02 | 37m | 2.789 | 0 | — | — | 0 |
-| Anindya | IDN Live | hlo | 2 Des 2026, 19.49 | 61m | 8.167 | 0 | — | — | 0 |
 
 ## Lisensi
 
