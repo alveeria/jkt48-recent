@@ -1,4 +1,86 @@
 {
-  "updated_at": "2026-12-04T07:59:24.817Z",
-  "lives": []
+  "updated_at": "2026-12-04T08:04:34.954Z",
+  "lives": [
+    {
+      "id": "idn:grwm-261204145957",
+      "platform": "idn",
+      "member": {
+        "name": "Intan",
+        "username": "jkt48_intan",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d8906cd39a85bd0a92a38e1dc0733182.webp?v=1743097568"
+      },
+      "title": "grwm",
+      "url": "https://www.idn.app/jkt48_intan/live/grwm-261204145957",
+      "image": "https://cdn.idn.app/livestream/ce78b5b1cc4b9fb430fc60045d32533c.webp",
+      "started_at": "2026-12-04T08:00:04.000Z",
+      "viewers": 866,
+      "last_seen_at": "2026-12-04T08:04:34.253Z",
+      "peak_viewers": 866,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 25], [1, 108], [2, 401], [3, 647], [4, 800], [5, 866]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:ayo-ngobrol-bareng-261204150218",
+      "platform": "idn",
+      "member": {
+        "name": "Jemima",
+        "username": "jkt48_jemima",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/54c286f829c7ff60a713e07d607edcc2.webp?v=1743097513"
+      },
+      "title": "Ayo ngobrol bareng!",
+      "url": "https://www.idn.app/jkt48_jemima/live/ayo-ngobrol-bareng-261204150218",
+      "image": "https://cdn.idn.app/livestream/d08e005649ebbc6a9c9e938154605fdc.webp",
+      "started_at": "2026-12-04T08:02:25.000Z",
+      "viewers": 375,
+      "last_seen_at": "2026-12-04T08:04:34.253Z",
+      "peak_viewers": 375,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 1], [1, 83], [2, 275]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:sm-kak-intann-261204150223",
+      "platform": "idn",
+      "member": {
+        "name": "Ekin",
+        "username": "jkt48_ekin",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/bcd54a4ea423aed142ea0e22ea9258a8.webp?v=1743097485"
+      },
+      "title": "sm kak intann",
+      "url": "https://www.idn.app/jkt48_ekin/live/sm-kak-intann-261204150223",
+      "image": "https://cdn.idn.app/livestream/2c43ef738bdab059e6a385f9e2bd23e8.webp",
+      "started_at": "2026-12-04T08:02:30.000Z",
+      "viewers": 303,
+      "last_seen_at": "2026-12-04T08:04:34.253Z",
+      "peak_viewers": 303,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 0], [1, 55], [2, 225]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/3GzmMqHzNnZY",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
