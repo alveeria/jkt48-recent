@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3448",
+    "platform": "idn",
+    "member": {
+      "name": "Lana",
+      "username": "jkt48_lana",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/a390f0bed11a773710648af657470bb8.webp?v=1778761589"
+    },
+    "title": "Haii",
+    "url": "https://www.idn.app/jkt48_lana/live/haii-261204152108",
+    "image": "https://cdn.idn.app/livestream/3f5f60a5995ee6d6355ce903c56a858c.webp",
+    "started_at": "2026-12-04T08:21:14.000Z",
+    "last_seen_at": "2026-12-04T09:22:35.147Z",
+    "peak_viewers": 6205,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 3], [1, 72], [2, 283], [3, 460], [4, 663], [5, 948], [6, 1128], [7, 1283], [8, 1420], [9, 1528], [10, 1651], [11, 1748], [12, 1798], [13, 1897], [14, 2007], [15, 2111], [16, 2210], [17, 2295], [18, 2394], [19, 2476], [20, 2593], [21, 2692], [22, 2793], [23, 2883], [24, 2963], [25, 3035], [26, 3100], [27, 3168], [28, 3238], [29, 3310], [30, 3381], [31, 3418], [32, 3493], [33, 3579], [34, 3662], [35, 3730], [36, 3801], [37, 3862], [38, 3930], [39, 4003], [40, 4077], [41, 4152], [42, 4215], [43, 4315], [44, 4405], [45, 4495], [46, 4674], [47, 4918], [48, 5043], [49, 5154], [50, 5207], [51, 5301], [52, 5379], [53, 5478], [54, 5562], [55, 5650], [56, 5731], [57, 5826], [58, 5904], [59, 5986], [60, 6080], [61, 6168]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/MVoqsMnedwqz",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-04T09:22:35.147Z",
+    "duration_minutes": 61,
+    "last_viewers": 6205,
+    "unique_gifters": 0,
+    "source_id": "idn:haii-261204152108"
+  },
+  {
     "id": "idn:alveeria-3446",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 4001,
     "unique_gifters": 0,
     "source_id": "idn:grwm-sama-ci-lia-261126142052"
-  },
-  {
-    "id": "idn:alveeria-3249",
-    "platform": "idn",
-    "member": {
-      "name": "Danella",
-      "username": "jkt48_danella",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/be61050d0a932e43131b95020de99eb5.webp?v=1778755347"
-    },
-    "title": "Ayo ngobrol bareng!",
-    "url": "https://www.idn.app/jkt48_danella/live/ayo-ngobrol-bareng-261126141407",
-    "image": "https://cdn.idn.app/livestream/b708f3363a40cd37c0da39add0f35871.webp",
-    "started_at": "2026-11-26T07:14:12.000Z",
-    "last_seen_at": "2026-11-26T08:22:44.681Z",
-    "peak_viewers": 4330,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 7], [2, 59], [3, 114], [4, 172], [5, 224], [6, 314], [7, 426], [8, 542], [9, 641], [10, 706], [11, 769], [12, 845], [13, 929], [14, 1011], [15, 1063], [16, 1099], [17, 1174], [18, 1248], [19, 1336], [20, 1406], [21, 1478], [22, 1563], [23, 1659], [24, 1741], [25, 1808], [26, 1865], [27, 1930], [28, 1992], [29, 2074], [30, 2131], [31, 2193], [32, 2219], [33, 2279], [34, 2334], [35, 2386], [36, 2420], [37, 2463], [38, 2557], [39, 2604], [40, 2718], [41, 2797], [42, 2855], [43, 2916], [44, 2988], [45, 3073], [46, 3146], [47, 3212], [48, 3274], [49, 3332], [50, 3402], [51, 3493], [52, 3540], [53, 3621], [54, 3656], [55, 3691], [56, 3730], [57, 3763], [58, 3806], [59, 3846], [60, 3884], [61, 3930], [62, 4004], [63, 4062], [64, 4129], [65, 4193], [66, 4227], [67, 4261], [68, 4278], [69, 4330]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-26T08:22:44.681Z",
-    "duration_minutes": 69,
-    "last_viewers": 4330,
-    "unique_gifters": 0,
-    "source_id": "idn:ayo-ngobrol-bareng-261126141407"
   }
 ]
