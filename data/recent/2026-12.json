@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3468",
+    "platform": "idn",
+    "member": {
+      "name": "Nayla",
+      "username": "jkt48_nayla",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/910f26252548bf370c7492e9ec668250.webp?v=1778761743"
+    },
+    "title": "(^^)",
+    "url": "https://www.idn.app/jkt48_nayla/live/261204230335",
+    "image": "https://cdn.idn.app/livestream/a71a93dd834d88e359ef8b5a4f133554.webp",
+    "started_at": "2026-12-04T16:03:42.000Z",
+    "last_seen_at": "2026-12-04T17:09:17.483Z",
+    "peak_viewers": 2817,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[51, 2156], [52, 2211], [53, 2261], [54, 2308], [55, 2357], [56, 2408], [57, 2456], [58, 2506], [59, 2552], [60, 2594], [61, 2627], [62, 2672], [63, 2696], [64, 2737], [65, 2776], [66, 2817]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-04T17:09:17.483Z",
+    "duration_minutes": 66,
+    "last_viewers": 2817,
+    "unique_gifters": 0,
+    "source_id": "idn:261204230335"
+  },
+  {
     "id": "idn:alveeria-3459",
     "platform": "idn",
     "member": {
