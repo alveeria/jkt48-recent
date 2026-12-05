@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 5 Des 2026, 16.33 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 5 Des 2026, 16.38 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Indah | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 15.28 | 13.791 |
-| Marsha | IDN Live | Plisss | 5 Des 2026, 15.28 | 14.445 |
-| Delynn | IDN Live | HAI | 5 Des 2026, 15.28 | 14.385 |
-| Lana | IDN Live | Haii | 5 Des 2026, 15.32 | 8.757 |
-| Nala | IDN Live | HEI | 5 Des 2026, 15.43 | 11.827 |
+| Lana | IDN Live | Haii | 5 Des 2026, 15.32 | 10.560 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.38 | 2 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Daisy | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.21 | 8m | 402 | 0 | — | — | 0 |
+| Nala | IDN Live | HEI | 5 Des 2026, 15.43 | 50m | 11.827 | 0 | — | — | 0 |
+| Delynn | IDN Live | HAI | 5 Des 2026, 15.28 | 68m | 15.848 | 0 | — | — | 0 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 15.28 | 66m | 14.415 | 0 | — | — | 0 |
+| Marsha | IDN Live | Plisss | 5 Des 2026, 15.28 | 66m | 14.850 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 5 Des 2026, 15.25 | 66m | 6.389 | 0 | — | — | 0 |
 | Michie | IDN Live | grwm | 5 Des 2026, 14.28 | 63m | 8.679 | 0 | — | — | 0 |
 | Lily | IDN Live | Hai    | 4 Des 2026, 23.19 | 93m | 9.014 | 0 | — | — | 0 |
@@ -92,10 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Trisha | IDN Live | haai | 3 Des 2026, 22.17 | 74m | 9.257 | 0 | — | — | 0 |
 | Rilly | IDN Live | Laipuuuuu | 3 Des 2026, 22.01 | 63m | 4.203 | 0 | — | — | 0 |
 | Ekin | IDN Live | Sama Rilly dan kakak2 | 3 Des 2026, 22.00 | 63m | 10.199 | 0 | — | — | 0 |
-| Gracie | IDN Live | hiii | 3 Des 2026, 21.59 | 65m | 6.049 | 0 | — | — | 0 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 3 Des 2026, 21.56 | 65m | 10.494 | 0 | — | — | 0 |
-| Marsha | IDN Live | Haiiiuuu | 3 Des 2026, 21.55 | 65m | 11.167 | 0 | — | — | 0 |
-| Greesel | IDN Live | helow | 3 Des 2026, 21.54 | 61m | 9.252 | 0 | — | — | 0 |
 
 ## Lisensi
 
