@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3488",
+    "platform": "idn",
+    "member": {
+      "name": "Eli",
+      "username": "jkt48_eli",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/0f4369fe4c881fe2dc077df5d1c6bba2.webp?v=1778756126"
+    },
+    "title": "Annyeong",
+    "url": "https://www.idn.app/jkt48_eli/live/annyeong-261205230948",
+    "image": "https://cdn.idn.app/livestream/d8c029b5adf293033a68c32d3085182c.webp",
+    "started_at": "2026-12-05T16:09:53.000Z",
+    "last_seen_at": "2026-12-05T17:58:01.753Z",
+    "peak_viewers": 4622,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[56, 3187], [57, 3253], [58, 3286], [59, 3322], [60, 3363], [61, 3403], [62, 3431], [63, 3462], [64, 3480], [65, 3491], [66, 3522], [67, 3555], [68, 3575], [69, 3604], [70, 3634], [71, 3659], [72, 3703], [73, 3739], [74, 3765], [75, 3803], [76, 3831], [77, 3866], [78, 3893], [79, 3935], [80, 3966], [81, 3996], [82, 4018], [83, 4046], [84, 4066], [85, 4084], [86, 4104], [87, 4132], [88, 4159], [89, 4180], [90, 4202], [91, 4220], [92, 4240], [93, 4262], [94, 4286], [95, 4306], [96, 4333], [97, 4363], [98, 4393], [99, 4417], [100, 4432], [101, 4457], [102, 4498], [103, 4511], [104, 4524], [105, 4548], [106, 4566], [107, 4588], [108, 4609]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/C93cx9bobpGd",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-05T17:58:01.753Z",
+    "duration_minutes": 108,
+    "last_viewers": 4622,
+    "unique_gifters": 0,
+    "source_id": "idn:annyeong-261205230948"
+  },
+  {
     "id": "idn:alveeria-3487",
     "platform": "idn",
     "member": {
