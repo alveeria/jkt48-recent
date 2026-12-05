@@ -1,4 +1,32 @@
 {
-  "updated_at": "2026-12-05T05:30:14.717Z",
-  "lives": []
+  "updated_at": "2026-12-05T07:35:27.703Z",
+  "lives": [
+    {
+      "id": "idn:grwm-261205142818",
+      "platform": "idn",
+      "member": {
+        "name": "Michie",
+        "username": "jkt48_michie",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/618c8c824495bd9efea619a7fee89482.webp?v=1778761704"
+      },
+      "title": "grwm",
+      "url": "https://www.idn.app/jkt48_michie/live/grwm-261205142818",
+      "image": "https://cdn.idn.app/livestream/9d05fcd080e68de699c5c2f2dc7229eb.webp",
+      "started_at": "2026-12-05T07:28:24.000Z",
+      "viewers": 1656,
+      "last_seen_at": "2026-12-05T07:35:26.741Z",
+      "peak_viewers": 1656,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[2, 470], [3, 729], [4, 1098], [5, 1266], [6, 1366], [7, 1551]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
