@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 5 Des 2026, 20.10 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 00.10 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/05 | 5 Des 2026, 18.49 | 1.149 |
-| Fahira | IDN Live | ada apa??? | 5 Des 2026, 19.06 | 4.568 |
-| Ralyne | IDN Live | HAIII | 5 Des 2026, 19.57 | 654 |
+| Eli | IDN Live | Annyeong | 5 Des 2026, 23.09 | 3.403 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 23.47 | 1.737 |
+| Nayla | IDN Live | Malam | 5 Des 2026, 23.39 | 1.655 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Ralyne | IDN Live | HAIII | 5 Des 2026, 19.57 | 13m | 654 | 0 | — | — | 0 |
+| Fahira | IDN Live | ada apa??? | 5 Des 2026, 19.06 | 64m | 4.568 | 0 | — | — | 0 |
+| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/05 | 5 Des 2026, 18.49 | 81m | 1.149 | 0 | — | — | 0 |
 | Kathrina | IDN Live | temenin pergi | 5 Des 2026, 18.30 | 62m | 6.450 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.44 | 31m | 2.945 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.42 | 1m | 114 | 0 | — | — | 0 |
@@ -91,9 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lana | IDN Live | Haii | 4 Des 2026, 15.21 | 61m | 6.205 | 0 | — | — | 0 |
 | Ekin | IDN Live | sm kak intann | 4 Des 2026, 15.02 | 64m | 6.869 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 15.02 | 63m | 6.813 | 0 | — | — | 0 |
-| Intan | IDN Live | grwm | 4 Des 2026, 15.00 | 67m | 7.023 | 0 | — | — | 0 |
-| Eli | IDN Live | Annyeong | 3 Des 2026, 23.06 | 56m | 7.821 | 0 | — | — | 0 |
-| Nayla | IDN Live | (^^) | 3 Des 2026, 22.57 | 64m | 2.965 | 0 | — | — | 0 |
 
 ## Lisensi
 
