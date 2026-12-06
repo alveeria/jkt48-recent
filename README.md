@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 15.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 16.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lyn | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 14.54 | 3.809 |
-| Aralie | IDN Live | absen dulu  | 6 Des 2026, 15.13 | 9.083 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 15.13 | 6.621 |
-| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/06 | 6 Des 2026, 15.45 | 103 |
+| Aralie | IDN Live | absen dulu  | 6 Des 2026, 15.13 | 9.880 |
+| Levi | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 15.13 | 7.275 |
+| JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/06 | 6 Des 2026, 15.45 | 152 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lyn | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 14.54 | 63m | 3.940 | 0 | — | — | 0 |
 | Delynn | IDN Live | GRWM | 6 Des 2026, 14.22 | 77m | 13.219 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 6 Des 2026, 14.05 | 39m | 2.702 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 13.59 | 77m | 6.797 | 0 | — | — | 0 |
@@ -94,7 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Ribka | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.27 | 64m | 11.039 | 0 | — | — | 0 |
 | Levi | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.26 | 62m | 8.529 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 17.26 | 62m | 4.665 | 0 | — | — | 0 |
-| Muthe | IDN Live | Hi | 4 Des 2026, 17.26 | 62m | 10.426 | 0 | — | — | 0 |
 
 ## Lisensi
 
