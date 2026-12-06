@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 00.05 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 00.10 WIB.
 
 ## Interval pembaruan
 
@@ -46,9 +46,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 4.032 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 23.55 | 690 |
-| Erine | IDN Live | hai | 6 Des 2026, 23.47 | 3.920 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 23.55 | 951 |
+| Erine | IDN Live | hai | 6 Des 2026, 23.47 | 4.550 |
 
 ## Live terakhir — Des 2026
 
@@ -56,7 +55,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Danella | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.10 | 349m | 3.115 | 0 | — | — | 0 |
 | Jessi | IDN Live | hi | 6 Des 2026, 18.08 | 26m | 2.389 | 0 | — | — | 0 |
-| Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 26m | 1.632 | 0 | — | — | 0 |
+| Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 356m | 4.032 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 64m | 3.105 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 60m | 7.317 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 60m | 5.969 | 0 | — | — | 0 |
