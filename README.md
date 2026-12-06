@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 18.40 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 18.45 WIB.
 
 ## Interval pembaruan
 
@@ -46,9 +46,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 7.182 |
-| Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 5.801 |
-| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 2.423 |
+| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 2.737 |
 
 ## Live terakhir — Des 2026
 
@@ -57,6 +55,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Danella | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.10 | 23m | 1.185 | 0 | — | — | 0 |
 | Jessi | IDN Live | hi | 6 Des 2026, 18.08 | 26m | 2.389 | 0 | — | — | 0 |
 | Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 26m | 1.632 | 0 | — | — | 0 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 60m | 7.317 | 0 | — | — | 0 |
+| Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 60m | 5.969 | 0 | — | — | 0 |
 | Ella | IDN Live | yey | 6 Des 2026, 17.31 | 62m | 6.587 | 0 | — | — | 0 |
 | Michie | IDN Live | wow | 6 Des 2026, 16.27 | 31m | 3.164 | 0 | — | — | 0 |
 | JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/06 | 6 Des 2026, 15.45 | 144m | 422 | 0 | — | — | 0 |
@@ -92,8 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Jazzy | IDN Live | 🥷🥷🥷 | 4 Des 2026, 20.13 | 15m | 778 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 4 Des 2026, 20.03 | 26m | 926 | 0 | — | — | 0 |
 | Delynn | IDN Live | Malam  | 4 Des 2026, 20.00 | 28m | 5.793 | 0 | — | — | 0 |
-| Ralyne | IDN Live | HAIII | 4 Des 2026, 19.56 | 32m | 1.575 | 0 | — | — | 0 |
-| Giaa | IDN Live | makan  | 4 Des 2026, 19.42 | 46m | 1.965 | 0 | — | — | 0 |
 
 ## Lisensi
 
