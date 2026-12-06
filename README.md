@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 18.50 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 18.55 WIB.
 
 ## Interval pembaruan
 
@@ -46,7 +46,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 2.973 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
@@ -55,6 +55,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Danella | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.10 | 23m | 1.185 | 0 | — | — | 0 |
 | Jessi | IDN Live | hi | 6 Des 2026, 18.08 | 26m | 2.389 | 0 | — | — | 0 |
 | Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 26m | 1.632 | 0 | — | — | 0 |
+| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 64m | 3.105 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 60m | 7.317 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 60m | 5.969 | 0 | — | — | 0 |
 | Ella | IDN Live | yey | 6 Des 2026, 17.31 | 62m | 6.587 | 0 | — | — | 0 |
@@ -91,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fahira | IDN Live | ada apa??? | 4 Des 2026, 20.18 | 10m | 693 | 0 | — | — | 0 |
 | Jazzy | IDN Live | 🥷🥷🥷 | 4 Des 2026, 20.13 | 15m | 778 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 4 Des 2026, 20.03 | 26m | 926 | 0 | — | — | 0 |
-| Delynn | IDN Live | Malam  | 4 Des 2026, 20.00 | 28m | 5.793 | 0 | — | — | 0 |
 
 ## Lisensi
 
