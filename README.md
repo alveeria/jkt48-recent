@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 18.34 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 6 Des 2026, 18.40 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ella | IDN Live | yey | 6 Des 2026, 17.31 | 6.587 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 6.714 |
-| Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 5.332 |
-| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 2.181 |
-| Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 1.632 |
-| Jessi | IDN Live | hi | 6 Des 2026, 18.08 | 2.389 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.10 | 1.185 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 7.182 |
+| Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 5.801 |
+| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 2.423 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Danella | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.10 | 23m | 1.185 | 0 | — | — | 0 |
+| Jessi | IDN Live | hi | 6 Des 2026, 18.08 | 26m | 2.389 | 0 | — | — | 0 |
+| Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 26m | 1.632 | 0 | — | — | 0 |
+| Ella | IDN Live | yey | 6 Des 2026, 17.31 | 62m | 6.587 | 0 | — | — | 0 |
 | Michie | IDN Live | wow | 6 Des 2026, 16.27 | 31m | 3.164 | 0 | — | — | 0 |
 | JKT48 | IDN Live | KIRA-KIRA GIRLS - 2026/12/06 | 6 Des 2026, 15.45 | 144m | 422 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 6 Des 2026, 15.13 | 63m | 12.100 | 0 | — | — | 0 |
@@ -94,10 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Delynn | IDN Live | Malam  | 4 Des 2026, 20.00 | 28m | 5.793 | 0 | — | — | 0 |
 | Ralyne | IDN Live | HAIII | 4 Des 2026, 19.56 | 32m | 1.575 | 0 | — | — | 0 |
 | Giaa | IDN Live | makan  | 4 Des 2026, 19.42 | 46m | 1.965 | 0 | — | — | 0 |
-| Maxine | IDN Live | iketdua | 4 Des 2026, 19.30 | 59m | 3.495 | 0 | — | — | 0 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 4 Des 2026, 19.25 | 63m | 5.199 | 0 | — | — | 0 |
-| JKT48 | IDN Live | Cara Meminum Ramune - 2026/12/04 | 4 Des 2026, 18.44 | 105m | 648 | 0 | — | — | 0 |
-| Lulu | IDN Live | hii | 4 Des 2026, 18.19 | 62m | 4.995 | 0 | — | — | 0 |
 
 ## Lisensi
 
