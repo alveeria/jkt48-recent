@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3508",
+    "platform": "idn",
+    "member": {
+      "name": "Muthe",
+      "username": "jkt48_muthe",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2c80aa74f8816d0b98562d912d6e9ac1.webp?v=1778755639"
+    },
+    "title": "Hi",
+    "url": "https://www.idn.app/jkt48_muthe/live/hi-261207105523",
+    "image": "https://cdn.idn.app/livestream/1e29c360a81cf3851c72c8c75d7d3409.webp",
+    "started_at": "2026-12-07T03:55:27.000Z",
+    "last_seen_at": "2026-12-07T04:55:17.372Z",
+    "peak_viewers": 4458,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 2], [1, 28], [2, 123], [3, 215], [4, 278], [5, 342], [6, 536], [7, 624], [8, 807], [9, 1268], [10, 1442], [11, 1592], [12, 1709], [13, 1768], [14, 1877], [15, 1949], [16, 2022], [17, 2105], [18, 2192], [19, 2273], [20, 2334], [21, 2397], [22, 2469], [23, 2538], [24, 2614], [25, 2674], [26, 2731], [27, 2795], [28, 2846], [29, 2897], [30, 2938], [31, 2967], [32, 3024], [33, 3066], [34, 3150], [35, 3260], [36, 3370], [37, 3488], [38, 3560], [39, 3608], [40, 3654], [41, 3709], [42, 3754], [43, 3799], [44, 3845], [45, 3883], [46, 3930], [47, 3981], [48, 4019], [49, 4053], [50, 4079], [51, 4121], [52, 4161], [53, 4198], [54, 4235], [55, 4279], [56, 4326], [57, 4356], [58, 4397], [59, 4427], [60, 4458]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/vhoHIReOw6Av",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-07T04:55:17.372Z",
+    "duration_minutes": 60,
+    "last_viewers": 4458,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261207105523"
+  },
+  {
     "id": "idn:alveeria-3507",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 6202,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261128161208"
-  },
-  {
-    "id": "idn:alveeria-3311",
-    "platform": "idn",
-    "member": {
-      "name": "JKT48",
-      "username": "jkt48-official",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/82baca53b222467300863a9f63b08d1b.webp?v=1731060895"
-    },
-    "title": "JKT48 2nd Generation Special Stage",
-    "url": "https://www.idn.app/jkt48-official/live/jkt48-2nd-generation-special-stage-261125134508",
-    "image": "https://cdn.idn.app/livestream/0b76ca72be2c45b66e7c52d5bcb15fc0.webp",
-    "started_at": "2026-11-28T08:44:44.000Z",
-    "last_seen_at": "2026-11-28T11:31:54.126Z",
-    "peak_viewers": 3593,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[90, 2752], [91, 2755], [92, 2769], [93, 2783], [94, 2795], [95, 2808], [96, 2820], [97, 2827], [98, 2836], [99, 2845], [100, 2859], [101, 2875], [102, 2885], [103, 2895], [104, 2915], [105, 2925], [106, 2943], [107, 2955], [108, 2967], [109, 2973], [110, 2980], [111, 2988], [112, 2999], [113, 3006], [114, 3029], [115, 3049], [116, 3064], [117, 3072], [118, 3080], [119, 3097], [120, 3107], [121, 3120], [122, 3136], [123, 3150], [124, 3162], [125, 3179], [126, 3192], [127, 3205], [128, 3217], [129, 3233], [130, 3239], [131, 3254], [132, 3263], [133, 3267], [134, 3271], [135, 3279], [136, 3297], [137, 3313], [138, 3333], [139, 3339], [140, 3351], [141, 3368], [142, 3386], [143, 3401], [144, 3412], [145, 3427], [146, 3432], [147, 3439], [148, 3442], [149, 3454], [150, 3464], [151, 3473], [152, 3476], [153, 3485], [154, 3497], [155, 3501], [156, 3506], [157, 3518], [158, 3525], [159, 3532], [160, 3536], [161, 3550], [162, 3557], [163, 3559], [164, 3566], [165, 3570], [166, 3581], [167, 3588]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-28T11:31:54.126Z",
-    "duration_minutes": 167,
-    "last_viewers": 3593,
-    "unique_gifters": 0,
-    "source_id": "idn:jkt48-2nd-generation-special-stage-261125134508"
   }
 ]
