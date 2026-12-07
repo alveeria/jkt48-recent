@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.56 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 17.02 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 3.558 |
-| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 4.004 |
-| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 3.087 |
-| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 4.099 |
-| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 2.255 |
-| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 1.225 |
-| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 3.405 |
+| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 3.799 |
+| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 3.356 |
+| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 4.440 |
+| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 2.511 |
+| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 1.379 |
+| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 3.827 |
+| Maxine | IDN Live | hi | 7 Des 2026, 17.01 | 2 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 61m | 4.048 | 0 | — | — | 0 |
 | Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 63m | 3.112 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 63m | 4.988 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 62m | 17.210 | 0 | — | — | 0 |
@@ -97,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.44 | 31m | 2.945 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.42 | 1m | 114 | 0 | — | — | 0 |
 | Lyn | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.41 | 38m | 3.008 | 0 | — | — | 0 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.38 | 64m | 4.678 | 0 | — | — | 0 |
 
 ## Lisensi
 
