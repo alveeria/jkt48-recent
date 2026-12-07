@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 15.54 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 15.59 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fera | IDN Live | Ayo masuk | 7 Des 2026, 15.07 | 5.218 |
-| Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 13.708 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.11 | 8.687 |
-| Erine | IDN Live | hai | 7 Des 2026, 15.11 | 13.740 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 3.255 |
-| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 685 |
-| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 11 |
+| Fera | IDN Live | Ayo masuk | 7 Des 2026, 15.07 | 5.500 |
+| Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 14.598 |
+| Levi | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.11 | 9.210 |
+| Erine | IDN Live | hai | 7 Des 2026, 15.11 | 14.573 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 3.603 |
+| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 925 |
+| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 267 |
+| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 273 |
 
 ## Live terakhir — Des 2026
 
