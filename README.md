@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 17.27 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 17.33 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 3.680 |
-| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 2.200 |
-| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 5.599 |
-| Maxine | IDN Live | hi | 7 Des 2026, 17.01 | 1.497 |
+| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 3.987 |
+| Maxine | IDN Live | hi | 7 Des 2026, 17.01 | 1.884 |
+| Carissa | IDN Live | P!!!!! 🫰🏻 | 7 Des 2026, 17.30 | 128 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 66m | 5.819 | 0 | — | — | 0 |
+| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 68m | 2.299 | 0 | — | — | 0 |
 | Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 70m | 5.075 | 0 | — | — | 0 |
 | Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 84m | 4.382 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 61m | 4.048 | 0 | — | — | 0 |
@@ -93,8 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Eli | IDN Live | Annyeong | 5 Des 2026, 23.09 | 108m | 4.622 | 0 | — | — | 0 |
 | Ralyne | IDN Live | HAIII | 5 Des 2026, 19.57 | 13m | 654 | 0 | — | — | 0 |
 | Fahira | IDN Live | ada apa??? | 5 Des 2026, 19.06 | 64m | 4.568 | 0 | — | — | 0 |
-| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/05 | 5 Des 2026, 18.49 | 81m | 1.149 | 0 | — | — | 0 |
-| Kathrina | IDN Live | temenin pergi | 5 Des 2026, 18.30 | 62m | 6.450 | 0 | — | — | 0 |
 
 ## Lisensi
 
