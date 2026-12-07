@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.41 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.46 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 3.043 |
-| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 2.902 |
-| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 3.300 |
-| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 2.415 |
-| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 3.015 |
-| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 1.459 |
-| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 782 |
-| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 2.132 |
+| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 3.138 |
+| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 3.562 |
+| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 2.618 |
+| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 3.394 |
+| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 1.752 |
+| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 947 |
+| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 2.588 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 63m | 3.112 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 63m | 4.988 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 62m | 17.210 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 7 Des 2026, 15.11 | 61m | 17.300 | 0 | — | — | 0 |
@@ -98,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.42 | 1m | 114 | 0 | — | — | 0 |
 | Lyn | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.41 | 38m | 3.008 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.38 | 64m | 4.678 | 0 | — | — | 0 |
-| Daisy | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.21 | 8m | 402 | 0 | — | — | 0 |
 
 ## Lisensi
 
