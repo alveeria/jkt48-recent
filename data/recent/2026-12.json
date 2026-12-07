@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3520",
+    "platform": "idn",
+    "member": {
+      "name": "Jazzy",
+      "username": "jkt48_jazzy",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/3295fea28675bc331f3a2138013693d5.webp?v=1786712915"
+    },
+    "title": "jeji pokonya",
+    "url": "https://www.idn.app/jkt48_jazzy/live/jeji-pokonya-261207160230",
+    "image": "https://cdn.idn.app/livestream/a36eac499f56125a3dadbbf9c24f8ba7.webp",
+    "started_at": "2026-12-07T09:02:43.000Z",
+    "last_seen_at": "2026-12-07T10:12:54.082Z",
+    "peak_viewers": 5075,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 17], [2, 85], [3, 143], [4, 213], [5, 244], [6, 305], [7, 387], [8, 449], [9, 511], [10, 568], [11, 650], [12, 744], [13, 847], [14, 944], [15, 1017], [16, 1121], [17, 1212], [18, 1286], [19, 1365], [20, 1466], [21, 1516], [22, 1593], [23, 1678], [24, 1779], [25, 1860], [26, 1943], [27, 2031], [28, 2133], [29, 2237], [30, 2315], [31, 2408], [32, 2504], [33, 2590], [34, 2674], [35, 2715], [36, 2780], [37, 2858], [38, 2933], [39, 3015], [40, 3084], [41, 3161], [42, 3241], [43, 3320], [44, 3394], [45, 3465], [46, 3544], [47, 3631], [48, 3731], [49, 3799], [50, 3848], [51, 3902], [52, 3955], [53, 4012], [54, 4060], [55, 4142], [56, 4231], [57, 4288], [58, 4349], [59, 4398], [60, 4476], [61, 4555], [62, 4626], [63, 4688], [64, 4733], [65, 4800], [66, 4830], [67, 4872], [68, 4925], [69, 4986], [70, 5046]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/AxffR6zxB39X",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-07T10:12:54.082Z",
+    "duration_minutes": 70,
+    "last_viewers": 5075,
+    "unique_gifters": 0,
+    "source_id": "idn:jeji-pokonya-261207160230"
+  },
+  {
     "id": "idn:alveeria-3519",
     "platform": "idn",
     "member": {
