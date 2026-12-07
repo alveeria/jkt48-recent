@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.25 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.31 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 2.341 |
-| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 2.085 |
-| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 2.473 |
-| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 1.630 |
-| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 1.734 |
-| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 408 |
-| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 103 |
-| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 28 |
+| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 2.651 |
+| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 2.410 |
+| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 2.767 |
+| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 1.934 |
+| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 2.183 |
+| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 783 |
+| Rara | IDN Live | Yupp | 7 Des 2026, 16.22 | 338 |
+| Kathrina | IDN Live | temenin pergi | 7 Des 2026, 16.25 | 737 |
 
 ## Live terakhir — Des 2026
 
