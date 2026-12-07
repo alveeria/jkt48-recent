@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3529",
+    "platform": "idn",
+    "member": {
+      "name": "Eli",
+      "username": "jkt48_eli",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/0f4369fe4c881fe2dc077df5d1c6bba2.webp?v=1778756126"
+    },
+    "title": "Annyeong",
+    "url": "https://www.idn.app/jkt48_eli/live/annyeong-261207194542",
+    "image": "https://cdn.idn.app/livestream/56c4e3c4275400a9270a6a8201a997f0.webp",
+    "started_at": "2026-12-07T12:45:47.000Z",
+    "last_seen_at": "2026-12-07T12:53:07.754Z",
+    "peak_viewers": 851,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 16], [2, 125], [3, 194], [4, 253], [5, 384], [6, 523], [7, 658]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/C93cx9bobpGd",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-07T12:53:07.754Z",
+    "duration_minutes": 7,
+    "last_viewers": 851,
+    "unique_gifters": 0,
+    "source_id": "idn:annyeong-261207194542"
+  },
+  {
     "id": "idn:alveeria-3527",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 8132,
     "unique_gifters": 0,
     "source_id": "idn:absen-dulu-261130153915"
-  },
-  {
-    "id": "idn:alveeria-3329",
-    "platform": "idn",
-    "member": {
-      "name": "Oniel",
-      "username": "jkt48_oniel",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/b00afb482407c122800161b0bab0d04b.webp?v=1778755673"
-    },
-    "title": "saya kembali",
-    "url": "https://www.idn.app/jkt48_oniel/live/saya-kembali-261130151027",
-    "image": "https://cdn.idn.app/livestream/d03d55df67923c4d5acb1df3b1d861c7.webp",
-    "started_at": "2026-11-30T08:10:33.000Z",
-    "last_seen_at": "2026-11-30T09:19:38.928Z",
-    "peak_viewers": 6259,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 1], [1, 35], [2, 157], [3, 261], [4, 338], [5, 417], [6, 516], [7, 646], [8, 850], [9, 978], [10, 1121], [11, 1218], [12, 1316], [13, 1420], [14, 1501], [15, 1584], [16, 1643], [17, 1702], [18, 1783], [19, 1867], [20, 1939], [21, 2000], [22, 2062], [23, 2125], [24, 2184], [25, 2251], [26, 2284], [27, 2345], [28, 2405], [29, 2457], [30, 2518], [31, 2606], [32, 2927], [33, 3007], [34, 3117], [35, 3387], [36, 3473], [37, 3623], [38, 3719], [39, 3823], [40, 3959], [41, 4088], [42, 4183], [43, 4263], [44, 4342], [45, 4431], [46, 4522], [47, 4617], [48, 4711], [49, 4812], [50, 4863], [51, 4954], [52, 5059], [53, 5145], [54, 5242], [55, 5312], [56, 5397], [57, 5473], [58, 5538], [59, 5613], [60, 5667], [61, 5721], [62, 5800], [63, 5865], [64, 5943], [65, 6010], [66, 6061], [67, 6095], [68, 6177], [69, 6227]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-30T09:19:38.928Z",
-    "duration_minutes": 69,
-    "last_viewers": 6259,
-    "unique_gifters": 0,
-    "source_id": "idn:saya-kembali-261130151027"
   }
 ]
