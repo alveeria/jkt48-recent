@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3507",
+    "platform": "idn",
+    "member": {
+      "name": "Intan",
+      "username": "jkt48_intan",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d8906cd39a85bd0a92a38e1dc0733182.webp?v=1743097568"
+    },
+    "title": "ngapain keekk",
+    "url": "https://www.idn.app/jkt48_intan/live/ngapain-keekk-261207093924",
+    "image": "https://cdn.idn.app/livestream/1b9f0a2a7d498d4cdb4d0810b82ef335.webp",
+    "started_at": "2026-12-07T02:39:29.000Z",
+    "last_seen_at": "2026-12-07T04:00:14.668Z",
+    "peak_viewers": 5570,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[1, 12], [2, 260], [3, 586], [4, 937], [5, 1103], [6, 1233], [7, 1343], [8, 1434], [9, 1537], [10, 1640], [11, 1726], [12, 1819], [13, 1905], [14, 1977], [15, 2058], [16, 2131], [17, 2262], [18, 2327], [19, 2418], [20, 2497], [21, 2589], [22, 2667], [23, 2739], [24, 2824], [25, 2896], [26, 2952], [27, 3008], [28, 3072], [29, 3129], [30, 3192], [31, 3248], [32, 3302], [33, 3364], [34, 3419], [35, 3468], [36, 3489], [37, 3552], [38, 3608], [39, 3662], [40, 3714], [41, 3751], [42, 3799], [43, 3841], [44, 3872], [45, 3910], [46, 3961], [47, 4013], [48, 4051], [49, 4106], [50, 4137], [51, 4189], [52, 4225], [53, 4275], [54, 4299], [55, 4350], [56, 4405], [57, 4460], [58, 4505], [59, 4555], [60, 4608], [61, 4644], [62, 4687], [63, 4741], [64, 4790], [65, 4828], [66, 4879], [67, 4929], [68, 4990], [69, 5039], [70, 5083], [71, 5131], [72, 5179], [73, 5197], [74, 5239], [75, 5273], [76, 5317], [77, 5355], [78, 5421], [79, 5486], [80, 5530], [81, 5570]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-07T04:00:14.668Z",
+    "duration_minutes": 81,
+    "last_viewers": 5570,
+    "unique_gifters": 0,
+    "source_id": "idn:ngapain-keekk-261207093924"
+  },
+  {
     "id": "idn:alveeria-3506",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 3593,
     "unique_gifters": 0,
     "source_id": "idn:jkt48-2nd-generation-special-stage-261125134508"
-  },
-  {
-    "id": "idn:alveeria-3307",
-    "platform": "idn",
-    "member": {
-      "name": "Levi",
-      "username": "jkt48_levi",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/8837c76a4b89b253cc04fb60f4af2ab6.webp?v=1778755566"
-    },
-    "title": "hai",
-    "url": "https://www.idn.app/jkt48_levi/live/hai-261128143326",
-    "image": "https://cdn.idn.app/livestream/4b2c55176af0c40402665d71bbefcbce.webp",
-    "started_at": "2026-11-28T07:33:32.000Z",
-    "last_seen_at": "2026-11-28T07:33:50.342Z",
-    "peak_viewers": 7,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 7]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/OXXx1CJlpbVD",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-11-28T07:33:50.342Z",
-    "duration_minutes": 0,
-    "last_viewers": 7,
-    "unique_gifters": 0,
-    "source_id": "idn:hai-261128143326"
   }
 ]
