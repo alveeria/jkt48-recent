@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.15 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 7 Des 2026, 16.20 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fera | IDN Live | Ayo masuk | 7 Des 2026, 15.07 | 6.772 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 4.726 |
-| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 1.767 |
-| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 1.399 |
-| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 1.645 |
-| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 994 |
-| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 847 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 4.988 |
+| Lyn | IDN Live | hi | 7 Des 2026, 15.40 | 2.067 |
+| Ralyne | IDN Live | HAIII | 7 Des 2026, 15.54 | 1.748 |
+| Bella | IDN Live | Hellooo | 7 Des 2026, 15.57 | 2.070 |
+| Sona | IDN Live | haloooo | 7 Des 2026, 16.00 | 1.338 |
+| Jazzy | IDN Live | jeji pokonya | 7 Des 2026, 16.02 | 1.286 |
+| Fahira | IDN Live | ada apa??? | 7 Des 2026, 16.20 | 1 |
 
 ## Live terakhir — Des 2026
 
@@ -61,6 +61,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 62m | 17.210 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 7 Des 2026, 15.11 | 61m | 17.300 | 0 | — | — | 0 |
 | Levi | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.11 | 61m | 10.986 | 0 | — | — | 0 |
+| Fera | IDN Live | Ayo masuk | 7 Des 2026, 15.07 | 71m | 6.879 | 0 | — | — | 0 |
 | Michie | IDN Live | wow | 7 Des 2026, 15.03 | 33m | 8.333 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 14.30 | 63m | 5.715 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 7 Des 2026, 13.54 | 67m | 6.541 | 0 | — | — | 0 |
@@ -97,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lia | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.38 | 64m | 4.678 | 0 | — | — | 0 |
 | Daisy | IDN Live | Ayo ngobrol bareng! | 5 Des 2026, 16.21 | 8m | 402 | 0 | — | — | 0 |
 | Nala | IDN Live | HEI | 5 Des 2026, 15.43 | 50m | 11.827 | 0 | — | — | 0 |
-| Lana | IDN Live | Haii | 5 Des 2026, 15.32 | 109m | 14.820 | 0 | — | — | 0 |
 
 ## Lisensi
 
