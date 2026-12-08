@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 15.48 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 15.54 WIB.
 
 ## Interval pembaruan
 
@@ -46,9 +46,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 7.931 |
-| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 8.368 |
-| Jessi | IDN Live | helo | 8 Des 2026, 15.43 | 598 |
+| Jessi | IDN Live | helo | 8 Des 2026, 15.43 | 1.306 |
 
 ## Live terakhir — Des 2026
 
@@ -57,6 +55,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Jessi | IDN Live | helo | 8 Des 2026, 15.39 | 0m | 0 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 15.07 | 32m | 5.194 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.54 | 12m | 3.785 | 0 | — | — | 0 |
+| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 56m | 8.537 | 0 | — | — | 0 |
+| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 66m | 8.354 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 8 Des 2026, 14.36 | 39m | 2.987 | 0 | — | — | 0 |
 | Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 40m | 5.283 | 0 | — | — | 0 |
 | Danella | IDN Live | yu | 8 Des 2026, 14.23 | 30m | 1.983 | 0 | — | — | 0 |
@@ -92,8 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lia | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 14.30 | 63m | 5.715 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 7 Des 2026, 13.54 | 67m | 6.541 | 0 | — | — | 0 |
 | Muthe | IDN Live | Hi | 7 Des 2026, 10.55 | 60m | 4.458 | 0 | — | — | 0 |
-| Intan | IDN Live | ngapain keekk | 7 Des 2026, 09.39 | 81m | 5.570 | 0 | — | — | 0 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 23.55 | 68m | 2.988 | 0 | — | — | 0 |
 
 ## Lisensi
 
