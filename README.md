@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 15.02 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 15.07 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jemima | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.12 | 6.594 |
-| Maxine | IDN Live | jreng | 8 Des 2026, 14.01 | 4.934 |
-| Giaa | IDN Live | p | 8 Des 2026, 14.36 | 1.687 |
-| Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 4.464 |
-| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 2.268 |
-| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 1.819 |
-| Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.54 | 2.210 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.12 | 6.891 |
+| Maxine | IDN Live | jreng | 8 Des 2026, 14.01 | 5.210 |
+| Giaa | IDN Live | p | 8 Des 2026, 14.36 | 2.192 |
+| Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 4.868 |
+| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 2.980 |
+| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 3.306 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.54 | 3.785 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 15.07 | 5 |
 
 ## Live terakhir — Des 2026
 
