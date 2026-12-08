@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 18.23 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 18.28 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Aralie | IDN Live | absen dulu  | 8 Des 2026, 17.43 | 12.420 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 17.43 | 9.404 |
-| Erine | IDN Live | hai | 8 Des 2026, 17.46 | 13.201 |
-| Ribka | IDN Live | P | 8 Des 2026, 17.50 | 6.743 |
-| Lana | IDN Live | Haii | 8 Des 2026, 17.53 | 5.205 |
-| Nayla | IDN Live | Hai | 8 Des 2026, 18.01 | 2.262 |
+| Aralie | IDN Live | absen dulu  | 8 Des 2026, 17.43 | 13.742 |
+| Levi | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 17.43 | 10.259 |
+| Ribka | IDN Live | P | 8 Des 2026, 17.50 | 7.491 |
+| Lana | IDN Live | Haii | 8 Des 2026, 17.53 | 5.799 |
+| Nayla | IDN Live | Hai | 8 Des 2026, 18.01 | 2.638 |
+| Erine | IDN Live | hai | 8 Des 2026, 18.27 | 428 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Erine | IDN Live | hai | 8 Des 2026, 17.46 | 38m | 13.375 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 17.00 | 37m | 1.985 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 8 Des 2026, 16.24 | 63m | 4.976 | 0 | — | — | 0 |
 | JKT48 | IDN Live | TEMEN MASAK EP.2 | 8 Des 2026, 15.57 | 93m | 11.904 | 0 | — | — | 0 |
@@ -96,7 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 62m | 17.210 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 7 Des 2026, 15.11 | 61m | 17.300 | 0 | — | — | 0 |
 | Levi | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.11 | 61m | 10.986 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 7 Des 2026, 15.07 | 71m | 6.879 | 0 | — | — | 0 |
 
 ## Lisensi
 
