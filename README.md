@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 16.50 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 16.55 WIB.
 
 ## Interval pembaruan
 
@@ -46,8 +46,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | TEMEN MASAK EP.2 | 8 Des 2026, 15.57 | 8.352 |
-| Oniel | IDN Live | sebelum vc😚 | 8 Des 2026, 16.24 | 2.491 |
+| JKT48 | IDN Live | TEMEN MASAK EP.2 | 8 Des 2026, 15.57 | 8.846 |
+| Oniel | IDN Live | sebelum vc😚 | 8 Des 2026, 16.24 | 2.820 |
 
 ## Live terakhir — Des 2026
 
