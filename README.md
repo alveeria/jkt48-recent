@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 15.12 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 15.17 WIB.
 
 ## Interval pembaruan
 
@@ -46,20 +46,20 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jemima | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.12 | 7.195 |
-| Maxine | IDN Live | jreng | 8 Des 2026, 14.01 | 5.549 |
-| Giaa | IDN Live | p | 8 Des 2026, 14.36 | 2.658 |
-| Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 5.283 |
-| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 3.611 |
-| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 4.262 |
-| Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 15.07 | 990 |
+| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 4.431 |
+| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 5.148 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 15.07 | 2.250 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.54 | 12m | 3.785 | 0 | — | — | 0 |
+| Giaa | IDN Live | p | 8 Des 2026, 14.36 | 39m | 2.987 | 0 | — | — | 0 |
+| Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 40m | 5.283 | 0 | — | — | 0 |
 | Danella | IDN Live | yu | 8 Des 2026, 14.23 | 30m | 1.983 | 0 | — | — | 0 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.12 | 61m | 7.323 | 0 | — | — | 0 |
+| Maxine | IDN Live | jreng | 8 Des 2026, 14.01 | 72m | 5.592 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 13.14 | 87m | 7.984 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 20.30 | 1m | 55 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 7 Des 2026, 20.19 | 12m | 664 | 0 | — | — | 0 |
@@ -94,10 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Raisha | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 23.55 | 68m | 2.988 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 6 Des 2026, 23.47 | 64m | 8.053 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.10 | 349m | 3.115 | 0 | — | — | 0 |
-| Jessi | IDN Live | hi | 6 Des 2026, 18.08 | 26m | 2.389 | 0 | — | — | 0 |
-| Daisy | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 18.08 | 356m | 4.032 | 0 | — | — | 0 |
-| Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 64m | 3.105 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 60m | 7.317 | 0 | — | — | 0 |
 
 ## Lisensi
 
