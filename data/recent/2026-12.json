@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3537",
+    "platform": "idn",
+    "member": {
+      "name": "Olla",
+      "username": "jkt48_olla",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/76a2fcff460e27571b5abe640d269819.webp?v=1778755935"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_olla/live/ayo-ngobrol-bareng-261208131450",
+    "image": "https://cdn.idn.app/livestream/a31fc96e802ed5265c702103de8ead6c.webp",
+    "started_at": "2026-12-08T06:14:55.000Z",
+    "last_seen_at": "2026-12-08T07:41:48.204Z",
+    "peak_viewers": 7984,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[82, 7583], [83, 7694], [84, 7782], [85, 7853], [86, 7916], [87, 7984]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/SK28AfS4UtdL",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-08T07:41:48.204Z",
+    "duration_minutes": 87,
+    "last_viewers": 7984,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261208131450"
+  },
+  {
     "id": "idn:alveeria-3530",
     "platform": "idn",
     "member": {
