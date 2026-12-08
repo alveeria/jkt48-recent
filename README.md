@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 14.52 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 14.57 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jemima | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.12 | 5.863 |
-| Maxine | IDN Live | jreng | 8 Des 2026, 14.01 | 4.195 |
-| Giaa | IDN Live | p | 8 Des 2026, 14.36 | 928 |
-| Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 3.401 |
-| Danella | IDN Live | yu | 8 Des 2026, 14.23 | 1.920 |
-| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 876 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.12 | 6.221 |
+| Maxine | IDN Live | jreng | 8 Des 2026, 14.01 | 4.558 |
+| Giaa | IDN Live | p | 8 Des 2026, 14.36 | 1.272 |
+| Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 3.910 |
+| Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 1.537 |
+| Greesel | IDN Live | helow | 8 Des 2026, 14.54 | 423 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 14.54 | 478 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Danella | IDN Live | yu | 8 Des 2026, 14.23 | 30m | 1.983 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 13.14 | 87m | 7.984 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 20.30 | 1m | 55 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hi | 7 Des 2026, 20.19 | 12m | 664 | 0 | — | — | 0 |
@@ -96,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Elin | IDN Live | Hai | 6 Des 2026, 17.49 | 64m | 3.105 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 6 Des 2026, 17.41 | 60m | 7.317 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 6 Des 2026, 17.41 | 60m | 5.969 | 0 | — | — | 0 |
-| Ella | IDN Live | yey | 6 Des 2026, 17.31 | 62m | 6.587 | 0 | — | — | 0 |
 
 ## Lisensi
 
