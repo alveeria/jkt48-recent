@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 18.44 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 8 Des 2026, 18.49 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Aralie | IDN Live | absen dulu  | 8 Des 2026, 17.43 | 16.274 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 17.43 | 12.550 |
-| Ribka | IDN Live | P | 8 Des 2026, 17.50 | 9.551 |
-| Lana | IDN Live | Haii | 8 Des 2026, 17.53 | 7.835 |
-| Nayla | IDN Live | Hai | 8 Des 2026, 18.01 | 4.300 |
-| Erine | IDN Live | hai | 8 Des 2026, 18.27 | 4.538 |
+| Aralie | IDN Live | absen dulu  | 8 Des 2026, 17.43 | 16.989 |
+| Ribka | IDN Live | P | 8 Des 2026, 17.50 | 10.226 |
+| Lana | IDN Live | Haii | 8 Des 2026, 17.53 | 8.376 |
+| Nayla | IDN Live | Hai | 8 Des 2026, 18.01 | 4.824 |
+| Erine | IDN Live | hai | 8 Des 2026, 18.27 | 5.462 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Erine | IDN Live | hai | 8 Des 2026, 17.46 | 38m | 13.375 | 0 | — | — | 0 |
+| Levi | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 17.43 | 62m | 12.716 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 17.00 | 37m | 1.985 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 8 Des 2026, 16.24 | 63m | 4.976 | 0 | — | — | 0 |
 | JKT48 | IDN Live | TEMEN MASAK EP.2 | 8 Des 2026, 15.57 | 93m | 11.904 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.17 | 63m | 4.988 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 7 Des 2026, 15.11 | 62m | 17.210 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 7 Des 2026, 15.11 | 61m | 17.300 | 0 | — | — | 0 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 7 Des 2026, 15.11 | 61m | 10.986 | 0 | — | — | 0 |
 
 ## Lisensi
 
