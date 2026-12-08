@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3548",
+    "platform": "idn",
+    "member": {
+      "name": "Jessi",
+      "username": "jkt48_jessi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/dfa51cbb14d8a3185c35228f1f765ae5.webp?v=1778755467"
+    },
+    "title": "helo",
+    "url": "https://www.idn.app/jkt48_jessi/live/helo-261208154301",
+    "image": "https://cdn.idn.app/livestream/3886ba52ded6cf3d1aea79bfae86b130.webp",
+    "started_at": "2026-12-08T08:43:07.000Z",
+    "last_seen_at": "2026-12-08T09:49:14.447Z",
+    "peak_viewers": 5318,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 2], [1, 45], [2, 171], [3, 272], [4, 429], [5, 525], [6, 598], [7, 722], [8, 846], [9, 1005], [10, 1209], [11, 1306], [12, 1405], [13, 1444], [14, 1612], [15, 1706], [16, 1790], [17, 1875], [18, 1970], [19, 2082], [20, 2170], [21, 2240], [22, 2312], [23, 2384], [24, 2464], [25, 2541], [26, 2624], [27, 2710], [28, 2788], [29, 2863], [30, 2894], [31, 2957], [32, 3023], [33, 3105], [34, 3200], [35, 3268], [36, 3350], [37, 3460], [38, 3559], [39, 3643], [40, 3706], [41, 3765], [42, 3830], [43, 3930], [44, 4010], [45, 4067], [46, 4135], [47, 4167], [48, 4247], [49, 4319], [50, 4400], [51, 4462], [52, 4527], [53, 4606], [54, 4662], [55, 4717], [56, 4768], [57, 4816], [58, 4860], [59, 4924], [60, 4989], [61, 5061], [62, 5115], [63, 5140], [64, 5196], [65, 5252], [66, 5302]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-08T09:49:14.447Z",
+    "duration_minutes": 66,
+    "last_viewers": 5318,
+    "unique_gifters": 0,
+    "source_id": "idn:helo-261208154301"
+  },
+  {
     "id": "idn:alveeria-3545",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 3832,
     "unique_gifters": 0,
     "source_id": "idn:hellooo-261201165659"
-  },
-  {
-    "id": "idn:alveeria-3349",
-    "platform": "idn",
-    "member": {
-      "name": "Carissa",
-      "username": "jkt48_carissa",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/be7df69330e6c87a93d6b484dad4620c.webp?v=1779706174"
-    },
-    "title": "☺️✌🏻",
-    "url": "https://www.idn.app/jkt48_carissa/live/261201164002",
-    "image": "https://cdn.idn.app/livestream/06b28725ee8c582973836e4b605604f2.webp",
-    "started_at": "2026-12-01T09:40:07.000Z",
-    "last_seen_at": "2026-12-01T11:01:29.978Z",
-    "peak_viewers": 3838,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[65, 3061], [66, 3108], [67, 3166], [68, 3213], [69, 3263], [70, 3286], [71, 3314], [72, 3366], [73, 3428], [74, 3473], [75, 3518], [76, 3556], [77, 3599], [78, 3650], [79, 3736], [80, 3780], [81, 3824]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/uFfgGxueaWlO",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-01T11:01:29.978Z",
-    "duration_minutes": 81,
-    "last_viewers": 3838,
-    "unique_gifters": 0,
-    "source_id": "idn:261201164002"
   }
 ]
