@@ -1,1 +1,86 @@
-{}
+{
+  "idn:absen-dulu-261208174329": {
+    "id": "idn:absen-dulu-261208174329",
+    "platform": "idn",
+    "member": {
+      "name": "Aralie",
+      "username": "jkt48_aralie",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/71e9df185dcc84e99ddf1dc97cc37467.webp?v=1778755244"
+    },
+    "title": "absen dulu ",
+    "url": "https://www.idn.app/jkt48_aralie/live/absen-dulu-261208174329",
+    "image": "https://cdn.idn.app/livestream/d77a6d11203c30c5b5b6ca2555695979.webp",
+    "started_at": "2026-12-08T10:43:34.000Z",
+    "viewers": 787,
+    "last_seen_at": "2026-12-08T10:47:35.133Z",
+    "peak_viewers": 787,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 33], [1, 121], [2, 357], [3, 549], [4, 657]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  },
+  "idn:ayo-ngobrol-bareng-261208174325": {
+    "id": "idn:ayo-ngobrol-bareng-261208174325",
+    "platform": "idn",
+    "member": {
+      "name": "Levi",
+      "username": "jkt48_levi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/8837c76a4b89b253cc04fb60f4af2ab6.webp?v=1778755566"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_levi/live/ayo-ngobrol-bareng-261208174325",
+    "image": "https://cdn.idn.app/livestream/4d15ce066c5074ffd86ea48461c46609.webp",
+    "started_at": "2026-12-08T10:43:31.000Z",
+    "viewers": 639,
+    "last_seen_at": "2026-12-08T10:47:35.133Z",
+    "peak_viewers": 639,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 16], [1, 77], [2, 247], [3, 333], [4, 510]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/OXXx1CJlpbVD",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  },
+  "idn:hai-261208174611": {
+    "id": "idn:hai-261208174611",
+    "platform": "idn",
+    "member": {
+      "name": "Erine",
+      "username": "jkt48_erine",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d1cdcab90bc683da3f2e421af73c52b7.webp?v=1778755392"
+    },
+    "title": "hai",
+    "url": "https://www.idn.app/jkt48_erine/live/hai-261208174611",
+    "image": "https://cdn.idn.app/livestream/a47ef9afa3f1d9927fc325ab2b880931.webp",
+    "started_at": "2026-12-08T10:46:18.000Z",
+    "viewers": 309,
+    "last_seen_at": "2026-12-08T10:47:35.133Z",
+    "peak_viewers": 309,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 10], [1, 132]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/6hjihgZ20wwR",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
