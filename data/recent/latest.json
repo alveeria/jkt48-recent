@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3567",
+    "platform": "idn",
+    "member": {
+      "name": "Rilly",
+      "username": "jkt48_rilly",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/5e38d8edf838fca332ba020f7bb73ec2.webp?v=1743097350"
+    },
+    "title": "SMA CITOOO",
+    "url": "https://www.idn.app/jkt48_rilly/live/sma-citooo-261209143350",
+    "image": "https://cdn.idn.app/livestream/b2402442cb0b41ae4420d222b41d465a.webp",
+    "started_at": "2026-12-09T07:33:55.000Z",
+    "last_seen_at": "2026-12-09T08:39:00.901Z",
+    "peak_viewers": 4122,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[1, 15], [2, 75], [3, 168], [4, 275], [5, 448], [6, 561], [7, 631], [8, 708], [9, 762], [10, 824], [11, 881], [12, 934], [13, 993], [14, 1052], [15, 1113], [16, 1141], [17, 1205], [18, 1255], [19, 1297], [20, 1355], [21, 1417], [22, 1460], [23, 1512], [24, 1582], [25, 1692], [26, 1812], [27, 1957], [28, 2048], [29, 2195], [30, 2312], [31, 2411], [32, 2447], [33, 2532], [34, 2581], [35, 2632], [36, 2678], [37, 2740], [38, 2792], [39, 2847], [40, 2887], [41, 2925], [42, 2961], [43, 3014], [44, 3060], [45, 3101], [46, 3157], [47, 3196], [48, 3227], [49, 3291], [50, 3372], [51, 3444], [52, 3519], [53, 3581], [54, 3619], [55, 3665], [56, 3708], [57, 3744], [58, 3780], [59, 3812], [60, 3852], [61, 3894], [62, 3949], [63, 3995], [64, 4015], [65, 4073]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-09T08:39:00.901Z",
+    "duration_minutes": 65,
+    "last_viewers": 4122,
+    "unique_gifters": 0,
+    "source_id": "idn:sma-citooo-261209143350"
+  },
+  {
     "id": "idn:alveeria-3565",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 5808,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261201215330"
-  },
-  {
-    "id": "idn:alveeria-3368",
-    "platform": "idn",
-    "member": {
-      "name": "Heidi",
-      "username": "jkt48_heidi",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3c7e04aaf311e80759ac3cc2acf6569.webp?v=1779088220"
-    },
-    "title": "malemm",
-    "url": "https://www.idn.app/jkt48_heidi/live/malemm-261201212124",
-    "image": "https://cdn.idn.app/livestream/3add4a999c7e0aef8f1e12ed78b62b59.webp",
-    "started_at": "2026-12-01T14:21:32.000Z",
-    "last_seen_at": "2026-12-01T15:38:42.578Z",
-    "peak_viewers": 3530,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 17], [1, 60], [2, 103], [3, 184], [4, 229], [5, 285], [6, 357], [7, 432], [8, 483], [9, 526], [10, 572], [11, 633], [12, 683], [13, 729], [14, 775], [15, 821], [16, 861], [17, 900], [18, 930], [19, 960], [20, 978], [21, 1009], [22, 1045], [23, 1080], [24, 1116], [25, 1149], [26, 1179], [27, 1223], [28, 1269], [29, 1300], [30, 1336], [31, 1384], [32, 1417], [33, 1449], [34, 1493], [35, 1549], [36, 1590], [37, 1634], [38, 1653], [39, 1708], [40, 1754], [41, 1810], [42, 1858], [43, 1904], [44, 1952], [45, 2004], [46, 2041], [47, 2082], [48, 2141], [49, 2195], [50, 2251], [51, 2309], [52, 2377], [53, 2406], [54, 2461], [55, 2514], [56, 2559], [57, 2627], [58, 2704], [59, 2772], [60, 2825], [61, 2877], [62, 2934], [63, 2974], [64, 3018], [65, 3068], [66, 3126], [67, 3162], [68, 3203], [69, 3256], [70, 3298], [71, 3327], [72, 3347], [73, 3384], [74, 3424], [75, 3450], [76, 3479], [77, 3516]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/RlEQ5n2DKXVz",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-01T15:38:42.578Z",
-    "duration_minutes": 77,
-    "last_viewers": 3530,
-    "unique_gifters": 0,
-    "source_id": "idn:malemm-261201212124"
   }
 ]

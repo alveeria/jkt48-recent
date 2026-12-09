@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3567",
+    "platform": "idn",
+    "member": {
+      "name": "Rilly",
+      "username": "jkt48_rilly",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/5e38d8edf838fca332ba020f7bb73ec2.webp?v=1743097350"
+    },
+    "title": "SMA CITOOO",
+    "url": "https://www.idn.app/jkt48_rilly/live/sma-citooo-261209143350",
+    "image": "https://cdn.idn.app/livestream/b2402442cb0b41ae4420d222b41d465a.webp",
+    "started_at": "2026-12-09T07:33:55.000Z",
+    "last_seen_at": "2026-12-09T08:39:00.901Z",
+    "peak_viewers": 4122,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[1, 15], [2, 75], [3, 168], [4, 275], [5, 448], [6, 561], [7, 631], [8, 708], [9, 762], [10, 824], [11, 881], [12, 934], [13, 993], [14, 1052], [15, 1113], [16, 1141], [17, 1205], [18, 1255], [19, 1297], [20, 1355], [21, 1417], [22, 1460], [23, 1512], [24, 1582], [25, 1692], [26, 1812], [27, 1957], [28, 2048], [29, 2195], [30, 2312], [31, 2411], [32, 2447], [33, 2532], [34, 2581], [35, 2632], [36, 2678], [37, 2740], [38, 2792], [39, 2847], [40, 2887], [41, 2925], [42, 2961], [43, 3014], [44, 3060], [45, 3101], [46, 3157], [47, 3196], [48, 3227], [49, 3291], [50, 3372], [51, 3444], [52, 3519], [53, 3581], [54, 3619], [55, 3665], [56, 3708], [57, 3744], [58, 3780], [59, 3812], [60, 3852], [61, 3894], [62, 3949], [63, 3995], [64, 4015], [65, 4073]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-09T08:39:00.901Z",
+    "duration_minutes": 65,
+    "last_viewers": 4122,
+    "unique_gifters": 0,
+    "source_id": "idn:sma-citooo-261209143350"
+  },
+  {
     "id": "idn:alveeria-3566",
     "platform": "idn",
     "member": {
