@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 14.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 15.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Gracie | IDN Live | hiii | 9 Des 2026, 13.44 | 5.168 |
-| Michie | IDN Live | hihihi | 9 Des 2026, 14.23 | 5.065 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 2.295 |
-| Rilly | IDN Live | SMA CITOOO | 9 Des 2026, 14.33 | 1.437 |
-| Bella | IDN Live | Hellooo | 9 Des 2026, 14.45 | 508 |
+| Gracie | IDN Live | hiii | 9 Des 2026, 13.44 | 5.586 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 3.008 |
+| Rilly | IDN Live | SMA CITOOO | 9 Des 2026, 14.33 | 1.877 |
+| Bella | IDN Live | Hellooo | 9 Des 2026, 14.45 | 1.026 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Michie | IDN Live | hihihi | 9 Des 2026, 14.23 | 34m | 5.438 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 9 Des 2026, 12.22 | 61m | 2.888 | 0 | — | — | 0 |
 | Sona | IDN Live | makan | 9 Des 2026, 11.57 | 71m | 2.984 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 19.28 | 48m | 2.022 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Gita | IDN Live | Gits | 7 Des 2026, 18.32 | 61m | 6.008 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 7 Des 2026, 18.30 | 79m | 6.930 | 0 | — | — | 0 |
 | Carissa | IDN Live | P!!!!! 🫰🏻 | 7 Des 2026, 17.30 | 67m | 2.455 | 0 | — | — | 0 |
-| Maxine | IDN Live | hi | 7 Des 2026, 17.01 | 80m | 4.561 | 0 | — | — | 0 |
 
 ## Lisensi
 
