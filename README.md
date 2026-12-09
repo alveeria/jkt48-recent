@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 14.44 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 14.49 WIB.
 
 ## Interval pembaruan
 
@@ -46,10 +46,11 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Gracie | IDN Live | hiii | 9 Des 2026, 13.44 | 4.449 |
-| Michie | IDN Live | hihihi | 9 Des 2026, 14.23 | 3.693 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 1.408 |
-| Rilly | IDN Live | SMA CITOOO | 9 Des 2026, 14.33 | 881 |
+| Gracie | IDN Live | hiii | 9 Des 2026, 13.44 | 4.837 |
+| Michie | IDN Live | hihihi | 9 Des 2026, 14.23 | 4.438 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 1.900 |
+| Rilly | IDN Live | SMA CITOOO | 9 Des 2026, 14.33 | 1.174 |
+| Bella | IDN Live | Hellooo | 9 Des 2026, 14.45 | 242 |
 
 ## Live terakhir — Des 2026
 
