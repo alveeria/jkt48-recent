@@ -1,1 +1,58 @@
-{}
+{
+  "idn:hii-261209122223": {
+    "id": "idn:hii-261209122223",
+    "platform": "idn",
+    "member": {
+      "name": "Lulu",
+      "username": "jkt48_lulu",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/36ba8026da4af74247c2a8ddf919b6d3.webp?v=1778755600"
+    },
+    "title": "hii",
+    "url": "https://www.idn.app/jkt48_lulu/live/hii-261209122223",
+    "image": "https://cdn.idn.app/livestream/a546ccdbcf5b658025dd9f9d72d1432b.webp",
+    "started_at": "2026-12-09T05:22:29.000Z",
+    "viewers": 1331,
+    "last_seen_at": "2026-12-09T05:40:55.052Z",
+    "peak_viewers": 1331,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[13, 1013], [14, 1049], [15, 1129], [16, 1190], [17, 1253], [18, 1299]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  },
+  "idn:makan-261209115728": {
+    "id": "idn:makan-261209115728",
+    "platform": "idn",
+    "member": {
+      "name": "Sona",
+      "username": "jkt48_sona",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
+    },
+    "title": "makan",
+    "url": "https://www.idn.app/jkt48_sona/live/makan-261209115728",
+    "image": "https://cdn.idn.app/livestream/287979e914821b36fd0012fb8e1ea3c1.webp",
+    "started_at": "2026-12-09T04:57:33.000Z",
+    "viewers": 2154,
+    "last_seen_at": "2026-12-09T05:40:55.052Z",
+    "peak_viewers": 2154,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[38, 1938], [39, 1958], [40, 2011], [41, 2053], [42, 2101], [43, 2140]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
