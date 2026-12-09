@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3563",
+    "platform": "idn",
+    "member": {
+      "name": "Sona",
+      "username": "jkt48_sona",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
+    },
+    "title": "makan",
+    "url": "https://www.idn.app/jkt48_sona/live/makan-261209115728",
+    "image": "https://cdn.idn.app/livestream/287979e914821b36fd0012fb8e1ea3c1.webp",
+    "started_at": "2026-12-09T04:57:33.000Z",
+    "last_seen_at": "2026-12-09T06:08:18.260Z",
+    "peak_viewers": 2984,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[38, 1938], [39, 1958], [40, 2011], [41, 2053], [42, 2101], [43, 2140], [44, 2166], [45, 2194], [46, 2230], [47, 2266], [48, 2279], [49, 2310], [50, 2341], [51, 2369], [52, 2395], [53, 2432], [54, 2463], [55, 2490], [56, 2527], [57, 2563], [58, 2589], [59, 2625], [60, 2662], [61, 2686], [62, 2719], [63, 2757], [64, 2770], [65, 2806], [66, 2834], [67, 2869], [68, 2887], [69, 2921], [70, 2960], [71, 2984]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-09T06:08:18.260Z",
+    "duration_minutes": 71,
+    "last_viewers": 2984,
+    "unique_gifters": 0,
+    "source_id": "idn:makan-261209115728"
+  },
+  {
     "id": "idn:alveeria-3562",
     "platform": "idn",
     "member": {
