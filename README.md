@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 15.41 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 15.46 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 5.493 |
-| Bella | IDN Live | Hellooo | 9 Des 2026, 14.45 | 4.054 |
-| Gita | IDN Live | Gits | 9 Des 2026, 15.16 | 2.736 |
-| Aralie | IDN Live | absen dulu  | 9 Des 2026, 15.23 | 4.063 |
-| Erine | IDN Live | hai | 9 Des 2026, 15.23 | 4.528 |
-| Lana | IDN Live | Haii | 9 Des 2026, 15.29 | 1.742 |
+| Bella | IDN Live | Hellooo | 9 Des 2026, 14.45 | 4.800 |
+| Gita | IDN Live | Gits | 9 Des 2026, 15.16 | 3.382 |
+| Aralie | IDN Live | absen dulu  | 9 Des 2026, 15.23 | 5.498 |
+| Erine | IDN Live | hai | 9 Des 2026, 15.23 | 5.911 |
+| Lana | IDN Live | Haii | 9 Des 2026, 15.29 | 2.447 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Rilly | IDN Live | SMA CITOOO | 9 Des 2026, 14.33 | 65m | 4.122 | 0 | — | — | 0 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 70m | 5.624 | 0 | — | — | 0 |
 | Michie | IDN Live | hihihi | 9 Des 2026, 14.23 | 34m | 5.438 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 9 Des 2026, 13.44 | 75m | 5.586 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 9 Des 2026, 12.22 | 61m | 2.888 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lana | IDN Live | Haii | 7 Des 2026, 20.05 | 26m | 5.154 | 0 | — | — | 0 |
 | Eli | IDN Live | Annyeong | 7 Des 2026, 19.53 | 38m | 4.145 | 0 | — | — | 0 |
 | Eli | IDN Live | Annyeong | 7 Des 2026, 19.45 | 7m | 851 | 0 | — | — | 0 |
-| Gita | IDN Live | Gits | 7 Des 2026, 18.32 | 61m | 6.008 | 0 | — | — | 0 |
 
 ## Lisensi
 
