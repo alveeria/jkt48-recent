@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3564",
+    "platform": "idn",
+    "member": {
+      "name": "Lulu",
+      "username": "jkt48_lulu",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/36ba8026da4af74247c2a8ddf919b6d3.webp?v=1778755600"
+    },
+    "title": "hii",
+    "url": "https://www.idn.app/jkt48_lulu/live/hii-261209122223",
+    "image": "https://cdn.idn.app/livestream/a546ccdbcf5b658025dd9f9d72d1432b.webp",
+    "started_at": "2026-12-09T05:22:29.000Z",
+    "last_seen_at": "2026-12-09T06:23:16.721Z",
+    "peak_viewers": 2888,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[13, 1013], [14, 1049], [15, 1129], [16, 1190], [17, 1253], [18, 1299], [19, 1355], [20, 1405], [21, 1430], [22, 1469], [23, 1510], [24, 1557], [25, 1606], [26, 1651], [27, 1690], [28, 1733], [29, 1780], [30, 1820], [31, 1868], [32, 1911], [33, 1956], [34, 1998], [35, 2040], [36, 2073], [37, 2097], [38, 2136], [39, 2175], [40, 2217], [41, 2259], [42, 2310], [43, 2358], [44, 2401], [45, 2445], [46, 2479], [47, 2542], [48, 2578], [49, 2612], [50, 2633], [51, 2664], [52, 2686], [53, 2696], [54, 2720], [55, 2742], [56, 2762], [57, 2787], [58, 2814], [59, 2840], [60, 2858], [61, 2888]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-09T06:23:16.721Z",
+    "duration_minutes": 61,
+    "last_viewers": 2888,
+    "unique_gifters": 0,
+    "source_id": "idn:hii-261209122223"
+  },
+  {
     "id": "idn:alveeria-3563",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 280,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261201210023"
-  },
-  {
-    "id": "idn:alveeria-3365",
-    "platform": "idn",
-    "member": {
-      "name": "Marsha",
-      "username": "jkt48_marsha",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/fca5baa79d491e3ae5767af905c1b25b.webp?v=1778756256"
-    },
-    "title": "Plisss",
-    "url": "https://www.idn.app/jkt48_marsha/live/plisss-261201204753",
-    "image": "https://cdn.idn.app/livestream/7f16f084c9d06f2e8e9035d98dd1277b.webp",
-    "started_at": "2026-12-01T13:47:57.000Z",
-    "last_seen_at": "2026-12-01T14:18:24.858Z",
-    "peak_viewers": 7367,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 68], [2, 356], [3, 552], [4, 733], [5, 923], [6, 1078], [7, 1267], [8, 1509], [9, 1951], [10, 2377], [11, 2667], [12, 3096], [13, 3357], [14, 3690], [15, 3793], [16, 4023], [17, 4323], [18, 4539], [19, 4782], [20, 4969], [21, 5176], [22, 5401], [23, 5572], [24, 5824], [25, 6078], [26, 6271], [27, 6489], [28, 6714], [29, 6927], [30, 7162]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-01T14:18:24.858Z",
-    "duration_minutes": 30,
-    "last_viewers": 7367,
-    "unique_gifters": 0,
-    "source_id": "idn:plisss-261201204753"
   }
 ]
