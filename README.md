@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 18.01 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 9 Des 2026, 18.06 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Elin | IDN Live | Hai | 9 Des 2026, 16.46 | 3.728 |
-| Carissa | IDN Live | Mau makannn  | 9 Des 2026, 17.10 | 2.926 |
-| Jazzy | IDN Live | jeji pokonya | 9 Des 2026, 17.11 | 2.461 |
-| Daisy | IDN Live | Hellowww | 9 Des 2026, 17.22 | 1.616 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 17.33 | 2.154 |
-| Rara | IDN Live | Hiii | 9 Des 2026, 17.44 | 725 |
-| Fahira | IDN Live | ada apa??? | 9 Des 2026, 17.40 | 1.014 |
+| Carissa | IDN Live | Mau makannn  | 9 Des 2026, 17.10 | 3.113 |
+| Jazzy | IDN Live | jeji pokonya | 9 Des 2026, 17.11 | 2.628 |
+| Daisy | IDN Live | Hellowww | 9 Des 2026, 17.22 | 1.780 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 17.33 | 2.433 |
+| Rara | IDN Live | Hiii | 9 Des 2026, 17.44 | 898 |
+| Fahira | IDN Live | ada apa??? | 9 Des 2026, 17.40 | 1.257 |
 
 ## Live terakhir — Des 2026
 
@@ -60,6 +59,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Fahira | IDN Live | ada apa??? | 9 Des 2026, 17.40 | 8m | 518 | 0 | — | — | 0 |
 | Lily | IDN Live | Hi    | 9 Des 2026, 16.51 | 53m | 6.522 | 0 | — | — | 0 |
+| Elin | IDN Live | Hai | 9 Des 2026, 16.46 | 77m | 3.775 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 9 Des 2026, 16.28 | 0m | 41 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 9 Des 2026, 16.26 | 1m | 414 | 0 | — | — | 0 |
 | Fritzy | IDN Live | ehheheh | 9 Des 2026, 16.15 | 64m | 5.739 | 0 | — | — | 0 |
@@ -97,7 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fritzy | IDN Live | HII | 8 Des 2026, 14.45 | 66m | 8.354 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 8 Des 2026, 14.36 | 39m | 2.987 | 0 | — | — | 0 |
 | Intan | IDN Live | p ulg | 8 Des 2026, 14.32 | 40m | 5.283 | 0 | — | — | 0 |
-| Danella | IDN Live | yu | 8 Des 2026, 14.23 | 30m | 1.983 | 0 | — | — | 0 |
 
 ## Lisensi
 
