@@ -1,4 +1,32 @@
 {
-  "updated_at": "2026-12-09T06:42:51.288Z",
-  "lives": []
+  "updated_at": "2026-12-09T06:48:01.566Z",
+  "lives": [
+    {
+      "id": "idn:hiii-261209134408",
+      "platform": "idn",
+      "member": {
+        "name": "Gracie",
+        "username": "jkt48_gracie",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/b54dbd0f2ccde80f7fc4d40c575eed24.webp?v=1778761482"
+      },
+      "title": "hiii",
+      "url": "https://www.idn.app/jkt48_gracie/live/hiii-261209134408",
+      "image": "https://cdn.idn.app/livestream/0e4d90e96dec943a882cd630e6855f8b.webp",
+      "started_at": "2026-12-09T06:44:14.000Z",
+      "viewers": 488,
+      "last_seen_at": "2026-12-09T06:48:00.523Z",
+      "peak_viewers": 488,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 5], [1, 47], [2, 143], [3, 215], [4, 488]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/pTnhWstYE6z6",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
