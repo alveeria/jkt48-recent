@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 20.08 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 20.13 WIB.
 
 ## Interval pembaruan
 
@@ -46,10 +46,10 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Trisha | IDN Live | haai | 10 Des 2026, 18.37 | 11.075 |
-| Nayla | IDN Live | ないら | 10 Des 2026, 18.37 | 7.108 |
-| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 534 |
-| Gracie | IDN Live | hiii | 10 Des 2026, 20.01 | 1.238 |
+| Trisha | IDN Live | haai | 10 Des 2026, 18.37 | 11.799 |
+| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 553 |
+| Gracie | IDN Live | hiii | 10 Des 2026, 20.01 | 1.903 |
+| Michie | IDN Live | hihihi | 10 Des 2026, 20.09 | 1.102 |
 
 ## Live terakhir — Des 2026
 
@@ -59,6 +59,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Gita | IDN Live | Gits | 10 Des 2026, 19.01 | 61m | 5.328 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 10 Des 2026, 19.01 | 60m | 6.176 | 0 | — | — | 0 |
 | Fritzy | IDN Live | lalala hi | 10 Des 2026, 18.51 | 61m | 5.364 | 0 | — | — | 0 |
+| Nayla | IDN Live | ないら | 10 Des 2026, 18.37 | 93m | 7.231 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 10 Des 2026, 18.05 | 63m | 2.642 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 10 Des 2026, 16.12 | 66m | 2.592 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 16.07 | 62m | 2.617 | 0 | — | — | 0 |
@@ -94,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Erine | IDN Live | hai | 8 Des 2026, 18.27 | 35m | 8.582 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 8 Des 2026, 18.01 | 59m | 6.397 | 0 | — | — | 0 |
 | Lana | IDN Live | Haii | 8 Des 2026, 17.53 | 64m | 9.589 | 0 | — | — | 0 |
-| Ribka | IDN Live | P | 8 Des 2026, 17.50 | 63m | 10.842 | 0 | — | — | 0 |
 
 ## Lisensi
 

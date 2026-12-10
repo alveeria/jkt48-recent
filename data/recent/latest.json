@@ -124,6 +124,37 @@
     "source_id": "idn:lalala-hi-261210185105"
   },
   {
+    "id": "idn:alveeria-3595",
+    "platform": "idn",
+    "member": {
+      "name": "Nayla",
+      "username": "jkt48_nayla",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/910f26252548bf370c7492e9ec668250.webp?v=1778761743"
+    },
+    "title": "ないら",
+    "url": "https://www.idn.app/jkt48_nayla/live/naira-261210183656",
+    "image": "https://cdn.idn.app/livestream/145fd188958c895e43e875f88d90bb0c.webp",
+    "started_at": "2026-12-10T11:37:01.000Z",
+    "last_seen_at": "2026-12-10T13:09:52.409Z",
+    "peak_viewers": 7231,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 10], [1, 36], [2, 99], [3, 157], [4, 221], [5, 253], [6, 300], [7, 350], [8, 413], [9, 494], [10, 589], [11, 695], [12, 788], [13, 882], [14, 955], [15, 1067], [16, 1152], [17, 1234], [18, 1294], [19, 1355], [20, 1427], [21, 1478], [22, 1543], [23, 1568], [24, 1647], [25, 1704], [26, 1795], [27, 1889], [28, 1946], [29, 1995], [30, 2062], [31, 2111], [32, 2166], [33, 2235], [34, 2294], [35, 2357], [36, 2412], [37, 2476], [38, 2562], [39, 2620], [40, 2650], [41, 2701], [42, 2772], [43, 2832], [44, 2898], [45, 2964], [46, 3017], [47, 3075], [48, 3167], [51, 3447], [52, 3540], [53, 3630], [54, 3713], [55, 3803], [56, 3887], [57, 3958], [58, 4020], [59, 4077], [60, 4146], [61, 4286], [62, 4485], [63, 4573], [64, 4651], [65, 4681], [66, 4746], [67, 4802], [68, 4855], [69, 4898], [70, 4946], [71, 5015], [72, 5091], [73, 5152], [74, 5200], [75, 5261], [76, 5321], [77, 5394], [78, 5462], [79, 5535], [80, 5603], [81, 5705], [82, 5799], [83, 5831], [84, 5935], [85, 6057], [86, 6156], [87, 6342], [88, 6600], [89, 6772], [90, 6874], [91, 6997], [92, 7108], [93, 7231]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-10T13:09:52.409Z",
+    "duration_minutes": 93,
+    "last_viewers": 7231,
+    "unique_gifters": 0,
+    "source_id": "idn:naira-261210183656"
+  },
+  {
     "id": "idn:alveeria-3590",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 6139,
     "unique_gifters": 0,
     "source_id": "idn:hai-261202184050"
-  },
-  {
-    "id": "idn:alveeria-3395",
-    "platform": "idn",
-    "member": {
-      "name": "Delynn",
-      "username": "jkt48_delynn",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/59da93bbc2b0f06fa8a98329a93f1348.webp?v=1778755871"
-    },
-    "title": "HAI",
-    "url": "https://www.idn.app/jkt48_delynn/live/hai-261202183812",
-    "image": "https://cdn.idn.app/livestream/bd9cf906fd7ca3b21967835d58e5089d.webp",
-    "started_at": "2026-12-02T11:38:17.000Z",
-    "last_seen_at": "2026-12-02T12:08:40.736Z",
-    "peak_viewers": 10490,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 33], [1, 239], [2, 596], [3, 1052], [4, 1410], [5, 1650], [6, 2134], [7, 2700], [8, 3160], [9, 3602], [10, 4006], [11, 4364], [12, 4704], [13, 4923], [14, 5188], [15, 5523], [16, 5825], [17, 6223], [18, 6618], [19, 6936], [20, 7121], [21, 7487], [22, 7827], [23, 8133], [24, 8417], [25, 8738], [26, 9063], [27, 9434], [28, 9697], [29, 9977], [30, 10239]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-02T12:08:40.736Z",
-    "duration_minutes": 30,
-    "last_viewers": 10490,
-    "unique_gifters": 0,
-    "source_id": "idn:hai-261202183812"
   }
 ]
