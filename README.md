@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 20.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 21.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 704 |
-| Gracie | IDN Live | hiii | 10 Des 2026, 20.01 | 6.446 |
-| Michie | IDN Live | hihihi | 10 Des 2026, 20.09 | 7.653 |
-| Delynn | IDN Live | Hi  | 10 Des 2026, 20.37 | 2.611 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 20.41 | 993 |
-| Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 761 |
+| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 724 |
+| Gracie | IDN Live | hiii | 10 Des 2026, 20.01 | 6.932 |
+| Michie | IDN Live | hihihi | 10 Des 2026, 20.09 | 8.307 |
+| Delynn | IDN Live | Hi  | 10 Des 2026, 20.37 | 3.247 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 20.41 | 1.312 |
+| Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 1.075 |
 
 ## Live terakhir — Des 2026
 
