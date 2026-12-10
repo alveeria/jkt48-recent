@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 21.10 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 21.15 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 753 |
-| Delynn | IDN Live | Hi  | 10 Des 2026, 20.37 | 5.127 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 20.41 | 2.181 |
-| Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 1.863 |
+| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 775 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 20.41 | 2.794 |
+| Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 2.480 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Delynn | IDN Live | Hi  | 10 Des 2026, 20.37 | 34m | 5.211 | 0 | — | — | 0 |
 | Michie | IDN Live | hihihi | 10 Des 2026, 20.09 | 60m | 9.515 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 10 Des 2026, 20.01 | 63m | 7.268 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 19.02 | 61m | 6.336 | 0 | — | — | 0 |
@@ -94,7 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lia | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 19.28 | 48m | 2.022 | 0 | — | — | 0 |
 | Lulu | IDN Live | mlm | 8 Des 2026, 19.07 | 60m | 4.017 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 19.06 | 63m | 4.099 | 0 | — | — | 0 |
-| Muthe | IDN Live | Hi | 8 Des 2026, 18.57 | 62m | 5.071 | 0 | — | — | 0 |
 
 ## Lisensi
 
