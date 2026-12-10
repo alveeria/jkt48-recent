@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3587",
+    "platform": "idn",
+    "member": {
+      "name": "Maira",
+      "username": "jkt48_maira",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/70b9fc067b21bedcee7946cdd12e11d9.webp?v=1743097448"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_maira/live/ayo-ngobrol-bareng-261210154014",
+    "image": "https://cdn.idn.app/livestream/abaee4ccb3d692500b40deec6efb9c20.webp",
+    "started_at": "2026-12-10T08:40:19.000Z",
+    "last_seen_at": "2026-12-10T09:47:54.137Z",
+    "peak_viewers": 3472,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[47, 2611], [48, 2628], [49, 2666], [50, 2707], [51, 2738], [52, 2777], [53, 2811], [54, 2836], [55, 2868], [56, 2909], [57, 2943], [58, 3002], [59, 3022], [60, 3058], [61, 3111], [62, 3169], [63, 3224], [64, 3281], [65, 3312], [66, 3379], [67, 3432], [68, 3472]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-10T09:47:54.137Z",
+    "duration_minutes": 68,
+    "last_viewers": 3472,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261210154014"
+  },
+  {
     "id": "idn:alveeria-3586",
     "platform": "idn",
     "member": {

@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 16.47 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 16.53 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maira | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 15.40 | 3.472 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 16.07 | 1.965 |
-| Giaa | IDN Live | p | 10 Des 2026, 16.12 | 1.092 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 16.07 | 2.144 |
+| Giaa | IDN Live | p | 10 Des 2026, 16.12 | 1.351 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Fahira | IDN Live | ada apa??? | 10 Des 2026, 15.47 | 49m | 3.083 | 0 | — | — | 0 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 15.40 | 68m | 3.472 | 0 | — | — | 0 |
 | Rara | IDN Live | Hiii | 9 Des 2026, 17.44 | 31m | 1.167 | 0 | — | — | 0 |
 | Fahira | IDN Live | ada apa??? | 9 Des 2026, 17.40 | 35m | 1.608 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 17.33 | 42m | 2.819 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Oniel | IDN Live | sebelum vc😚 | 8 Des 2026, 16.24 | 63m | 4.976 | 0 | — | — | 0 |
 | JKT48 | IDN Live | TEMEN MASAK EP.2 | 8 Des 2026, 15.57 | 93m | 11.904 | 0 | — | — | 0 |
 | Jessi | IDN Live | helo | 8 Des 2026, 15.43 | 66m | 5.318 | 0 | — | — | 0 |
-| Jessi | IDN Live | helo | 8 Des 2026, 15.39 | 0m | 0 | 0 | — | — | 0 |
 
 ## Lisensi
 
