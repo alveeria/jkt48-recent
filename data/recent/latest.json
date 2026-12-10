@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3591",
+    "platform": "idn",
+    "member": {
+      "name": "Fritzy",
+      "username": "jkt48_fritzy",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/f4d25811b1b50effd560fb480cac8ba0.webp?v=1778761438"
+    },
+    "title": "lalala hi",
+    "url": "https://www.idn.app/jkt48_fritzy/live/lalala-hi-261210185105",
+    "image": "https://cdn.idn.app/livestream/60b61e35a37ff06e2255d71245fe0984.webp",
+    "started_at": "2026-12-10T11:51:10.000Z",
+    "last_seen_at": "2026-12-10T12:52:20.057Z",
+    "peak_viewers": 5364,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 43], [2, 159], [3, 259], [4, 332], [5, 400], [6, 488], [7, 553], [8, 630], [9, 767], [10, 893], [11, 1014], [12, 1081], [13, 1176], [14, 1249], [15, 1310], [16, 1393], [17, 1477], [18, 1549], [19, 1628], [20, 1697], [21, 1776], [22, 1850], [23, 1907], [24, 1971], [25, 2033], [26, 2115], [27, 2222], [28, 2303], [29, 2391], [30, 2494], [31, 2537], [32, 2630], [33, 2706], [34, 2820], [36, 3124], [37, 3192], [38, 3252], [39, 3365], [40, 3475], [41, 3589], [42, 3705], [43, 3797], [44, 3886], [45, 3969], [46, 4051], [47, 4145], [48, 4254], [49, 4357], [50, 4462], [51, 4542], [52, 4611], [53, 4695], [54, 4781], [55, 4847], [56, 4898], [57, 4985], [58, 5065], [59, 5153], [60, 5227], [61, 5321]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-10T12:52:20.057Z",
+    "duration_minutes": 61,
+    "last_viewers": 5364,
+    "unique_gifters": 0,
+    "source_id": "idn:lalala-hi-261210185105"
+  },
+  {
     "id": "idn:alveeria-3590",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 6835,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261202180249"
-  },
-  {
-    "id": "idn:alveeria-3393",
-    "platform": "idn",
-    "member": {
-      "name": "Ella",
-      "username": "jkt48_ella",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/9e5114433fc13ada649ff70b6bba8784.webp?v=1778756003"
-    },
-    "title": "yey",
-    "url": "https://www.idn.app/jkt48_ella/live/yey-261202180232",
-    "image": "https://cdn.idn.app/livestream/ffc0604d55c92a89a422f663f5edc645.webp",
-    "started_at": "2026-12-02T11:02:36.000Z",
-    "last_seen_at": "2026-12-02T12:03:31.147Z",
-    "peak_viewers": 10454,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 8], [1, 83], [2, 290], [3, 512], [4, 605], [5, 801], [6, 970], [7, 1171], [8, 1408], [9, 1653], [10, 1936], [11, 2126], [12, 2327], [13, 2483], [14, 2648], [15, 2817], [16, 2938], [17, 3036], [18, 3169], [19, 3301], [20, 3375], [21, 3521], [22, 3638], [23, 3779], [24, 3894], [25, 4037], [26, 4165], [27, 4295], [28, 4409], [29, 4538], [30, 4733], [31, 4907], [32, 5090], [33, 5293], [34, 5473], [35, 5780], [36, 5920], [37, 6161], [38, 6403], [39, 6687], [40, 6865], [41, 7094], [42, 7343], [43, 7551], [44, 7760], [45, 7984], [46, 8183], [47, 8354], [48, 8515], [49, 8570], [50, 8717], [51, 8884], [52, 9081], [53, 9363], [54, 9519], [55, 9645], [56, 9787], [57, 9931], [58, 10065], [59, 10176], [60, 10321], [61, 10454]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/i5RIo9CuCp8b",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-02T12:03:31.147Z",
-    "duration_minutes": 61,
-    "last_viewers": 10454,
-    "unique_gifters": 0,
-    "source_id": "idn:yey-261202180232"
   }
 ]
