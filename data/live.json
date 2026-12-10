@@ -1,4 +1,113 @@
 {
-  "updated_at": "2026-12-10T02:19:58.105Z",
-  "lives": []
+  "updated_at": "2026-12-10T09:32:29.661Z",
+  "lives": [
+    {
+      "id": "idn:ada-apa-261210154751",
+      "platform": "idn",
+      "member": {
+        "name": "Fahira",
+        "username": "jkt48_fahira",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3257c82d1a8b5e2b20c9930001735f3.webp?v=1780919570"
+      },
+      "title": "ada apa???",
+      "url": "https://www.idn.app/jkt48_fahira/live/ada-apa-261210154751",
+      "image": "https://cdn.idn.app/livestream/d9831238a8047faf74defa910804fd1f.webp",
+      "started_at": "2026-12-10T08:47:56.000Z",
+      "viewers": 2947,
+      "last_seen_at": "2026-12-10T09:32:28.406Z",
+      "peak_viewers": 2947,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[39, 2768], [40, 2783], [41, 2820], [42, 2869], [43, 2897], [44, 2913], [45, 2947]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/DHkd7c5kKLxY",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:ayo-ngobrol-bareng-261210154014",
+      "platform": "idn",
+      "member": {
+        "name": "Maira",
+        "username": "jkt48_maira",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/70b9fc067b21bedcee7946cdd12e11d9.webp?v=1743097448"
+      },
+      "title": "Ayo ngobrol bareng!",
+      "url": "https://www.idn.app/jkt48_maira/live/ayo-ngobrol-bareng-261210154014",
+      "image": "https://cdn.idn.app/livestream/abaee4ccb3d692500b40deec6efb9c20.webp",
+      "started_at": "2026-12-10T08:40:19.000Z",
+      "viewers": 2791,
+      "last_seen_at": "2026-12-10T09:32:28.406Z",
+      "peak_viewers": 2791,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[47, 2611], [48, 2628], [49, 2666], [50, 2707], [51, 2738], [52, 2777]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:ayo-ngobrol-bareng-261210160740",
+      "platform": "idn",
+      "member": {
+        "name": "Lia",
+        "username": "jkt48_lia",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/774813dd4e183c97cb589eecb765b034.webp?v=1778761632"
+      },
+      "title": "Ayo ngobrol bareng!",
+      "url": "https://www.idn.app/jkt48_lia/live/ayo-ngobrol-bareng-261210160740",
+      "image": "https://cdn.idn.app/livestream/a39d98efa6260ba055e7b48a90c0b2db.webp",
+      "started_at": "2026-12-10T09:07:43.000Z",
+      "viewers": 1372,
+      "last_seen_at": "2026-12-10T09:32:28.406Z",
+      "peak_viewers": 1372,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[20, 1167], [21, 1214], [22, 1260], [23, 1291], [24, 1331], [25, 1372]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/QT8qkwRki3O9",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:p-261210161205",
+      "platform": "idn",
+      "member": {
+        "name": "Giaa",
+        "username": "jkt48_giaa",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1cf340bb3a2b74fb5ba8dd469fa999c3.webp?v=1743097386"
+      },
+      "title": "p",
+      "url": "https://www.idn.app/jkt48_giaa/live/p-261210161205",
+      "image": "https://cdn.idn.app/livestream/afc954f3d432f40f03a2889bd27319b2.webp",
+      "started_at": "2026-12-10T09:12:10.000Z",
+      "viewers": 741,
+      "last_seen_at": "2026-12-10T09:32:28.406Z",
+      "peak_viewers": 741,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[15, 637], [16, 651], [17, 669], [18, 691], [19, 717], [20, 732]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
