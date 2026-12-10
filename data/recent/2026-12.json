@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3590",
+    "platform": "idn",
+    "member": {
+      "name": "Elin",
+      "username": "jkt48_elin",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/0fb5a0de260626f7c1319567ce5e7f39.webp?v=1778761360"
+    },
+    "title": "Hai",
+    "url": "https://www.idn.app/jkt48_elin/live/hai-261210180538",
+    "image": "https://cdn.idn.app/livestream/715fae064c41243c8e917e6c14a00843.webp",
+    "started_at": "2026-12-10T11:05:42.000Z",
+    "last_seen_at": "2026-12-10T12:08:49.935Z",
+    "peak_viewers": 2642,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 25], [2, 82], [3, 125], [4, 157], [5, 191], [6, 228], [7, 240], [8, 268], [9, 304], [10, 349], [11, 386], [12, 423], [13, 459], [14, 478], [15, 499], [16, 533], [17, 562], [18, 588], [19, 614], [20, 638], [21, 667], [22, 696], [23, 729], [24, 752], [25, 792], [26, 807], [27, 865], [28, 908], [29, 947], [30, 974], [31, 1010], [32, 1041], [33, 1080], [34, 1119], [35, 1160], [36, 1206], [37, 1229], [38, 1252], [39, 1285], [40, 1315], [41, 1359], [42, 1383], [43, 1420], [44, 1456], [45, 1494], [46, 1556], [47, 1634], [48, 1721], [49, 1783], [50, 1839], [51, 1899], [52, 1955], [53, 2002], [54, 2061], [55, 2139], [56, 2189], [57, 2264], [58, 2355], [59, 2391], [60, 2437], [61, 2505], [62, 2572], [63, 2621]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/gBuGTLoLJOCV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-10T12:08:49.935Z",
+    "duration_minutes": 63,
+    "last_viewers": 2642,
+    "unique_gifters": 0,
+    "source_id": "idn:hai-261210180538"
+  },
+  {
     "id": "idn:alveeria-3589",
     "platform": "idn",
     "member": {
