@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 21.15 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 10 Des 2026, 21.20 WIB.
 
 ## Interval pembaruan
 
@@ -46,9 +46,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 775 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 20.41 | 2.794 |
-| Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 2.480 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 20.41 | 3.146 |
+| Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 2.878 |
 
 ## Live terakhir — Des 2026
 
@@ -61,6 +60,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Gita | IDN Live | Gits | 10 Des 2026, 19.01 | 61m | 5.328 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 10 Des 2026, 19.01 | 60m | 6.176 | 0 | — | — | 0 |
 | Fritzy | IDN Live | lalala hi | 10 Des 2026, 18.51 | 61m | 5.364 | 0 | — | — | 0 |
+| JKT48 | IDN Live | Sambil Menggandeng Erat Tanganku - 2026/12/10 | 10 Des 2026, 18.45 | 152m | 778 | 0 | — | — | 0 |
 | Trisha | IDN Live | haai | 10 Des 2026, 18.37 | 101m | 12.406 | 0 | — | — | 0 |
 | Nayla | IDN Live | ないら | 10 Des 2026, 18.37 | 93m | 7.231 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 10 Des 2026, 18.05 | 63m | 2.642 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Sona | IDN Live | makan | 9 Des 2026, 11.57 | 71m | 2.984 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 19.28 | 48m | 2.022 | 0 | — | — | 0 |
 | Lulu | IDN Live | mlm | 8 Des 2026, 19.07 | 60m | 4.017 | 0 | — | — | 0 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 8 Des 2026, 19.06 | 63m | 4.099 | 0 | — | — | 0 |
 
 ## Lisensi
 
