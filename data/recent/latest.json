@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3609",
+    "platform": "idn",
+    "member": {
+      "name": "Ralyne",
+      "username": "jkt48_ralyne",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/4a911f3ce532f8b58de31d544fde50f9.webp?v=1779088304"
+    },
+    "title": "HAIII",
+    "url": "https://www.idn.app/jkt48_ralyne/live/haiii-261211144820",
+    "image": "https://cdn.idn.app/livestream/5e84f3d332a25738cf316d618f56f2b5.webp",
+    "started_at": "2026-12-11T07:48:26.000Z",
+    "last_seen_at": "2026-12-11T08:51:43.800Z",
+    "peak_viewers": 2801,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 8], [2, 54], [3, 192], [4, 278], [5, 331], [6, 379], [7, 421], [8, 468], [9, 530], [10, 582], [11, 610], [12, 646], [13, 683], [14, 702], [15, 877], [16, 940], [17, 1002], [18, 1047], [19, 1097], [20, 1146], [21, 1200], [22, 1245], [23, 1291], [24, 1331], [25, 1368], [26, 1409], [27, 1442], [28, 1477], [29, 1520], [30, 1552], [31, 1588], [32, 1618], [33, 1652], [34, 1662], [35, 1698], [36, 1726], [37, 1755], [38, 1776], [39, 1804], [40, 1819], [41, 1844], [42, 1865], [43, 1898], [44, 1928], [45, 1956], [46, 1990], [47, 2079], [48, 2120], [49, 2161], [50, 2204], [51, 2245], [52, 2270], [53, 2328], [54, 2371], [55, 2429], [56, 2486], [57, 2519], [58, 2563], [59, 2606], [60, 2655], [61, 2707], [62, 2752], [63, 2790]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/IkkRMUVBqeCM",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-11T08:51:43.800Z",
+    "duration_minutes": 63,
+    "last_viewers": 2801,
+    "unique_gifters": 0,
+    "source_id": "idn:haiii-261211144820"
+  },
+  {
     "id": "idn:alveeria-3608",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 3626,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261203180027"
-  },
-  {
-    "id": "idn:alveeria-3410",
-    "platform": "idn",
-    "member": {
-      "name": "Daisy",
-      "username": "jkt48_daisy",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6d067c899ba88ed2f4ca8f09d384501b.webp?v=1778755316"
-    },
-    "title": "Hi",
-    "url": "https://www.idn.app/jkt48_daisy/live/hi-261203180023",
-    "image": "https://cdn.idn.app/livestream/8104076b7e40a38f2ded634fa6c6d925.webp",
-    "started_at": "2026-12-03T11:00:28.000Z",
-    "last_seen_at": "2026-12-03T12:02:43.949Z",
-    "peak_viewers": 4704,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[21, 1680], [22, 1723], [23, 1754], [24, 1823], [25, 1889], [26, 1931], [27, 1989], [28, 2068], [29, 2144], [30, 2206], [31, 2262], [32, 2328], [33, 2378], [34, 2416], [35, 2463], [36, 2594], [37, 2663], [38, 2762], [39, 2783], [40, 2866], [41, 2935], [42, 3002], [43, 3055], [44, 3132], [45, 3202], [46, 3300], [47, 3468], [48, 3599], [49, 3737], [50, 3873], [51, 3940], [52, 3987], [53, 4070], [54, 4134], [55, 4186], [56, 4265], [57, 4317], [58, 4384], [59, 4453], [60, 4514], [61, 4597], [62, 4650]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-03T12:02:43.949Z",
-    "duration_minutes": 62,
-    "last_viewers": 4704,
-    "unique_gifters": 0,
-    "source_id": "idn:hi-261203180023"
   }
 ]
