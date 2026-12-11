@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3604",
+    "platform": "idn",
+    "member": {
+      "name": "Michie",
+      "username": "jkt48_michie",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/618c8c824495bd9efea619a7fee89482.webp?v=1778761704"
+    },
+    "title": "grwm tipis",
+    "url": "https://www.idn.app/jkt48_michie/live/grwm-tipis-261211122954",
+    "image": "https://cdn.idn.app/livestream/3aa7d9a343e0da743052306ccc7ae425.webp",
+    "started_at": "2026-12-11T05:29:59.000Z",
+    "last_seen_at": "2026-12-11T06:06:28.753Z",
+    "peak_viewers": 4482,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 95], [2, 308], [3, 469], [4, 599], [5, 711], [6, 840], [7, 945], [8, 1072], [9, 1198], [10, 1308], [11, 1421], [12, 1511], [13, 1627], [14, 1750], [15, 1864], [16, 1964], [17, 2056], [18, 2110], [19, 2201], [20, 2339], [21, 2462], [22, 2577], [23, 2689], [24, 2965], [25, 3144], [26, 3249], [27, 3363], [28, 3458], [29, 3557], [30, 3653], [31, 3788], [32, 3910], [33, 4005], [34, 4120], [35, 4214], [36, 4299]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-11T06:06:28.753Z",
+    "duration_minutes": 36,
+    "last_viewers": 4482,
+    "unique_gifters": 0,
+    "source_id": "idn:grwm-tipis-261211122954"
+  },
+  {
     "id": "idn:alveeria-3603",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 8167,
     "unique_gifters": 0,
     "source_id": "idn:hlo-261202194951"
-  },
-  {
-    "id": "idn:alveeria-3405",
-    "platform": "idn",
-    "member": {
-      "name": "Fritzy",
-      "username": "jkt48_fritzy",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/f4d25811b1b50effd560fb480cac8ba0.webp?v=1778761438"
-    },
-    "title": "fomo",
-    "url": "https://www.idn.app/jkt48_fritzy/live/fomo-261202194417",
-    "image": "https://cdn.idn.app/livestream/2f74e4733b9ab858338e8028186b9068.webp",
-    "started_at": "2026-12-02T12:44:21.000Z",
-    "last_seen_at": "2026-12-02T13:46:38.022Z",
-    "peak_viewers": 8616,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 39], [1, 133], [2, 224], [3, 442], [4, 643], [5, 860], [6, 1115], [7, 1381], [8, 1557], [9, 1726], [10, 1861], [11, 2004], [12, 2195], [13, 2492], [14, 2682], [15, 2840], [16, 2986], [17, 3067], [18, 3185], [19, 3338], [20, 3456], [21, 3570], [22, 3713], [23, 3828], [24, 3943], [25, 4033], [26, 4125], [27, 4228], [28, 4355], [29, 4491], [30, 4719], [31, 4868], [32, 4916], [33, 5034], [34, 5204], [35, 5411], [36, 5549], [37, 5706], [38, 5896], [40, 6039], [41, 6132], [42, 6245], [43, 6360], [44, 6477], [45, 6632], [46, 6752], [47, 6875], [48, 7016], [49, 7128], [50, 7257], [51, 7384], [52, 7522], [53, 7647], [54, 7718], [55, 7836], [56, 7958], [57, 8099], [58, 8222], [59, 8305], [60, 8397], [61, 8493], [62, 8569]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-02T13:46:38.022Z",
-    "duration_minutes": 62,
-    "last_viewers": 8616,
-    "unique_gifters": 0,
-    "source_id": "idn:fomo-261202194417"
   }
 ]
