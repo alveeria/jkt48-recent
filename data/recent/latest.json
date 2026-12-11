@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3605",
+    "platform": "idn",
+    "member": {
+      "name": "Sona",
+      "username": "jkt48_sona",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
+    },
+    "title": "siyu kkg! ",
+    "url": "https://www.idn.app/jkt48_sona/live/siyu-kkg-261211124618",
+    "image": "https://cdn.idn.app/livestream/236cde73999eeb136a5a0a869dec611b.webp",
+    "started_at": "2026-12-11T05:46:23.000Z",
+    "last_seen_at": "2026-12-11T06:28:02.723Z",
+    "peak_viewers": 2885,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 17], [2, 59], [3, 168], [4, 240], [5, 304], [6, 373], [7, 448], [8, 563], [9, 638], [10, 701], [11, 760], [12, 813], [13, 878], [14, 924], [15, 1003], [16, 1041], [17, 1102], [18, 1129], [19, 1195], [20, 1247], [21, 1600], [22, 1777], [23, 1854], [24, 1929], [25, 1987], [26, 2048], [27, 2100], [28, 2152], [29, 2271], [30, 2340], [31, 2403], [32, 2450], [33, 2498], [34, 2540], [35, 2597], [36, 2647], [37, 2666], [38, 2709], [39, 2765], [40, 2805], [41, 2850], [42, 2885]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-11T06:28:02.723Z",
+    "duration_minutes": 42,
+    "last_viewers": 2885,
+    "unique_gifters": 0,
+    "source_id": "idn:siyu-kkg-261211124618"
+  },
+  {
     "id": "idn:alveeria-3604",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 2789,
     "unique_gifters": 0,
     "source_id": "idn:p-261202200216"
-  },
-  {
-    "id": "idn:alveeria-3406",
-    "platform": "idn",
-    "member": {
-      "name": "Anindya",
-      "username": "jkt48_anindya",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/bf258bddd53add17931bcd75a810831c.webp?v=1778761256"
-    },
-    "title": "hlo",
-    "url": "https://www.idn.app/jkt48_anindya/live/hlo-261202194951",
-    "image": "https://cdn.idn.app/livestream/48836a749bc3680274cca34862e43acf.webp",
-    "started_at": "2026-12-02T12:49:57.000Z",
-    "last_seen_at": "2026-12-02T13:50:46.590Z",
-    "peak_viewers": 8167,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 41], [2, 174], [3, 288], [4, 383], [5, 485], [6, 590], [7, 708], [8, 852], [9, 978], [10, 1115], [11, 1279], [12, 1387], [13, 1574], [14, 1660], [15, 1778], [16, 1889], [17, 1980], [18, 2076], [19, 2172], [20, 2248], [21, 2357], [22, 2453], [23, 2555], [24, 2649], [25, 2800], [26, 2922], [27, 3043], [28, 3216], [29, 3310], [30, 3557], [31, 3741], [32, 3902], [33, 4023], [34, 4210], [35, 4367], [36, 4515], [37, 4575], [38, 4691], [39, 4833], [40, 4985], [41, 5134], [42, 5265], [43, 5418], [44, 5547], [45, 5680], [46, 5831], [47, 6003], [48, 6176], [49, 6330], [50, 6468], [51, 6632], [52, 6711], [53, 6874], [54, 7067], [55, 7197], [56, 7337], [57, 7478], [58, 7671], [59, 7855], [60, 8010], [61, 8167]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/nWIQ166byDzM",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-02T13:50:46.590Z",
-    "duration_minutes": 61,
-    "last_viewers": 8167,
-    "unique_gifters": 0,
-    "source_id": "idn:hlo-261202194951"
   }
 ]

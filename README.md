@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 11 Des 2026, 13.24 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 11 Des 2026, 13.29 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Sona | IDN Live | siyu kkg!  | 11 Des 2026, 12.46 | 2.740 |
-| Fritzy | IDN Live | GRWM | 11 Des 2026, 13.07 | 2.107 |
+| Fritzy | IDN Live | GRWM | 11 Des 2026, 13.07 | 2.575 |
+| Fera | IDN Live | Ayo masuk | 11 Des 2026, 13.26 | 161 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Sona | IDN Live | siyu kkg!  | 11 Des 2026, 12.46 | 42m | 2.885 | 0 | — | — | 0 |
 | Michie | IDN Live | grwm tipis | 11 Des 2026, 12.29 | 36m | 4.482 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 11 Des 2026, 11.52 | 61m | 5.778 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 10 Des 2026, 20.44 | 61m | 5.105 | 0 | — | — | 0 |
@@ -92,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Rilly | IDN Live | SMA CITOOO | 9 Des 2026, 14.33 | 65m | 4.122 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 9 Des 2026, 14.33 | 70m | 5.624 | 0 | — | — | 0 |
 | Michie | IDN Live | hihihi | 9 Des 2026, 14.23 | 34m | 5.438 | 0 | — | — | 0 |
-| Gracie | IDN Live | hiii | 9 Des 2026, 13.44 | 75m | 5.586 | 0 | — | — | 0 |
 
 ## Lisensi
 

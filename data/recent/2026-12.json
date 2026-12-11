@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3605",
+    "platform": "idn",
+    "member": {
+      "name": "Sona",
+      "username": "jkt48_sona",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
+    },
+    "title": "siyu kkg! ",
+    "url": "https://www.idn.app/jkt48_sona/live/siyu-kkg-261211124618",
+    "image": "https://cdn.idn.app/livestream/236cde73999eeb136a5a0a869dec611b.webp",
+    "started_at": "2026-12-11T05:46:23.000Z",
+    "last_seen_at": "2026-12-11T06:28:02.723Z",
+    "peak_viewers": 2885,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 17], [2, 59], [3, 168], [4, 240], [5, 304], [6, 373], [7, 448], [8, 563], [9, 638], [10, 701], [11, 760], [12, 813], [13, 878], [14, 924], [15, 1003], [16, 1041], [17, 1102], [18, 1129], [19, 1195], [20, 1247], [21, 1600], [22, 1777], [23, 1854], [24, 1929], [25, 1987], [26, 2048], [27, 2100], [28, 2152], [29, 2271], [30, 2340], [31, 2403], [32, 2450], [33, 2498], [34, 2540], [35, 2597], [36, 2647], [37, 2666], [38, 2709], [39, 2765], [40, 2805], [41, 2850], [42, 2885]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-11T06:28:02.723Z",
+    "duration_minutes": 42,
+    "last_viewers": 2885,
+    "unique_gifters": 0,
+    "source_id": "idn:siyu-kkg-261211124618"
+  },
+  {
     "id": "idn:alveeria-3604",
     "platform": "idn",
     "member": {
