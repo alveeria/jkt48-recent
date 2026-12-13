@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3617",
+    "platform": "idn",
+    "member": {
+      "name": "Cynthia",
+      "username": "jkt48_cynthia",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/cd9c4688b4d2fd6b3e7ef43465826dc2.webp?v=1778761324"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_cynthia/live/ayo-ngobrol-bareng-261213120820",
+    "image": "https://cdn.idn.app/livestream/552f01e7461aae5b4413e1bc3c2d5ae1.webp",
+    "started_at": "2026-12-13T05:08:26.000Z",
+    "last_seen_at": "2026-12-13T06:06:26.719Z",
+    "peak_viewers": 5496,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 31], [2, 172], [3, 277], [4, 383], [5, 452], [6, 549], [7, 660], [8, 1123], [9, 1363], [10, 1559], [11, 1937], [12, 2090], [13, 2163], [14, 2272], [15, 2389], [16, 2504], [17, 2610], [18, 2707], [19, 2786], [20, 2878], [21, 2964], [22, 3050], [23, 3139], [24, 3217], [25, 3294], [26, 3360], [27, 3457], [28, 3508], [29, 3603], [30, 3678], [31, 3783], [32, 3868], [33, 3964], [34, 4059], [35, 4138], [36, 4202], [37, 4274], [38, 4336], [39, 4404], [40, 4480], [41, 4540], [42, 4598], [43, 4637], [44, 4715], [45, 4764], [46, 4817], [47, 4857], [48, 4909], [49, 4958], [50, 5017], [51, 5074], [52, 5128], [53, 5176], [54, 5229], [55, 5297], [56, 5367], [57, 5445], [58, 5496]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/5VlmuaxElVot",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-13T06:06:26.719Z",
+    "duration_minutes": 58,
+    "last_viewers": 5496,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261213120820"
+  },
+  {
     "id": "idn:alveeria-3616",
     "platform": "idn",
     "member": {
@@ -6167,36 +6198,5 @@
     "last_viewers": 2803,
     "unique_gifters": 0,
     "source_id": "idn:hai-hai-261203194037"
-  },
-  {
-    "id": "idn:alveeria-3416",
-    "platform": "idn",
-    "member": {
-      "name": "Fritzy",
-      "username": "jkt48_fritzy",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/f4d25811b1b50effd560fb480cac8ba0.webp?v=1778761438"
-    },
-    "title": "packing bwangg",
-    "url": "https://www.idn.app/jkt48_fritzy/live/packing-bwangg-261203193549",
-    "image": "https://cdn.idn.app/livestream/f11df3e5b1e007161b071d9ab5bbf415.webp",
-    "started_at": "2026-12-03T12:35:57.000Z",
-    "last_seen_at": "2026-12-03T13:42:06.552Z",
-    "peak_viewers": 6133,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 28], [1, 100], [2, 178], [3, 307], [4, 411], [5, 550], [6, 708], [7, 905], [8, 1022], [9, 1131], [10, 1241], [11, 1340], [12, 1429], [13, 1517], [14, 1621], [15, 1733], [16, 1850], [17, 1906], [18, 2003], [19, 2087], [20, 2174], [21, 2251], [22, 2348], [23, 2442], [24, 2516], [25, 2598], [26, 2684], [27, 2774], [28, 2867], [29, 2931], [30, 3006], [31, 3098], [32, 3184], [33, 3233], [34, 3322], [35, 3427], [36, 3543], [37, 3663], [38, 3758], [39, 3889], [40, 4024], [41, 4113], [42, 4199], [43, 4301], [44, 4400], [45, 4474], [46, 4575], [47, 4621], [48, 4704], [49, 4779], [50, 4838], [51, 4927], [52, 5004], [53, 5115], [54, 5210], [55, 5288], [56, 5368], [57, 5458], [58, 5525], [59, 5598], [60, 5659], [61, 5737], [62, 5773], [63, 5835], [64, 5924], [65, 6007], [66, 6094]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-03T13:42:06.552Z",
-    "duration_minutes": 66,
-    "last_viewers": 6133,
-    "unique_gifters": 0,
-    "source_id": "idn:packing-bwangg-261203193549"
   }
 ]
