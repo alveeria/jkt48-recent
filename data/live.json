@@ -1,59 +1,96 @@
 {
-  "updated_at": "2026-12-14T08:35:04.524Z",
+  "updated_at": "2026-12-14T08:40:12.936Z",
   "lives": [
     {
-      "id": "idn:hellooo-261214143253",
-      "platform": "idn",
-      "member": {
-        "name": "Bella",
-        "username": "jkt48_bella",
-        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/cc7dba9f66e9e74856ced7c5d6b674b2.webp?v=1779088114"
-      },
-      "title": "Hellooo",
-      "url": "https://www.idn.app/jkt48_bella/live/hellooo-261214143253",
-      "image": "https://cdn.idn.app/livestream/1bd00bfbac85bd0f4ffa568a43b911b6.webp",
-      "started_at": "2026-12-14T07:32:58.000Z",
-      "viewers": 3673,
-      "last_seen_at": "2026-12-14T08:35:03.578Z",
-      "peak_viewers": 3673,
-      "gifts": 0,
-      "gift_points": 0,
-      "stars": 0,
-      "comments": 0,
-      "gift_breakdown": {},
-      "top_gifters": [],
-      "viewer_series": [[11, 256], [12, 313], [13, 358], [14, 398], [15, 431], [16, 470], [17, 512], [18, 526], [19, 561], [20, 603], [21, 643], [22, 678], [23, 719], [24, 759], [25, 786], [26, 833], [27, 878], [28, 917], [29, 960], [30, 995], [31, 1031], [32, 1078], [33, 1119], [34, 1162], [35, 1272], [36, 1331], [37, 1385], [38, 1410], [39, 1457], [40, 1508], [41, 1550], [42, 1599], [43, 1661], [44, 1752], [45, 1905], [46, 2089], [47, 2301], [48, 2478], [49, 2631], [50, 2710], [51, 2790], [52, 2856], [53, 2911], [54, 2981], [55, 3057], [56, 3183], [57, 3271], [58, 3313], [59, 3395], [60, 3506], [61, 3560], [62, 3629]],
-      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
-      "estimated_gift_value_idr": null,
-      "gift_rate_idr": null,
-      "gift_value_basis": null
-    },
-    {
-      "id": "idn:haaaaii-261214150056",
-      "platform": "idn",
+      "id": "showroom:572576:1797237526",
+      "platform": "showroom",
+      "room_id": 572576,
       "member": {
         "name": "Maxine",
-        "username": "jkt48_maxine",
-        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2047774f0cf81a814865c9e0923b4709.webp?v=1779088248"
+        "username": "JKT48_Maxine",
+        "avatar": null
       },
-      "title": "haaaaii",
-      "url": "https://www.idn.app/jkt48_maxine/live/haaaaii-261214150056",
-      "image": "https://cdn.idn.app/livestream/6e5d2c77e2a38015d4ed3a941b10af4d.webp",
-      "started_at": "2026-12-14T08:01:01.000Z",
-      "viewers": 4611,
-      "last_seen_at": "2026-12-14T08:35:03.578Z",
-      "peak_viewers": 4611,
-      "gifts": 0,
-      "gift_points": 0,
+      "title": "",
+      "url": "https://www.showroom-live.com/r/JKT48_Maxine",
+      "image": "https://static.showroom-live.com/image/room/cover/6d655ea53b453945a943ff83cf6fff60e1a53f524e7c1394972d39abaa6db830_s.jpeg?v=1797237562",
+      "started_at": "2026-12-14T08:38:46.000Z",
+      "viewers": 85,
+      "last_seen_at": "2026-12-14T08:40:11.780Z",
+      "peak_viewers": 85,
+      "gifts": 20,
+      "gift_points": 30,
       "stars": 0,
-      "comments": 0,
-      "gift_breakdown": {},
-      "top_gifters": [],
-      "viewer_series": [[0, 6], [1, 42], [2, 121], [3, 180], [4, 234], [5, 294], [6, 339], [7, 466], [8, 538], [9, 600], [10, 666], [11, 766], [12, 802], [13, 884], [14, 983], [15, 1095], [16, 1210], [17, 1402], [18, 1623], [19, 1821], [20, 2115], [21, 2328], [22, 2522], [23, 2624], [24, 2717], [25, 2823], [26, 2978], [27, 3163], [28, 3382], [29, 3579], [30, 3812], [31, 4000], [32, 4258], [33, 4314], [34, 4482]],
-      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
-      "estimated_gift_value_idr": null,
-      "gift_rate_idr": null,
-      "gift_value_basis": null
+      "comments": 43,
+      "gift_breakdown": {
+        "Twinkle Star (anime)": 10,
+        "daruma(red)": 10
+      },
+      "top_gifters": [
+        {
+          "rank": 1,
+          "name": "Denny tk",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1111784.png?v=110"
+        },
+        {
+          "rank": 2,
+          "name": "Heppiiiiii",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1147862.png?v=110"
+        },
+        {
+          "rank": 3,
+          "name": "Rija",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1022427.png?v=110"
+        },
+        {
+          "rank": 4,
+          "name": "Afdhil",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1134821.png?v=110"
+        },
+        {
+          "rank": 5,
+          "name": "arufan・ヒダヤット",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/75.png?v=110"
+        },
+        {
+          "rank": 6,
+          "name": "Dhany Rizalianto",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1118613.png?v=110"
+        },
+        {
+          "rank": 7,
+          "name": "sofie",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/2.png?v=110"
+        },
+        {
+          "rank": 8,
+          "name": "Nisfy Spidey",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1132408.png?v=110"
+        },
+        {
+          "rank": 9,
+          "name": "xxskywony #InYlahSaatnya",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1012076.png?v=110"
+        },
+        {
+          "rank": 10,
+          "name": "Danan_",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/5.png?v=110"
+        }
+      ],
+      "viewer_series": [[0, 7], [1, 7]],
+      "estimated_gift_value_idr": 3427.8,
+      "gift_rate_idr": 114.26,
+      "gift_value_basis": "paid_points"
     }
   ]
 }
