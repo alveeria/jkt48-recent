@@ -1,1 +1,30 @@
-{}
+{
+  "idn:hellooo-261214143253": {
+    "id": "idn:hellooo-261214143253",
+    "platform": "idn",
+    "member": {
+      "name": "Bella",
+      "username": "jkt48_bella",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/cc7dba9f66e9e74856ced7c5d6b674b2.webp?v=1779088114"
+    },
+    "title": "Hellooo",
+    "url": "https://www.idn.app/jkt48_bella/live/hellooo-261214143253",
+    "image": "https://cdn.idn.app/livestream/1bd00bfbac85bd0f4ffa568a43b911b6.webp",
+    "started_at": "2026-12-14T07:32:58.000Z",
+    "viewers": 470,
+    "last_seen_at": "2026-12-14T07:48:53.645Z",
+    "peak_viewers": 470,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[11, 256], [12, 313], [13, 358], [14, 398], [15, 431], [16, 470]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
