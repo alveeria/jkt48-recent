@@ -1,5 +1,55 @@
 [
   {
+    "id": "showroom:alveeria-4",
+    "platform": "showroom",
+    "room_id": 572576,
+    "member": {
+      "name": "Maxine",
+      "username": "JKT48_Maxine",
+      "avatar": null
+    },
+    "title": "",
+    "url": "https://www.showroom-live.com/r/JKT48_Maxine",
+    "image": "https://static.showroom-live.com/image/room/cover/6d655ea53b453945a943ff83cf6fff60e1a53f524e7c1394972d39abaa6db830_s.jpeg?v=1797237562",
+    "started_at": "2026-12-14T08:38:46.000Z",
+    "last_seen_at": "2026-12-14T08:53:08.089Z",
+    "peak_viewers": 1487,
+    "gifts": 501,
+    "gift_points": 4366,
+    "stars": 108,
+    "comments": 679,
+    "gift_breakdown": {
+      "Twinkle Star (anime)": 109,
+      "daruma(red)": 117,
+      "AWARD You’ve Got Mail (anime)": 25,
+      "Life heart(anime)": 66,
+      "Squirrel(anime)": 9,
+      "colorful confetti (anime)": 12,
+      "Heart(red)(anime)": 11,
+      "Daruma(red)(anime)": 11,
+      "Ika Pachi(anime)": 15,
+      "Level up!": 4,
+      "heart": 97,
+      "flower": 1,
+      "mirror ball(anime)": 5,
+      "Headphones Penguin(anime)": 1,
+      "Heart(yellow)(anime)": 10,
+      "Daruma(purple)(anime)": 2,
+      "melody animation": 5,
+      "LOVE Balloon(anime)": 1
+    },
+    "top_gifters": [],
+    "viewer_series": [[0, 7], [1, 7], [2, 153], [3, 295], [4, 349], [5, 470], [6, 551], [7, 627], [8, 733], [9, 812], [10, 985], [11, 1184], [12, 1292], [13, 1436], [14, 1487]],
+    "estimated_gift_value_idr": 498859.16,
+    "gift_rate_idr": 114.26,
+    "gift_value_basis": "paid_points",
+    "ended_at": "2026-12-14T08:53:08.089Z",
+    "duration_minutes": 14,
+    "last_viewers": 1487,
+    "unique_gifters": 43,
+    "source_id": "showroom:572576:1797237526"
+  },
+  {
     "id": "idn:alveeria-3621",
     "platform": "idn",
     "member": {
@@ -6167,36 +6217,5 @@
     "last_viewers": 8293,
     "unique_gifters": 0,
     "source_id": "idn:hai-261203205959"
-  },
-  {
-    "id": "idn:alveeria-3424",
-    "platform": "idn",
-    "member": {
-      "name": "Ribka",
-      "username": "jkt48_ribka",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/7c3e9142730d1eb21db56de1eaa161d2.webp?v=1778755827"
-    },
-    "title": "P",
-    "url": "https://www.idn.app/jkt48_ribka/live/p-261203205711",
-    "image": "https://cdn.idn.app/livestream/4810477cff8d80cffc09cff5b4da96b4.webp",
-    "started_at": "2026-12-03T13:57:15.000Z",
-    "last_seen_at": "2026-12-03T15:03:35.578Z",
-    "peak_viewers": 10266,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 8], [1, 77], [2, 148], [3, 290], [4, 426], [5, 646], [6, 900], [7, 1076], [8, 1244], [9, 1404], [10, 1551], [11, 1735], [12, 1845], [13, 1987], [14, 2139], [15, 2212], [16, 2396], [17, 2611], [18, 2851], [19, 3042], [20, 3250], [21, 3456], [22, 3661], [23, 3835], [24, 4066], [25, 4290], [26, 4513], [27, 4614], [28, 4809], [29, 4951], [30, 5130], [31, 5286], [32, 5426], [33, 5595], [34, 5741], [35, 5872], [36, 6029], [37, 6226], [38, 6435], [39, 6619], [40, 6696], [41, 6866], [42, 7046], [43, 7230], [44, 7409], [45, 7565], [46, 7734], [47, 7863], [48, 7996], [49, 8126], [50, 8254], [51, 8387], [52, 8513], [53, 8614], [54, 8665], [55, 8782], [56, 8907], [57, 9051], [58, 9206], [59, 9405], [60, 9541], [61, 9652], [62, 9774], [63, 9911], [64, 10059], [65, 10139], [66, 10266]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/HgGOy8kyuLXB",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-03T15:03:35.578Z",
-    "duration_minutes": 66,
-    "last_viewers": 10266,
-    "unique_gifters": 0,
-    "source_id": "idn:p-261203205711"
   }
 ]
