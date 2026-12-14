@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3626",
+    "platform": "idn",
+    "member": {
+      "name": "Jessi",
+      "username": "jkt48_jessi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/dfa51cbb14d8a3185c35228f1f765ae5.webp?v=1778755467"
+    },
+    "title": "p",
+    "url": "https://www.idn.app/jkt48_jessi/live/p-261214182517",
+    "image": "https://cdn.idn.app/livestream/16129dbcf23d9ddb9b51c2fbb225ac8f.webp",
+    "started_at": "2026-12-14T11:25:22.000Z",
+    "last_seen_at": "2026-12-14T12:41:58.948Z",
+    "peak_viewers": 7057,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 2], [1, 46], [2, 176], [3, 264], [4, 338], [5, 417], [6, 473], [7, 560], [8, 630], [9, 777], [10, 955], [11, 1114], [12, 1198], [13, 1322], [14, 1478], [15, 1865], [16, 1956], [17, 2076], [18, 2222], [19, 2323], [20, 2420], [21, 2549], [22, 2656], [23, 2752], [24, 2854], [25, 2929], [26, 2988], [27, 3076], [28, 3155], [29, 3276], [30, 3369], [31, 3475], [32, 3573], [33, 3652], [34, 3724], [35, 3763], [36, 3872], [37, 3978], [38, 4061], [39, 4149], [40, 4246], [41, 4325], [42, 4403], [43, 4469], [44, 4537], [45, 4596], [46, 4655], [47, 4721], [48, 4914], [49, 5034], [50, 5152], [51, 5234], [52, 5332], [53, 5416], [54, 5463], [55, 5544], [56, 5613], [57, 5683], [58, 5746], [59, 5837], [60, 5897], [61, 5945], [62, 6017], [63, 6069], [64, 6131], [65, 6274], [66, 6371], [67, 6463], [68, 6541], [69, 6609], [70, 6675], [71, 6726], [72, 6793], [73, 6837], [74, 6890], [75, 6954], [76, 7006], [77, 7057]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-14T12:41:58.948Z",
+    "duration_minutes": 77,
+    "last_viewers": 7057,
+    "unique_gifters": 0,
+    "source_id": "idn:p-261214182517"
+  },
+  {
     "id": "idn:alveeria-3625",
     "platform": "idn",
     "member": {
@@ -6186,36 +6217,5 @@
     "last_viewers": 6993,
     "unique_gifters": 0,
     "source_id": "idn:poni-reveal-261203211446"
-  },
-  {
-    "id": "idn:alveeria-3427",
-    "platform": "idn",
-    "member": {
-      "name": "Lulu",
-      "username": "jkt48_lulu",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/36ba8026da4af74247c2a8ddf919b6d3.webp?v=1778755600"
-    },
-    "title": "mlm",
-    "url": "https://www.idn.app/jkt48_lulu/live/mlm-261203211209",
-    "image": "https://cdn.idn.app/livestream/bccdfd219c4bdabde70752fcc17c8060.webp",
-    "started_at": "2026-12-03T14:12:15.000Z",
-    "last_seen_at": "2026-12-03T15:12:43.299Z",
-    "peak_viewers": 6850,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 52], [2, 292], [3, 512], [4, 703], [5, 891], [6, 1077], [7, 1249], [8, 1506], [9, 1716], [10, 1889], [11, 2042], [12, 2109], [13, 2242], [14, 2360], [15, 2455], [16, 2585], [17, 2688], [18, 2779], [19, 2878], [20, 2981], [21, 3082], [22, 3192], [23, 3319], [24, 3453], [25, 3505], [26, 3619], [27, 3752], [28, 3927], [29, 4054], [30, 4168], [31, 4287], [32, 4420], [33, 4497], [34, 4603], [35, 4678], [36, 4764], [37, 4852], [38, 4937], [39, 4986], [40, 5059], [41, 5153], [42, 5228], [43, 5326], [44, 5404], [45, 5499], [46, 5581], [47, 5647], [48, 5724], [49, 5822], [50, 5852], [51, 5922], [53, 6030], [54, 6123], [55, 6227], [56, 6313], [57, 6441], [58, 6561], [59, 6747], [60, 6812]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-03T15:12:43.299Z",
-    "duration_minutes": 60,
-    "last_viewers": 6850,
-    "unique_gifters": 0,
-    "source_id": "idn:mlm-261203211209"
   }
 ]
