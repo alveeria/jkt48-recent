@@ -62,6 +62,37 @@
     "source_id": "idn:pulang-kuliah-261215122058"
   },
   {
+    "id": "idn:alveeria-3637",
+    "platform": "idn",
+    "member": {
+      "name": "Sona",
+      "username": "jkt48_sona",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
+    },
+    "title": "yeay",
+    "url": "https://www.idn.app/jkt48_sona/live/yeay-261215115033",
+    "image": "https://cdn.idn.app/livestream/e52f0366d91115080d34c9e3fde35c1e.webp",
+    "started_at": "2026-12-15T04:50:39.000Z",
+    "last_seen_at": "2026-12-15T05:56:55.100Z",
+    "peak_viewers": 4055,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[7, 448], [8, 504], [9, 559], [10, 599], [11, 668], [12, 796], [13, 833], [14, 894], [15, 959], [16, 1017], [17, 1067], [18, 1194], [19, 1262], [20, 1329], [21, 1405], [22, 1470], [23, 1527], [24, 1586], [25, 1630], [26, 1694], [27, 1731], [28, 1786], [29, 1804], [30, 1856], [31, 1907], [32, 1976], [33, 2032], [34, 2076], [35, 2108], [36, 2173], [37, 2232], [38, 2284], [39, 2329], [40, 2357], [41, 2411], [42, 2451], [43, 2476], [44, 2682], [45, 2821], [46, 2963], [47, 3023], [48, 3114], [49, 3163], [50, 3253], [51, 3294], [52, 3321], [53, 3365], [54, 3405], [55, 3434], [56, 3471], [57, 3514], [58, 3606], [59, 3649], [60, 3718], [61, 3772], [62, 3822], [63, 3885], [64, 3943], [65, 3991], [66, 4040]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-15T05:56:55.100Z",
+    "duration_minutes": 66,
+    "last_viewers": 4055,
+    "unique_gifters": 0,
+    "source_id": "idn:yeay-261215115033"
+  },
+  {
     "id": "idn:alveeria-3634",
     "platform": "idn",
     "member": {
@@ -6186,36 +6217,5 @@
     "last_viewers": 9257,
     "unique_gifters": 0,
     "source_id": "idn:haai-261203221722"
-  },
-  {
-    "id": "idn:alveeria-3437",
-    "platform": "idn",
-    "member": {
-      "name": "Rilly",
-      "username": "jkt48_rilly",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/5e38d8edf838fca332ba020f7bb73ec2.webp?v=1743097350"
-    },
-    "title": "Laipuuuuu",
-    "url": "https://www.idn.app/jkt48_rilly/live/laipuuuuu-261203220144",
-    "image": "https://cdn.idn.app/livestream/3883259323904e4fead70f7f683af586.webp",
-    "started_at": "2026-12-03T15:01:49.000Z",
-    "last_seen_at": "2026-12-03T16:04:29.181Z",
-    "peak_viewers": 4203,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 5], [2, 17], [3, 92], [4, 127], [5, 230], [6, 400], [7, 433], [8, 566], [9, 705], [10, 839], [11, 932], [12, 1029], [13, 1118], [14, 1208], [15, 1243], [16, 1317], [17, 1412], [18, 1481], [19, 1566], [20, 1642], [21, 1720], [22, 1814], [23, 1904], [24, 1974], [25, 2063], [26, 2128], [27, 2179], [28, 2228], [29, 2249], [30, 2315], [31, 2419], [32, 2506], [33, 2611], [34, 2699], [35, 2785], [36, 2814], [37, 2882], [38, 2953], [39, 3031], [40, 3084], [41, 3134], [42, 3184], [43, 3237], [44, 3294], [45, 3349], [46, 3393], [47, 3438], [48, 3488], [49, 3531], [50, 3554], [51, 3613], [52, 3658], [53, 3698], [54, 3741], [55, 3791], [56, 3831], [57, 3880], [58, 3932], [59, 4001], [60, 4061], [61, 4129], [63, 4203]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-03T16:04:29.181Z",
-    "duration_minutes": 63,
-    "last_viewers": 4203,
-    "unique_gifters": 0,
-    "source_id": "idn:laipuuuuu-261203220144"
   }
 ]
