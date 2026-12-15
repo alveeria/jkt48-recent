@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 15 Des 2026, 12.44 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 15 Des 2026, 12.49 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Sona | IDN Live | yeay | 15 Des 2026, 11.50 | 3.386 |
-| Maxine | IDN Live | lanjut | 15 Des 2026, 12.00 | 3.408 |
-| Fahira | IDN Live | Siapa yaah? | 15 Des 2026, 12.02 | 2.609 |
-| Danella | IDN Live | pulang kuliah | 15 Des 2026, 12.21 | 1.106 |
-| Daisy | IDN Live | hiii | 15 Des 2026, 12.22 | 810 |
-| Elin | IDN Live | Hai | 15 Des 2026, 12.32 | 436 |
+| Sona | IDN Live | yeay | 15 Des 2026, 11.50 | 3.649 |
+| Maxine | IDN Live | lanjut | 15 Des 2026, 12.00 | 3.770 |
+| Fahira | IDN Live | Siapa yaah? | 15 Des 2026, 12.02 | 3.032 |
+| Daisy | IDN Live | hiii | 15 Des 2026, 12.22 | 1.255 |
+| Elin | IDN Live | Hai | 15 Des 2026, 12.32 | 746 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Danella | IDN Live | pulang kuliah | 15 Des 2026, 12.21 | 23m | 1.106 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 15 Des 2026, 11.31 | 62m | 3.038 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 14 Des 2026, 20.19 | 4m | 447 | 0 | — | — | 0 |
 | Rara | IDN Live | Yap | 14 Des 2026, 20.10 | 13m | 773 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Michie | IDN Live | hihihi | 10 Des 2026, 20.09 | 60m | 9.515 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 10 Des 2026, 20.01 | 63m | 7.268 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 10 Des 2026, 19.02 | 61m | 6.336 | 0 | — | — | 0 |
-| Gita | IDN Live | Gits | 10 Des 2026, 19.01 | 61m | 5.328 | 0 | — | — | 0 |
 
 ## Lisensi
 
