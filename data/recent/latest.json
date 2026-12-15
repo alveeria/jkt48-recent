@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3636",
+    "platform": "idn",
+    "member": {
+      "name": "Daisy",
+      "username": "jkt48_daisy",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6d067c899ba88ed2f4ca8f09d384501b.webp?v=1778755316"
+    },
+    "title": "hiii",
+    "url": "https://www.idn.app/jkt48_daisy/live/hiii-261215122202",
+    "image": "https://cdn.idn.app/livestream/055928f05a00a57294530c20e38b25b8.webp",
+    "started_at": "2026-12-15T05:22:10.000Z",
+    "last_seen_at": "2026-12-15T05:49:09.804Z",
+    "peak_viewers": 1255,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 9], [2, 46], [3, 62], [4, 98], [5, 159], [6, 210], [7, 263], [8, 286], [9, 319], [10, 346], [11, 377], [12, 394], [13, 423], [14, 469], [15, 521], [16, 573], [17, 633], [18, 680], [19, 711], [20, 740], [21, 770], [22, 810], [23, 893], [24, 937], [25, 982], [26, 1164], [27, 1255]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/4oaS7oW3fVz6",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-15T05:49:09.804Z",
+    "duration_minutes": 27,
+    "last_viewers": 1255,
+    "unique_gifters": 0,
+    "source_id": "idn:hiii-261215122202"
+  },
+  {
     "id": "idn:alveeria-3635",
     "platform": "idn",
     "member": {
@@ -6186,36 +6217,5 @@
     "last_viewers": 4203,
     "unique_gifters": 0,
     "source_id": "idn:laipuuuuu-261203220144"
-  },
-  {
-    "id": "idn:alveeria-3435",
-    "platform": "idn",
-    "member": {
-      "name": "Ekin",
-      "username": "jkt48_ekin",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/bcd54a4ea423aed142ea0e22ea9258a8.webp?v=1743097485"
-    },
-    "title": "Sama Rilly dan kakak2",
-    "url": "https://www.idn.app/jkt48_ekin/live/sama-rilly-dan-kakak2-261203220040",
-    "image": "https://cdn.idn.app/livestream/251ec58b80aaef35830d0ac005625997.webp",
-    "started_at": "2026-12-03T15:00:45.000Z",
-    "last_seen_at": "2026-12-03T16:03:18.176Z",
-    "peak_viewers": 10199,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 68], [2, 343], [3, 455], [4, 714], [5, 842], [6, 1100], [7, 1456], [8, 1565], [9, 1902], [10, 2212], [11, 2492], [12, 2749], [13, 2966], [14, 3047], [15, 3333], [16, 3543], [17, 3688], [18, 3899], [19, 4123], [20, 4260], [21, 4420], [22, 4578], [23, 4751], [24, 4949], [25, 5134], [26, 5301], [27, 5446], [28, 5509], [29, 5624], [30, 5757], [31, 5915], [32, 6075], [33, 6259], [34, 6450], [35, 6542], [36, 6673], [37, 6811], [38, 6971], [39, 7100], [40, 7247], [41, 7380], [42, 7507], [43, 7641], [44, 7772], [45, 7888], [46, 8004], [47, 8111], [48, 8229], [49, 8282], [50, 8386], [51, 8499], [52, 8621], [53, 8752], [54, 8876], [55, 8981], [56, 9149], [57, 9303], [58, 9460], [59, 9610], [60, 9765], [61, 10017], [62, 10163], [63, 10199]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/3GzmMqHzNnZY",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-03T16:03:18.176Z",
-    "duration_minutes": 63,
-    "last_viewers": 10199,
-    "unique_gifters": 0,
-    "source_id": "idn:sama-rilly-dan-kakak2-261203220040"
   }
 ]
