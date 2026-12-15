@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 15 Des 2026, 13.40 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 15 Des 2026, 13.45 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Danella | IDN Live | pulang kuliah | 15 Des 2026, 12.21 | 2.613 |
-| Daisy | IDN Live | hiii | 15 Des 2026, 12.22 | 2.236 |
+| Danella | IDN Live | pulang kuliah | 15 Des 2026, 12.21 | 2.783 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 15 Des 2026, 13.44 | 135 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Elin | IDN Live | Hai | 15 Des 2026, 12.32 | 65m | 2.447 | 0 | — | — | 0 |
-| Daisy | IDN Live | hiii | 15 Des 2026, 12.22 | 27m | 1.255 | 0 | — | — | 0 |
+| Daisy | IDN Live | hiii | 15 Des 2026, 12.22 | 81m | 2.303 | 0 | — | — | 0 |
 | Danella | IDN Live | pulang kuliah | 15 Des 2026, 12.21 | 23m | 1.106 | 0 | — | — | 0 |
 | Fahira | IDN Live | Siapa yaah? | 15 Des 2026, 12.02 | 81m | 4.560 | 0 | — | — | 0 |
 | Maxine | IDN Live | lanjut | 15 Des 2026, 12.00 | 83m | 5.646 | 0 | — | — | 0 |
