@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 22.38 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 22.43 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Siapa yaah? | 16 Des 2026, 21.24 | 7.362 |
-| Elin | IDN Live | Hai | 16 Des 2026, 21.29 | 3.562 |
-| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 10.871 |
-| Ekin | IDN Live | hai hai | 16 Des 2026, 22.31 | 1.393 |
+| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 11.451 |
+| Ekin | IDN Live | hai hai | 16 Des 2026, 22.31 | 2.046 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Elin | IDN Live | Hai | 16 Des 2026, 21.29 | 70m | 3.593 | 0 | — | — | 0 |
+| Fahira | IDN Live | Siapa yaah? | 16 Des 2026, 21.24 | 76m | 7.524 | 0 | — | — | 0 |
 | Ralyne | IDN Live | HAIII | 16 Des 2026, 21.24 | 71m | 6.100 | 0 | — | — | 0 |
 | Maxine | IDN Live | bobo 😴 | 16 Des 2026, 21.00 | 90m | 6.934 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 16 Des 2026, 20.23 | 75m | 5.547 | 0 | — | — | 0 |
@@ -93,8 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 12.08 | 58m | 5.496 | 0 | — | — | 0 |
 | Gracie | IDN Live | hiii | 13 Des 2026, 11.15 | 63m | 6.287 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 13 Des 2026, 10.57 | 34m | 6.907 | 0 | — | — | 0 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 10.20 | 68m | 5.787 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 09.42 | 59m | 5.671 | 0 | — | — | 0 |
 
 ## Lisensi
 
