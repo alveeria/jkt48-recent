@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 19.28 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 19.33 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Rilly | IDN Live | GEREMMM   | 16 Des 2026, 18.22 | 3.557 |
-| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/16 | 16 Des 2026, 18.50 | 224 |
-| Nayla | IDN Live | ないら | 16 Des 2026, 18.31 | 4.450 |
+| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/16 | 16 Des 2026, 18.50 | 242 |
+| Nayla | IDN Live | ないら | 16 Des 2026, 18.31 | 4.878 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Rilly | IDN Live | GEREMMM   | 16 Des 2026, 18.22 | 69m | 3.755 | 0 | — | — | 0 |
 | JKT48 | IDN Live | TEMEN MASAK EP.3 | 15 Des 2026, 15.48 | 77m | 10.432 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 15 Des 2026, 14.07 | 53m | 4.460 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 15 Des 2026, 13.58 | 61m | 5.215 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Ralyne | IDN Live | HAIII | 11 Des 2026, 14.48 | 63m | 2.801 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 11 Des 2026, 13.45 | 65m | 2.059 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 11 Des 2026, 13.26 | 35m | 1.517 | 0 | — | — | 0 |
-| Fritzy | IDN Live | GRWM | 11 Des 2026, 13.07 | 82m | 5.964 | 0 | — | — | 0 |
 
 ## Lisensi
 
