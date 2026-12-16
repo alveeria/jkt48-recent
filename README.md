@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 22.33 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 22.38 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ralyne | IDN Live | HAIII | 16 Des 2026, 21.24 | 5.976 |
-| Fahira | IDN Live | Siapa yaah? | 16 Des 2026, 21.24 | 6.824 |
-| Elin | IDN Live | Hai | 16 Des 2026, 21.29 | 3.179 |
-| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 10.175 |
-| Ekin | IDN Live | hai hai | 16 Des 2026, 22.31 | 486 |
+| Fahira | IDN Live | Siapa yaah? | 16 Des 2026, 21.24 | 7.362 |
+| Elin | IDN Live | Hai | 16 Des 2026, 21.29 | 3.562 |
+| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 10.871 |
+| Ekin | IDN Live | hai hai | 16 Des 2026, 22.31 | 1.393 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Ralyne | IDN Live | HAIII | 16 Des 2026, 21.24 | 71m | 6.100 | 0 | — | — | 0 |
 | Maxine | IDN Live | bobo 😴 | 16 Des 2026, 21.00 | 90m | 6.934 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 16 Des 2026, 20.23 | 75m | 5.547 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 16 Des 2026, 19.59 | 63m | 3.615 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Aralie | IDN Live | absen dulu  | 13 Des 2026, 10.57 | 34m | 6.907 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 10.20 | 68m | 5.787 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 09.42 | 59m | 5.671 | 0 | — | — | 0 |
-| Levi | IDN Live | Ayo ngobrol bareng! | 11 Des 2026, 15.54 | 5m | 349 | 0 | — | — | 0 |
 
 ## Lisensi
 
