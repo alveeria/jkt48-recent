@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 22.28 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 16 Des 2026, 22.33 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | bobo 😴 | 16 Des 2026, 21.00 | 6.768 |
-| Ralyne | IDN Live | HAIII | 16 Des 2026, 21.24 | 5.631 |
-| Fahira | IDN Live | Siapa yaah? | 16 Des 2026, 21.24 | 6.368 |
-| Elin | IDN Live | Hai | 16 Des 2026, 21.29 | 2.893 |
-| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 9.543 |
+| Ralyne | IDN Live | HAIII | 16 Des 2026, 21.24 | 5.976 |
+| Fahira | IDN Live | Siapa yaah? | 16 Des 2026, 21.24 | 6.824 |
+| Elin | IDN Live | Hai | 16 Des 2026, 21.29 | 3.179 |
+| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 10.175 |
+| Ekin | IDN Live | hai hai | 16 Des 2026, 22.31 | 486 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maxine | IDN Live | bobo 😴 | 16 Des 2026, 21.00 | 90m | 6.934 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 16 Des 2026, 20.23 | 75m | 5.547 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 16 Des 2026, 19.59 | 63m | 3.615 | 0 | — | — | 0 |
 | JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/16 | 16 Des 2026, 18.50 | 145m | 461 | 0 | — | — | 0 |
@@ -95,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 10.20 | 68m | 5.787 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 13 Des 2026, 09.42 | 59m | 5.671 | 0 | — | — | 0 |
 | Levi | IDN Live | Ayo ngobrol bareng! | 11 Des 2026, 15.54 | 5m | 349 | 0 | — | — | 0 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 11 Des 2026, 15.36 | 22m | 1.179 | 0 | — | — | 0 |
 
 ## Lisensi
 
