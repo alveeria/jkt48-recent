@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3649",
+    "platform": "idn",
+    "member": {
+      "name": "Jemima",
+      "username": "jkt48_jemima",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/54c286f829c7ff60a713e07d607edcc2.webp?v=1743097513"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_jemima/live/ayo-ngobrol-bareng-261216202307",
+    "image": "https://cdn.idn.app/livestream/bd50f036af94f3b3821b94a6381fc3e5.webp",
+    "started_at": "2026-12-16T13:23:12.000Z",
+    "last_seen_at": "2026-12-16T14:38:00.208Z",
+    "peak_viewers": 5547,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 46], [2, 142], [3, 242], [4, 326], [5, 406], [6, 481], [7, 554], [8, 610], [9, 688], [10, 750], [11, 809], [12, 886], [13, 953], [14, 1017], [15, 1050], [16, 1125], [17, 1207], [18, 1266], [19, 1322], [20, 1382], [21, 1455], [22, 1516], [23, 1572], [24, 1672], [25, 1759], [26, 1825], [27, 1895], [28, 1964], [29, 2027], [30, 2189], [31, 2281], [32, 2363], [33, 2437], [34, 2476], [35, 2546], [36, 2631], [37, 2710], [38, 2768], [39, 2857], [40, 2994], [41, 3123], [42, 3233], [43, 3306], [44, 3378], [45, 3448], [46, 3519], [47, 3569], [48, 3640], [49, 3696], [50, 3730], [51, 3789], [52, 3859], [53, 3929], [54, 4000], [55, 4088], [56, 4151], [57, 4206], [58, 4259], [59, 4312], [60, 4366], [61, 4421], [62, 4480], [63, 4526], [64, 4642], [65, 4760], [66, 4795], [67, 4897], [68, 4975], [69, 5049], [70, 5152], [71, 5216], [72, 5282], [73, 5394], [74, 5476], [75, 5547]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LE01hQ2n8yKq",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-16T14:38:00.208Z",
+    "duration_minutes": 75,
+    "last_viewers": 5547,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261216202307"
+  },
+  {
     "id": "idn:alveeria-3648",
     "platform": "idn",
     "member": {
