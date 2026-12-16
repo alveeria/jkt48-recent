@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3646",
+    "platform": "idn",
+    "member": {
+      "name": "Nayla",
+      "username": "jkt48_nayla",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/910f26252548bf370c7492e9ec668250.webp?v=1778761743"
+    },
+    "title": "ないら",
+    "url": "https://www.idn.app/jkt48_nayla/live/naira-261216183118",
+    "image": "https://cdn.idn.app/livestream/61e27621318dc435b9cea0fb3cb11a4e.webp",
+    "started_at": "2026-12-16T11:31:23.000Z",
+    "last_seen_at": "2026-12-16T12:33:56.398Z",
+    "peak_viewers": 4921,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[47, 3595], [48, 3656], [49, 3722], [50, 3786], [51, 3862], [52, 4033], [53, 4157], [54, 4220], [55, 4314], [56, 4390], [57, 4450], [58, 4530], [59, 4610], [60, 4674], [61, 4774], [62, 4834], [63, 4921]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-16T12:33:56.398Z",
+    "duration_minutes": 63,
+    "last_viewers": 4921,
+    "unique_gifters": 0,
+    "source_id": "idn:naira-261216183118"
+  },
+  {
     "id": "idn:alveeria-3645",
     "platform": "idn",
     "member": {
@@ -6186,36 +6217,5 @@
     "last_viewers": 6205,
     "unique_gifters": 0,
     "source_id": "idn:haii-261204152108"
-  },
-  {
-    "id": "idn:alveeria-3446",
-    "platform": "idn",
-    "member": {
-      "name": "Ekin",
-      "username": "jkt48_ekin",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/bcd54a4ea423aed142ea0e22ea9258a8.webp?v=1743097485"
-    },
-    "title": "sm kak intann",
-    "url": "https://www.idn.app/jkt48_ekin/live/sm-kak-intann-261204150223",
-    "image": "https://cdn.idn.app/livestream/2c43ef738bdab059e6a385f9e2bd23e8.webp",
-    "started_at": "2026-12-04T08:02:30.000Z",
-    "last_seen_at": "2026-12-04T09:06:07.320Z",
-    "peak_viewers": 6869,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 55], [2, 225], [3, 392], [4, 519], [5, 667], [6, 790], [7, 901], [8, 1007], [9, 1110], [10, 1220], [11, 1337], [12, 1433], [13, 1516], [14, 1636], [15, 1908], [16, 2070], [17, 2198], [18, 2289], [19, 2500], [20, 2603], [21, 2944], [22, 3178], [23, 3429], [24, 3680], [25, 3810], [26, 3934], [27, 4054], [28, 4146], [29, 4250], [30, 4332], [31, 4415], [32, 4503], [33, 4600], [34, 4695], [35, 4762], [36, 4849], [37, 4922], [38, 5002], [39, 5089], [40, 5141], [41, 5203], [42, 5288], [43, 5358], [44, 5422], [45, 5489], [46, 5557], [47, 5604], [48, 5673], [49, 5743], [50, 5809], [51, 5881], [52, 5986], [53, 6075], [54, 6173], [55, 6245], [56, 6324], [57, 6396], [58, 6473], [59, 6546], [60, 6588], [61, 6628], [62, 6706], [63, 6777], [64, 6869]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/3GzmMqHzNnZY",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-04T09:06:07.320Z",
-    "duration_minutes": 64,
-    "last_viewers": 6869,
-    "unique_gifters": 0,
-    "source_id": "idn:sm-kak-intann-261204150223"
   }
 ]
