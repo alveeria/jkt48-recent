@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 17.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 17.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Indah | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.33 | 2.840 |
-| Gita | IDN Live | Gits | 17 Des 2026, 17.34 | 2.553 |
-| Elin | IDN Live | Hai | 17 Des 2026, 17.34 | 1.299 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.43 | 422 |
-| Delynn | IDN Live | h hai | 17 Des 2026, 17.43 | 380 |
-| Lyn | IDN Live | hi | 17 Des 2026, 17.43 | 136 |
-| Muthe | IDN Live | Hi | 17 Des 2026, 17.44 | 1 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.33 | 4.738 |
+| Gita | IDN Live | Gits | 17 Des 2026, 17.34 | 4.731 |
+| Elin | IDN Live | Hai | 17 Des 2026, 17.34 | 2.643 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.43 | 2.418 |
+| Delynn | IDN Live | h hai | 17 Des 2026, 17.43 | 3.658 |
+| Muthe | IDN Live | Hi | 17 Des 2026, 17.44 | 1.917 |
+| Christy | IDN Live | Wedeh | 17 Des 2026, 17.45 | 2.940 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.48 | 486 |
+| Ribka | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.50 | 0 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lyn | IDN Live | hi | 17 Des 2026, 17.43 | 5m | 1.347 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 17 Des 2026, 11.30 | 35m | 714 | 0 | — | — | 0 |
 | Intan | IDN Live | temenin grwm | 17 Des 2026, 09.53 | 39m | 883 | 0 | — | — | 0 |
 | Trisha | IDN Live | haai | 16 Des 2026, 23.40 | 61m | 5.053 | 0 | — | — | 0 |
@@ -97,7 +100,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fahira | IDN Live | ada apa??? | 14 Des 2026, 16.32 | 80m | 5.337 | 0 | — | — | 0 |
 | Lily | IDN Live | Haii | 14 Des 2026, 16.16 | 32m | 6.069 | 0 | — | — | 0 |
 | Maxine | SHOWROOM |  | 14 Des 2026, 15.38 | 14m | 1.487 | 501 | 4.366 | 108 | 679 |
-| Maxine | IDN Live | haaaaii | 14 Des 2026, 15.01 | 35m | 4.939 | 0 | — | — | 0 |
 
 ## Lisensi
 

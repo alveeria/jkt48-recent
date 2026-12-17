@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3661",
+    "platform": "idn",
+    "member": {
+      "name": "Lyn",
+      "username": "jkt48_lyn",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ee2e0cc39430cd350beff149bf93ee6d.webp?v=1778756223"
+    },
+    "title": "hi",
+    "url": "https://www.idn.app/jkt48_lyn/live/hi-261217174328",
+    "image": "https://cdn.idn.app/livestream/fc29ad13a68e420f34da1358f84c350d.webp",
+    "started_at": "2026-12-17T10:43:33.000Z",
+    "last_seen_at": "2026-12-17T10:48:40.674Z",
+    "peak_viewers": 1347,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 11], [1, 63], [2, 248], [3, 421], [4, 747], [5, 1055]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-17T10:48:40.674Z",
+    "duration_minutes": 5,
+    "last_viewers": 1347,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261217174328"
+  },
+  {
     "id": "idn:alveeria-3660",
     "platform": "idn",
     "member": {
@@ -6186,36 +6217,5 @@
     "last_viewers": 1575,
     "unique_gifters": 0,
     "source_id": "idn:haiii-261204195651"
-  },
-  {
-    "id": "idn:alveeria-3462",
-    "platform": "idn",
-    "member": {
-      "name": "Giaa",
-      "username": "jkt48_giaa",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1cf340bb3a2b74fb5ba8dd469fa999c3.webp?v=1743097386"
-    },
-    "title": "makan ",
-    "url": "https://www.idn.app/jkt48_giaa/live/makan-261204194253",
-    "image": "https://cdn.idn.app/livestream/f25ed512cf1ee015cfc7297ba8f12d04.webp",
-    "started_at": "2026-12-04T12:42:59.000Z",
-    "last_seen_at": "2026-12-04T13:28:56.334Z",
-    "peak_viewers": 1965,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 1], [1, 12], [2, 81], [3, 129], [4, 178], [5, 207], [6, 237], [7, 264], [8, 308], [9, 336], [10, 356], [11, 395], [12, 427], [13, 479], [14, 502], [15, 536], [16, 571], [17, 597], [18, 634], [19, 671], [20, 717], [21, 778], [22, 828], [23, 880], [24, 938], [25, 1006], [26, 1096], [27, 1188], [28, 1257], [29, 1295], [30, 1355], [31, 1382], [32, 1424], [33, 1469], [34, 1512], [35, 1553], [36, 1598], [37, 1635], [38, 1687], [39, 1717], [40, 1762], [41, 1790], [42, 1820], [43, 1859], [44, 1891], [45, 1935], [46, 1965]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-04T13:28:56.334Z",
-    "duration_minutes": 46,
-    "last_viewers": 1965,
-    "unique_gifters": 0,
-    "source_id": "idn:makan-261204194253"
   }
 ]
