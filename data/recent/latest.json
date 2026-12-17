@@ -155,6 +155,37 @@
     "source_id": "idn:hallo-261217190126"
   },
   {
+    "id": "idn:alveeria-3696",
+    "platform": "idn",
+    "member": {
+      "name": "Bella",
+      "username": "jkt48_bella",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/cc7dba9f66e9e74856ced7c5d6b674b2.webp?v=1779088114"
+    },
+    "title": "Hellooo",
+    "url": "https://www.idn.app/jkt48_bella/live/hellooo-261217190125",
+    "image": "https://cdn.idn.app/livestream/0492fac508c1d95146db2ca5bfa61090.webp",
+    "started_at": "2026-12-17T12:01:30.000Z",
+    "last_seen_at": "2026-12-17T13:03:11.458Z",
+    "peak_viewers": 8076,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 13], [1, 47], [2, 246], [3, 338], [4, 617], [5, 804], [6, 934], [7, 1036], [8, 1186], [9, 1440], [10, 1661], [11, 1830], [12, 2009], [13, 2168], [14, 2255], [15, 2395], [16, 2525], [17, 2660], [18, 2794], [19, 2931], [20, 3047], [21, 3178], [22, 3294], [23, 3384], [24, 3492], [25, 3595], [26, 3689], [27, 3766], [28, 3846], [29, 3903], [30, 3996], [31, 4075], [32, 4161], [33, 4249], [34, 4334], [35, 4421], [36, 4512], [37, 4605], [38, 4694], [39, 4844], [40, 5226], [41, 5374], [42, 5538], [43, 5652], [44, 5807], [45, 5969], [46, 6174], [47, 6315], [48, 6515], [49, 6651], [50, 6758], [51, 6879], [52, 7002], [53, 7180], [54, 7300], [55, 7411], [56, 7519], [57, 7570], [58, 7675], [59, 7777], [60, 7898], [61, 7986], [62, 8076]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-17T13:03:11.458Z",
+    "duration_minutes": 62,
+    "last_viewers": 8076,
+    "unique_gifters": 0,
+    "source_id": "idn:hellooo-261217190125"
+  },
+  {
     "id": "idn:alveeria-3693",
     "platform": "idn",
     "member": {
@@ -6186,36 +6217,5 @@
     "last_viewers": 6587,
     "unique_gifters": 0,
     "source_id": "idn:yey-261206173119"
-  },
-  {
-    "id": "idn:alveeria-3496",
-    "platform": "idn",
-    "member": {
-      "name": "Michie",
-      "username": "jkt48_michie",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/618c8c824495bd9efea619a7fee89482.webp?v=1778761704"
-    },
-    "title": "wow",
-    "url": "https://www.idn.app/jkt48_michie/live/wow-261206162706",
-    "image": "https://cdn.idn.app/livestream/1f2b5496c51f9dfae332f751a01482c4.webp",
-    "started_at": "2026-12-06T09:27:12.000Z",
-    "last_seen_at": "2026-12-06T09:57:56.964Z",
-    "peak_viewers": 3164,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 81], [1, 223], [2, 480], [3, 633], [4, 711], [5, 862], [6, 989], [7, 1119], [8, 1228], [9, 1331], [10, 1438], [11, 1531], [12, 1628], [13, 1733], [14, 1843], [15, 1930], [16, 2024], [17, 2105], [18, 2174], [19, 2252], [20, 2349], [21, 2427], [22, 2464], [23, 2559], [24, 2635], [25, 2715], [26, 2796], [27, 2866], [28, 2935], [29, 3005], [30, 3085], [31, 3164]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KSfVE1uubAk6",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-06T09:57:56.964Z",
-    "duration_minutes": 31,
-    "last_viewers": 3164,
-    "unique_gifters": 0,
-    "source_id": "idn:wow-261206162706"
   }
 ]
