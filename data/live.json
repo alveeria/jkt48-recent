@@ -1,4 +1,32 @@
 {
-  "updated_at": "2026-12-17T04:26:51.344Z",
-  "lives": []
+  "updated_at": "2026-12-17T04:31:59.573Z",
+  "lives": [
+    {
+      "id": "idn:p-261217113039",
+      "platform": "idn",
+      "member": {
+        "name": "Giaa",
+        "username": "jkt48_giaa",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1cf340bb3a2b74fb5ba8dd469fa999c3.webp?v=1743097386"
+      },
+      "title": "p",
+      "url": "https://www.idn.app/jkt48_giaa/live/p-261217113039",
+      "image": "https://cdn.idn.app/livestream/6dc22e003eb8ded5cb3367b38081411b.webp",
+      "started_at": "2026-12-17T04:30:45.000Z",
+      "viewers": 72,
+      "last_seen_at": "2026-12-17T04:31:59.082Z",
+      "peak_viewers": 72,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 5], [1, 28]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
