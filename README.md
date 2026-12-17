@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 19.19 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 19.24 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Heidi | IDN Live | hii | 17 Des 2026, 18.23 | 5.613 |
-| Fahira | IDN Live | Siapa yaah? | 17 Des 2026, 18.23 | 8.211 |
-| Fiony | SHOWROOM |  | 17 Des 2026, 18.56 | 7.502 |
-| Fera | IDN Live | Ayo masuk | 17 Des 2026, 19.00 | 1.823 |
-| Carissa | IDN Live | Sama fera best 👍🏻 | 17 Des 2026, 19.01 | 2.597 |
-| Rara | IDN Live | Hallo | 17 Des 2026, 19.01 | 1.581 |
-| Bella | IDN Live | Hellooo | 17 Des 2026, 19.01 | 2.872 |
-| Ralyne | IDN Live | HAIII | 17 Des 2026, 19.02 | 1.927 |
-| Marsha | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 19.07 | 5.016 |
-| Oniel | IDN Live | sebelum vc😚 | 17 Des 2026, 19.07 | 3.678 |
-| Maxine | IDN Live | piye kabare | 17 Des 2026, 19.08 | 1.214 |
+| Heidi | IDN Live | hii | 17 Des 2026, 18.23 | 6.019 |
+| Fahira | IDN Live | Siapa yaah? | 17 Des 2026, 18.23 | 8.527 |
+| Fiony | SHOWROOM |  | 17 Des 2026, 18.56 | 8.426 |
+| Fera | IDN Live | Ayo masuk | 17 Des 2026, 19.00 | 2.171 |
+| Carissa | IDN Live | Sama fera best 👍🏻 | 17 Des 2026, 19.01 | 3.020 |
+| Rara | IDN Live | Hallo | 17 Des 2026, 19.01 | 1.810 |
+| Bella | IDN Live | Hellooo | 17 Des 2026, 19.01 | 3.429 |
+| Ralyne | IDN Live | HAIII | 17 Des 2026, 19.02 | 2.308 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 19.07 | 6.122 |
+| Oniel | IDN Live | sebelum vc😚 | 17 Des 2026, 19.07 | 4.638 |
+| Maxine | IDN Live | piye kabare | 17 Des 2026, 19.08 | 1.510 |
 
 ## Live terakhir — Des 2026
 
