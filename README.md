@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 19.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 19.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fiony | SHOWROOM |  | 17 Des 2026, 18.56 | 13.058 |
-| Bella | IDN Live | Hellooo | 17 Des 2026, 19.01 | 5.888 |
-| Ralyne | IDN Live | HAIII | 17 Des 2026, 19.02 | 3.965 |
-| Maxine | IDN Live | piye kabare | 17 Des 2026, 19.08 | 3.046 |
+| Fiony | SHOWROOM |  | 17 Des 2026, 18.56 | 13.730 |
+| Bella | IDN Live | Hellooo | 17 Des 2026, 19.01 | 6.709 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maxine | IDN Live | piye kabare | 17 Des 2026, 19.08 | 38m | 3.148 | 0 | — | — | 0 |
 | Oniel | IDN Live | sebelum vc😚 | 17 Des 2026, 19.07 | 32m | 6.817 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 19.07 | 32m | 8.897 | 0 | — | — | 0 |
+| Ralyne | IDN Live | HAIII | 17 Des 2026, 19.02 | 42m | 3.965 | 0 | — | — | 0 |
 | Rara | IDN Live | Hallo | 17 Des 2026, 19.01 | 39m | 2.418 | 0 | — | — | 0 |
 | Carissa | IDN Live | Sama fera best 👍🏻 | 17 Des 2026, 19.01 | 40m | 4.158 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 17 Des 2026, 19.00 | 36m | 2.807 | 0 | — | — | 0 |
@@ -93,8 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Trisha | IDN Live | haai | 16 Des 2026, 23.40 | 61m | 5.053 | 0 | — | — | 0 |
 | Giaa | IDN Live | p  | 16 Des 2026, 23.11 | 66m | 2.222 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 16 Des 2026, 22.46 | 75m | 4.170 | 0 | — | — | 0 |
-| Ekin | IDN Live | hai hai | 16 Des 2026, 22.31 | 67m | 7.099 | 0 | — | — | 0 |
-| Delynn | IDN Live | Hi  | 16 Des 2026, 21.29 | 88m | 12.864 | 0 | — | — | 0 |
 
 ## Lisensi
 
