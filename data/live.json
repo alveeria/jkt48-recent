@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:11:28.411Z",
+  "updated_at": "2026-12-17T13:16:38.512Z",
   "lives": [
     {
       "id": "showroom:318223:1797508607",
@@ -14,20 +14,20 @@
       "url": "https://www.showroom-live.com/r/JKT48_Fiony",
       "image": "https://static.showroom-live.com/image/room/cover/a2345e2127cf122ef7adb9d988a41e080dbd7f0db28bfc113335b7a341b68c7e_s.jpeg?v=1797508607",
       "started_at": "2026-12-17T11:56:47.000Z",
-      "viewers": 17614,
-      "last_seen_at": "2026-12-17T13:11:27.259Z",
-      "peak_viewers": 17614,
-      "gifts": 4101,
-      "gift_points": 64179,
-      "stars": 3512,
-      "comments": 6067,
+      "viewers": 17961,
+      "last_seen_at": "2026-12-17T13:15:35.858Z",
+      "peak_viewers": 17961,
+      "gifts": 4179,
+      "gift_points": 64341,
+      "stars": 3515,
+      "comments": 6405,
       "gift_breakdown": {
-        "Squirrel(anime)": 22,
-        "daruma(red)": 1466,
+        "Squirrel(anime)": 23,
+        "daruma(red)": 1536,
         "Ornament(anime)": 27,
-        "Twinkle Star (anime)": 664,
-        "snow flower(anime)": 641,
-        "colorful confetti (anime)": 84,
+        "Twinkle Star (anime)": 665,
+        "snow flower(anime)": 643,
+        "colorful confetti (anime)": 86,
         "Life heart(anime)": 344,
         "heart": 354,
         "Squid(anime)": 16,
@@ -58,7 +58,7 @@
         "White Xmas Snow Dome(anime)": 3,
         "Shooting Star(anime)": 1,
         "Present Socks(anime)": 2,
-        "Penlight(red)(anime)": 11,
+        "Penlight(red)(anime)": 13,
         "Penlight(light blue)(anime)": 1,
         "Penlight(purple)(anime)": 1,
         "ice-cream": 1,
@@ -76,70 +76,9 @@
         "Cat(anime)": 1,
         "Nice to meet you": 1
       },
-      "top_gifters": [
-        {
-          "rank": 1,
-          "name": "Jeffri",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/2001861.png?v=110"
-        },
-        {
-          "rank": 2,
-          "name": "kim-kim",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1047678.png?v=110"
-        },
-        {
-          "rank": 3,
-          "name": "Glunt",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1120795.png?v=110"
-        },
-        {
-          "rank": 4,
-          "name": "Farul Zidny",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/59.png?v=110"
-        },
-        {
-          "rank": 5,
-          "name": "Anisatrii",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1120508.png?v=110"
-        },
-        {
-          "rank": 6,
-          "name": "rashtra",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1.png?v=110"
-        },
-        {
-          "rank": 7,
-          "name": "rdtky11 salken",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1026260.png?v=110"
-        },
-        {
-          "rank": 8,
-          "name": "Riyan⚡YAW",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/2000303.png?v=110"
-        },
-        {
-          "rank": 9,
-          "name": "Alsagiya, P",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/2000066.png?v=110"
-        },
-        {
-          "rank": 10,
-          "name": "Asadprabu",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1139810.png?v=110"
-        }
-      ],
-      "viewer_series": [[1, 45], [2, 335], [3, 725], [4, 1197], [5, 1374], [6, 1752], [7, 2276], [8, 2609], [9, 3011], [10, 3366], [11, 4000], [12, 4253], [13, 4479], [14, 4567], [15, 4916], [16, 5081], [17, 5252], [18, 5472], [19, 5642], [20, 5828], [21, 5978], [22, 7260], [23, 7502], [24, 7636], [25, 7794], [26, 7901], [27, 8346], [28, 8385], [29, 8468], [30, 9153], [31, 9315], [32, 9532], [33, 9797], [34, 10185], [35, 10388], [36, 10626], [37, 10878], [38, 11196], [39, 11432], [40, 11721], [41, 11877], [42, 11950], [43, 12021], [44, 12307], [45, 12470], [46, 12765], [47, 12858], [48, 12933], [49, 13058], [50, 13184], [51, 13291], [52, 13486], [53, 13665], [54, 13730], [55, 13867], [56, 14024], [57, 14681], [58, 14757], [59, 14875], [60, 15038], [61, 15128], [62, 15206], [63, 15304], [64, 15470], [65, 15679], [66, 15777], [67, 15991], [68, 16120], [69, 16388], [70, 16760], [71, 16843], [72, 16888], [73, 17012], [74, 17294], [75, 17614]],
-      "estimated_gift_value_idr": 7333092.54,
+      "top_gifters": [],
+      "viewer_series": [[1, 45], [2, 335], [3, 725], [4, 1197], [5, 1374], [6, 1752], [7, 2276], [8, 2609], [9, 3011], [10, 3366], [11, 4000], [12, 4253], [13, 4479], [14, 4567], [15, 4916], [16, 5081], [17, 5252], [18, 5472], [19, 5642], [20, 5828], [21, 5978], [22, 7260], [23, 7502], [24, 7636], [25, 7794], [26, 7901], [27, 8346], [28, 8385], [29, 8468], [30, 9153], [31, 9315], [32, 9532], [33, 9797], [34, 10185], [35, 10388], [36, 10626], [37, 10878], [38, 11196], [39, 11432], [40, 11721], [41, 11877], [42, 11950], [43, 12021], [44, 12307], [45, 12470], [46, 12765], [47, 12858], [48, 12933], [49, 13058], [50, 13184], [51, 13291], [52, 13486], [53, 13665], [54, 13730], [55, 13867], [56, 14024], [57, 14681], [58, 14757], [59, 14875], [60, 15038], [61, 15128], [62, 15206], [63, 15304], [64, 15470], [65, 15679], [66, 15777], [67, 15991], [68, 16120], [69, 16388], [70, 16760], [71, 16843], [72, 16888], [73, 17012], [74, 17294], [75, 17614], [76, 17811], [77, 17875], [78, 17917], [79, 17961]],
+      "estimated_gift_value_idr": 7351602.66,
       "gift_rate_idr": 114.26,
       "gift_value_basis": "paid_points"
     }
