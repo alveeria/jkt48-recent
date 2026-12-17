@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 17.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 17 Des 2026, 18.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,21 +46,22 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Indah | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.33 | 5.704 |
-| Gita | IDN Live | Gits | 17 Des 2026, 17.34 | 5.645 |
-| Elin | IDN Live | Hai | 17 Des 2026, 17.34 | 3.575 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.43 | 3.529 |
-| Delynn | IDN Live | h hai | 17 Des 2026, 17.43 | 5.631 |
-| Muthe | IDN Live | Hi | 17 Des 2026, 17.44 | 3.055 |
-| Christy | IDN Live | Wedeh | 17 Des 2026, 17.45 | 4.830 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.48 | 1.423 |
-| Ribka | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.50 | 999 |
-| Aralie | IDN Live | absen dulu  | 17 Des 2026, 17.50 | 1.251 |
-| Levi | IDN Live | hai | 17 Des 2026, 17.50 | 896 |
-| Trisha | IDN Live | haai | 17 Des 2026, 17.51 | 1.172 |
-| Lyn | IDN Live | hi | 17 Des 2026, 17.51 | 393 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.54 | 37 |
-| Lulu | IDN Live | hii | 17 Des 2026, 17.55 | 0 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.33 | 7.020 |
+| Gita | IDN Live | Gits | 17 Des 2026, 17.34 | 6.749 |
+| Elin | IDN Live | Hai | 17 Des 2026, 17.34 | 4.608 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.43 | 4.822 |
+| Delynn | IDN Live | h hai | 17 Des 2026, 17.43 | 7.840 |
+| Muthe | IDN Live | Hi | 17 Des 2026, 17.44 | 4.225 |
+| Christy | IDN Live | Wedeh | 17 Des 2026, 17.45 | 6.871 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.48 | 2.549 |
+| Ribka | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.50 | 2.496 |
+| Aralie | IDN Live | absen dulu  | 17 Des 2026, 17.50 | 3.180 |
+| Levi | IDN Live | hai | 17 Des 2026, 17.50 | 2.297 |
+| Trisha | IDN Live | haai | 17 Des 2026, 17.51 | 3.195 |
+| Lyn | IDN Live | hi | 17 Des 2026, 17.51 | 1.541 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.54 | 1.120 |
+| Lulu | IDN Live | hii | 17 Des 2026, 17.55 | 957 |
+| Erine | IDN Live | hai | 17 Des 2026, 17.55 | 2.741 |
 
 ## Live terakhir — Des 2026
 
