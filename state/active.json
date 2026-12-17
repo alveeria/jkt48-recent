@@ -1,1 +1,86 @@
-{}
+{
+  "idn:ayo-ngobrol-bareng-261217173342": {
+    "id": "idn:ayo-ngobrol-bareng-261217173342",
+    "platform": "idn",
+    "member": {
+      "name": "Indah",
+      "username": "jkt48_indah",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/909548d57b8bc9ce5b7784107fa36858.webp?v=1778761549"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_indah/live/ayo-ngobrol-bareng-261217173342",
+    "image": "https://cdn.idn.app/livestream/88813cc8fda188b7ec1e048fe23bb416.webp",
+    "started_at": "2026-12-17T10:33:56.000Z",
+    "viewers": 91,
+    "last_seen_at": "2026-12-17T10:34:44.109Z",
+    "peak_viewers": 91,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 9], [1, 91]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  },
+  "idn:gits-261217173355": {
+    "id": "idn:gits-261217173355",
+    "platform": "idn",
+    "member": {
+      "name": "Gita",
+      "username": "jkt48_gita",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/449dae836a829fdd6767c3268ac51d93.webp?v=1778756058"
+    },
+    "title": "Gits",
+    "url": "https://www.idn.app/jkt48_gita/live/gits-261217173355",
+    "image": "https://cdn.idn.app/livestream/a425e28475e1a254bd415213e7958468.webp",
+    "started_at": "2026-12-17T10:34:00.000Z",
+    "viewers": 34,
+    "last_seen_at": "2026-12-17T10:34:44.109Z",
+    "peak_viewers": 34,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 3], [1, 34]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/jmcS5HF2Xazj",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  },
+  "idn:hai-261217173416": {
+    "id": "idn:hai-261217173416",
+    "platform": "idn",
+    "member": {
+      "name": "Elin",
+      "username": "jkt48_elin",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/0fb5a0de260626f7c1319567ce5e7f39.webp?v=1778761360"
+    },
+    "title": "Hai",
+    "url": "https://www.idn.app/jkt48_elin/live/hai-261217173416",
+    "image": "https://cdn.idn.app/livestream/590e137ffe592fc5e6353f3b2c995064.webp",
+    "started_at": "2026-12-17T10:34:21.000Z",
+    "viewers": 5,
+    "last_seen_at": "2026-12-17T10:34:44.109Z",
+    "peak_viewers": 5,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 5]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/gBuGTLoLJOCV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
