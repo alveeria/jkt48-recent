@@ -1,1 +1,30 @@
-{}
+{
+  "idn:ayo-senyumlah-15th-anniversary-concert-261208153259": {
+    "id": "idn:ayo-senyumlah-15th-anniversary-concert-261208153259",
+    "platform": "idn",
+    "member": {
+      "name": "JKT48",
+      "username": "jkt48-official",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/82baca53b222467300863a9f63b08d1b.webp?v=1731060895"
+    },
+    "title": "AYO SENYUMLAH | 15th Anniversary Concert",
+    "url": "https://www.idn.app/jkt48-official/live/ayo-senyumlah-15th-anniversary-concert-261208153259",
+    "image": "https://cdn.idn.app/livestream/7a1ebce0f5a95e062e0a5ee3074b7a2e.webp",
+    "started_at": "2026-12-19T11:00:49.000Z",
+    "viewers": 2160,
+    "last_seen_at": "2026-12-19T11:05:40.616Z",
+    "peak_viewers": 2160,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 525], [1, 896], [2, 1349], [3, 1618], [4, 1885], [5, 2160]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
