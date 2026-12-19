@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 19 Des 2026, 22.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 19 Des 2026, 22.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | AYO SENYUMLAH \| 15th Anniversary Concert | 19 Des 2026, 18.00 | 30.334 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| JKT48 | IDN Live | AYO SENYUMLAH \| 15th Anniversary Concert | 19 Des 2026, 18.00 | 284m | 30.334 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 18 Des 2026, 09.01 | 41m | 4.515 | 0 | — | — | 0 |
 | Jessi | IDN Live | sby | 18 Des 2026, 08.39 | 62m | 7.197 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 18 Des 2026, 07.52 | 32m | 4.159 | 0 | — | — | 0 |
@@ -91,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Olla | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.43 | 76m | 16.614 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 17 Des 2026, 17.34 | 80m | 10.513 | 0 | — | — | 0 |
 | Gita | IDN Live | Gits | 17 Des 2026, 17.34 | 61m | 12.589 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.33 | 60m | 13.881 | 0 | — | — | 0 |
 
 ## Lisensi
 
