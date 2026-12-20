@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3704",
+    "platform": "idn",
+    "member": {
+      "name": "Lulu",
+      "username": "jkt48_lulu",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/36ba8026da4af74247c2a8ddf919b6d3.webp?v=1778755600"
+    },
+    "title": "hii",
+    "url": "https://www.idn.app/jkt48_lulu/live/hii-261220234946",
+    "image": "https://cdn.idn.app/livestream/b6a7fea60db027be3ee6cb9148d88a48.webp",
+    "started_at": "2026-12-20T16:49:51.000Z",
+    "last_seen_at": "2026-12-20T17:51:18.630Z",
+    "peak_viewers": 7849,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 64], [2, 327], [3, 555], [4, 811], [5, 1124], [6, 1471], [7, 1766], [8, 2074], [9, 2357], [10, 2644], [11, 2857], [12, 2995], [13, 3212], [14, 3400], [15, 3568], [16, 3740], [17, 3888], [18, 4059], [19, 4190], [20, 4361], [21, 4535], [22, 4680], [23, 4840], [24, 4979], [25, 5110], [26, 5246], [27, 5321], [28, 5444], [29, 5560], [30, 5655], [31, 5748], [32, 5852], [33, 5941], [34, 6026], [35, 6125], [36, 6187], [37, 6256], [38, 6345], [39, 6415], [40, 6502], [41, 6605], [42, 6688], [43, 6759], [44, 6832], [45, 6862], [46, 6927], [47, 6983], [48, 7051], [49, 7096], [50, 7145], [51, 7208], [52, 7269], [53, 7324], [54, 7368], [55, 7416], [56, 7468], [57, 7523], [58, 7585], [59, 7640], [60, 7733], [61, 7821]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-20T17:51:18.630Z",
+    "duration_minutes": 61,
+    "last_viewers": 7849,
+    "unique_gifters": 0,
+    "source_id": "idn:hii-261220234946"
+  },
+  {
     "id": "idn:alveeria-3702",
     "platform": "idn",
     "member": {
