@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 00.42 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 00.47 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jessi | IDN Live | sby | 20 Des 2026, 23.47 | 8.846 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.48 | 9.119 |
-| Gita | IDN Live | Gits | 20 Des 2026, 23.48 | 9.062 |
-| Lulu | IDN Live | hii | 20 Des 2026, 23.49 | 7.294 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.50 | 7.258 |
-| Daisy | IDN Live | Hellowww | 20 Des 2026, 23.57 | 3.221 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.59 | 3.250 |
-| Anindya | IDN Live | hlo | 21 Des 2026, 00.00 | 4.643 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.01 | 4.282 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.03 | 3.491 |
-| Nayla | IDN Live | Hai | 21 Des 2026, 00.04 | 3.437 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.15 | 1.833 |
+| Jessi | IDN Live | sby | 20 Des 2026, 23.47 | 9.148 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.48 | 9.400 |
+| Gita | IDN Live | Gits | 20 Des 2026, 23.48 | 9.356 |
+| Lulu | IDN Live | hii | 20 Des 2026, 23.49 | 7.553 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.50 | 7.529 |
+| Daisy | IDN Live | Hellowww | 20 Des 2026, 23.57 | 3.341 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.59 | 3.391 |
+| Anindya | IDN Live | hlo | 21 Des 2026, 00.00 | 4.906 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.01 | 4.525 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.03 | 3.698 |
+| Nayla | IDN Live | Hai | 21 Des 2026, 00.04 | 3.665 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.15 | 2.008 |
 
 ## Live terakhir — Des 2026
 
