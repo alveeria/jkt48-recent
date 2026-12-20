@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 00.11 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 00.16 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jessi | IDN Live | sby | 20 Des 2026, 23.47 | 5.734 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.48 | 6.029 |
-| Gita | IDN Live | Gits | 20 Des 2026, 23.48 | 6.023 |
-| Lulu | IDN Live | hii | 20 Des 2026, 23.49 | 4.601 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.50 | 4.382 |
-| Daisy | IDN Live | Hellowww | 20 Des 2026, 23.57 | 1.476 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.59 | 1.436 |
-| Anindya | IDN Live | hlo | 21 Des 2026, 00.00 | 1.962 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.01 | 1.535 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.03 | 1.191 |
-| Nayla | IDN Live | Hai | 21 Des 2026, 00.04 | 969 |
+| Jessi | IDN Live | sby | 20 Des 2026, 23.47 | 6.562 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.48 | 6.889 |
+| Gita | IDN Live | Gits | 20 Des 2026, 23.48 | 6.818 |
+| Lulu | IDN Live | hii | 20 Des 2026, 23.49 | 5.321 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.50 | 5.064 |
+| Daisy | IDN Live | Hellowww | 20 Des 2026, 23.57 | 1.952 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.59 | 1.891 |
+| Anindya | IDN Live | hlo | 21 Des 2026, 00.00 | 2.637 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.01 | 2.274 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.03 | 1.806 |
+| Nayla | IDN Live | Hai | 21 Des 2026, 00.04 | 1.629 |
+| Lia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.15 | 26 |
 
 ## Live terakhir — Des 2026
 
