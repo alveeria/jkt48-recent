@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 00.06 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 00.11 WIB.
 
 ## Interval pembaruan
 
@@ -46,8 +46,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maira | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.12 | 3.544 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.24 | 2.024 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.24 | 2.299 |
 
 ## Live terakhir — Des 2026
 
@@ -55,6 +54,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Virgi | IDN Live | iya | 21 Des 2026, 23.31 | 32m | 2.563 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hellowww | 21 Des 2026, 23.21 | 35m | 1.753 | 0 | — | — | 0 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.12 | 56m | 3.718 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.28 | 91m | 7.045 | 0 | — | — | 0 |
 | Ribka | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.23 | 85m | 9.068 | 0 | — | — | 0 |
 | Maxine | IDN Live | haaaaiii | 21 Des 2026, 21.04 | 107m | 9.275 | 0 | — | — | 0 |
@@ -92,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Rara | IDN Live | Hallo | 17 Des 2026, 19.01 | 39m | 2.418 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 17 Des 2026, 19.01 | 62m | 8.076 | 0 | — | — | 0 |
 | Carissa | IDN Live | Sama fera best 👍🏻 | 17 Des 2026, 19.01 | 40m | 4.158 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 17 Des 2026, 19.00 | 36m | 2.807 | 0 | — | — | 0 |
 
 ## Lisensi
 
