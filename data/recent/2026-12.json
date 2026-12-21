@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3715",
+    "platform": "idn",
+    "member": {
+      "name": "Greesel",
+      "username": "jkt48_greesel",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/44057259b756c4d190b2283ebfb952b6.webp?v=1778756088"
+    },
+    "title": "helow",
+    "url": "https://www.idn.app/jkt48_greesel/live/helow-261221140123",
+    "image": "https://cdn.idn.app/livestream/b0acf690f324e027c3a9ba2c0dc6eb00.webp",
+    "started_at": "2026-12-21T07:01:40.000Z",
+    "last_seen_at": "2026-12-21T08:00:54.418Z",
+    "peak_viewers": 12344,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[1, 15], [2, 390], [3, 993], [4, 1263], [5, 1466], [6, 1726], [7, 2011], [8, 2305], [9, 2950], [10, 3330], [11, 3655], [12, 3983], [13, 4239], [14, 4526], [15, 4794], [16, 5250], [17, 5442], [18, 5680], [19, 5900], [20, 6044], [21, 6241], [22, 6413], [23, 6591], [24, 6748], [25, 6962], [26, 7154], [27, 7290], [28, 7477], [29, 7649], [30, 7811], [31, 7964], [32, 8112], [33, 8285], [34, 8379], [35, 8524], [36, 8672], [37, 8791], [38, 8925], [39, 9211], [40, 9449], [41, 9645], [42, 9817], [43, 9983], [44, 10132], [45, 10257], [46, 10442], [47, 10643], [48, 10833], [49, 11029], [50, 11166], [51, 11320], [52, 11435], [53, 11481], [54, 11646], [55, 11781], [56, 11896], [57, 12008], [58, 12125], [59, 12269]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/N7Y0Yn2baCsg",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-21T08:00:54.418Z",
+    "duration_minutes": 59,
+    "last_viewers": 12344,
+    "unique_gifters": 0,
+    "source_id": "idn:helow-261221140123"
+  },
+  {
     "id": "idn:alveeria-3714",
     "platform": "idn",
     "member": {
