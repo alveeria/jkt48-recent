@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 14.39 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 14.44 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Eli | IDN Live | Annyeong | 21 Des 2026, 14.02 | 6.114 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.01 | 9.818 |
-| Greesel | IDN Live | helow | 21 Des 2026, 14.01 | 9.078 |
-| Marsha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.02 | 10.207 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.39 | 3 |
+| Eli | IDN Live | Annyeong | 21 Des 2026, 14.02 | 6.703 |
+| Greesel | IDN Live | helow | 21 Des 2026, 14.01 | 10.048 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.02 | 11.114 |
+| Olla | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.39 | 626 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Olla | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.01 | 37m | 9.818 | 0 | — | — | 0 |
 | Lia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.15 | 61m | 3.608 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 21 Des 2026, 00.04 | 64m | 4.647 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.03 | 68m | 5.209 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Erine | IDN Live | hai | 17 Des 2026, 17.55 | 31m | 11.005 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 17 Des 2026, 17.55 | 66m | 7.906 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 17 Des 2026, 17.54 | 66m | 7.840 | 0 | — | — | 0 |
-| Erine | IDN Live | hai | 17 Des 2026, 17.53 | 0m | 0 | 0 | — | — | 0 |
 
 ## Lisensi
 
