@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 23.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 21 Des 2026, 23.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ribka | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.23 | 8.865 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.28 | 6.308 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.12 | 2.172 |
-| Daisy | IDN Live | Hellowww | 21 Des 2026, 23.21 | 1.260 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.24 | 1.130 |
-| Virgi | IDN Live | iya | 21 Des 2026, 23.31 | 1.342 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.28 | 6.671 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.12 | 2.479 |
+| Daisy | IDN Live | Hellowww | 21 Des 2026, 23.21 | 1.513 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.24 | 1.348 |
+| Virgi | IDN Live | iya | 21 Des 2026, 23.31 | 1.706 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Ribka | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.23 | 85m | 9.068 | 0 | — | — | 0 |
 | Maxine | IDN Live | haaaaiii | 21 Des 2026, 21.04 | 107m | 9.275 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 21 Des 2026, 20.27 | 93m | 10.040 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 16.27 | 89m | 11.727 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fiony | SHOWROOM |  | 17 Des 2026, 18.56 | 79m | 17.961 | 4.179 | 64.341 | 3.515 | 6.405 |
 | Fahira | IDN Live | Siapa yaah? | 17 Des 2026, 18.23 | 77m | 9.475 | 0 | — | — | 0 |
 | Heidi | IDN Live | hii | 17 Des 2026, 18.23 | 75m | 7.339 | 0 | — | — | 0 |
-| Sona | IDN Live | haii | 17 Des 2026, 18.22 | 33m | 2.911 | 0 | — | — | 0 |
 
 ## Lisensi
 
