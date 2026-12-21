@@ -1,4 +1,59 @@
 {
-  "updated_at": "2026-12-21T11:16:19.221Z",
-  "lives": []
+  "updated_at": "2026-12-21T15:01:58.435Z",
+  "lives": [
+    {
+      "id": "idn:haaaaiii-261221210449",
+      "platform": "idn",
+      "member": {
+        "name": "Maxine",
+        "username": "jkt48_maxine",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2047774f0cf81a814865c9e0923b4709.webp?v=1779088248"
+      },
+      "title": "haaaaiii",
+      "url": "https://www.idn.app/jkt48_maxine/live/haaaaiii-261221210449",
+      "image": "https://cdn.idn.app/livestream/91bc0eb0d81475958775d03efbb300c2.webp",
+      "started_at": "2026-12-21T14:04:55.000Z",
+      "viewers": 5406,
+      "last_seen_at": "2026-12-21T15:01:57.258Z",
+      "peak_viewers": 5406,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[52, 5043], [53, 5116], [54, 5176], [55, 5237], [56, 5295], [57, 5348]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:p-261221202745",
+      "platform": "idn",
+      "member": {
+        "name": "Giaa",
+        "username": "jkt48_giaa",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1cf340bb3a2b74fb5ba8dd469fa999c3.webp?v=1743097386"
+      },
+      "title": "p",
+      "url": "https://www.idn.app/jkt48_giaa/live/p-261221202745",
+      "image": "https://cdn.idn.app/livestream/5667ae724a9010f9bb0b31e633df3603.webp",
+      "started_at": "2026-12-21T13:27:52.000Z",
+      "viewers": 10040,
+      "last_seen_at": "2026-12-21T15:00:55.547Z",
+      "peak_viewers": 10040,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[89, 9846], [90, 9902], [91, 9954], [92, 9977], [93, 10019]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
