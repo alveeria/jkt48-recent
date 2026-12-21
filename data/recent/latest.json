@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3728",
+    "platform": "idn",
+    "member": {
+      "name": "Virgi",
+      "username": "jkt48_virgi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ea02d0c4199b0f536272811de09a3fc5.webp?v=1743097272"
+    },
+    "title": "iya",
+    "url": "https://www.idn.app/jkt48_virgi/live/iya-261221233059",
+    "image": "https://cdn.idn.app/livestream/3ed508b43b4d449a5d1a5670e551e254.webp",
+    "started_at": "2026-12-21T16:31:04.000Z",
+    "last_seen_at": "2026-12-21T17:03:29.441Z",
+    "peak_viewers": 2563,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 12], [1, 48], [2, 133], [3, 328], [4, 396], [5, 501], [6, 595], [7, 677], [8, 769], [9, 881], [10, 919], [11, 1037], [12, 1140], [13, 1218], [14, 1299], [15, 1372], [16, 1445], [17, 1514], [18, 1583], [19, 1663], [20, 1706], [21, 1779], [22, 1851], [23, 1916], [24, 1980], [25, 2045], [26, 2135], [27, 2195], [28, 2259], [29, 2331], [30, 2402], [31, 2481], [32, 2530]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-21T17:03:29.441Z",
+    "duration_minutes": 32,
+    "last_viewers": 2563,
+    "unique_gifters": 0,
+    "source_id": "idn:iya-261221233059"
+  },
+  {
     "id": "idn:alveeria-3726",
     "platform": "idn",
     "member": {
@@ -6240,36 +6271,5 @@
     "last_viewers": 5154,
     "unique_gifters": 0,
     "source_id": "idn:haii-261207200514"
-  },
-  {
-    "id": "idn:alveeria-3530",
-    "platform": "idn",
-    "member": {
-      "name": "Eli",
-      "username": "jkt48_eli",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/0f4369fe4c881fe2dc077df5d1c6bba2.webp?v=1778756126"
-    },
-    "title": "Annyeong",
-    "url": "https://www.idn.app/jkt48_eli/live/annyeong-261207195336",
-    "image": "https://cdn.idn.app/livestream/696c3a8e21af6b89faf138050d510dea.webp",
-    "started_at": "2026-12-07T12:53:42.000Z",
-    "last_seen_at": "2026-12-07T13:31:47.769Z",
-    "peak_viewers": 4145,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 54], [1, 137], [2, 237], [3, 421], [4, 515], [5, 597], [6, 682], [7, 796], [8, 945], [9, 1013], [10, 1071], [11, 1157], [12, 1243], [13, 1313], [14, 1425], [15, 1532], [16, 1623], [17, 1670], [18, 1773], [19, 1872], [20, 1968], [21, 2086], [22, 2222], [23, 2354], [24, 2471], [25, 2580], [26, 2715], [27, 2845], [28, 2971], [30, 3169], [31, 3382], [32, 3458], [33, 3606], [34, 3730], [35, 3841], [36, 3938], [37, 3989], [38, 4086]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/C93cx9bobpGd",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-07T13:31:47.769Z",
-    "duration_minutes": 38,
-    "last_viewers": 4145,
-    "unique_gifters": 0,
-    "source_id": "idn:annyeong-261207195336"
   }
 ]
