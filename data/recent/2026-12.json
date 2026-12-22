@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3750",
+    "platform": "idn",
+    "member": {
+      "name": "Fritzy",
+      "username": "jkt48_fritzy",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/f4d25811b1b50effd560fb480cac8ba0.webp?v=1778761438"
+    },
+    "title": "Hii",
+    "url": "https://www.idn.app/jkt48_fritzy/live/hii-261222225854",
+    "image": "https://cdn.idn.app/livestream/6ea6bddc10a7d4420cdb54efd31b2a92.webp",
+    "started_at": "2026-12-22T15:58:59.000Z",
+    "last_seen_at": "2026-12-22T16:28:49.856Z",
+    "peak_viewers": 7298,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 72], [2, 275], [3, 527], [4, 872], [5, 1210], [6, 1660], [8, 2194], [9, 2464], [10, 2672], [11, 2905], [12, 3139], [13, 3413], [14, 3628], [15, 3858], [16, 4298], [17, 4593], [18, 4846], [19, 5275], [20, 5521], [21, 5646], [22, 5832], [23, 6073], [24, 6267], [25, 6450], [26, 6616], [27, 6791], [28, 6968], [29, 7127], [30, 7298]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/dsKjuKRqfoRE",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-22T16:28:49.856Z",
+    "duration_minutes": 30,
+    "last_viewers": 7298,
+    "unique_gifters": 0,
+    "source_id": "idn:hii-261222225854"
+  },
+  {
     "id": "idn:alveeria-3749",
     "platform": "idn",
     "member": {
