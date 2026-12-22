@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3743",
+    "platform": "idn",
+    "member": {
+      "name": "Rara",
+      "username": "jkt48_rara",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1c1ced380ede33a7e1f493b00b877630.webp?v=1779088190"
+    },
+    "title": "Hai hai hai",
+    "url": "https://www.idn.app/jkt48_rara/live/hai-hai-hai-261222210152",
+    "image": "https://cdn.idn.app/livestream/7a723e2a210fe6c25604b6a51c76b549.webp",
+    "started_at": "2026-12-22T14:01:57.000Z",
+    "last_seen_at": "2026-12-22T15:10:29.570Z",
+    "peak_viewers": 3727,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 20], [2, 63], [3, 146], [4, 205], [5, 256], [6, 299], [7, 400], [8, 506], [9, 615], [10, 648], [11, 712], [12, 784], [13, 841], [14, 906], [15, 964], [16, 1023], [17, 1085], [18, 1164], [19, 1237], [20, 1293], [21, 1349], [22, 1405], [23, 1439], [24, 1464], [25, 1492], [26, 1536], [27, 1578], [28, 1627], [29, 1674], [30, 1717], [31, 1774], [32, 1844], [33, 1893], [34, 1941], [35, 1985], [36, 2064], [37, 2127], [38, 2195], [39, 2256], [40, 2279], [41, 2314], [42, 2358], [43, 2422], [44, 2493], [45, 2578], [46, 2641], [47, 2705], [48, 2753], [49, 2797], [50, 2851], [51, 2888], [52, 2926], [53, 2987], [54, 3024], [55, 3048], [56, 3078], [57, 3122], [58, 3178], [59, 3221], [60, 3270], [61, 3307], [62, 3347], [63, 3404], [64, 3460], [65, 3531], [66, 3606], [67, 3643], [68, 3673], [69, 3727]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-22T15:10:29.570Z",
+    "duration_minutes": 69,
+    "last_viewers": 3727,
+    "unique_gifters": 0,
+    "source_id": "idn:hai-hai-hai-261222210152"
+  },
+  {
     "id": "idn:alveeria-3742",
     "platform": "idn",
     "member": {
