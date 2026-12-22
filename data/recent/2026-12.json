@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3751",
+    "platform": "idn",
+    "member": {
+      "name": "Virgi",
+      "username": "jkt48_virgi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ea02d0c4199b0f536272811de09a3fc5.webp?v=1743097272"
+    },
+    "title": "iya",
+    "url": "https://www.idn.app/jkt48_virgi/live/iya-261222224553",
+    "image": "https://cdn.idn.app/livestream/0fa4318903abdbc73f8a74de2b15b9a0.webp",
+    "started_at": "2026-12-22T15:46:00.000Z",
+    "last_seen_at": "2026-12-22T16:33:59.590Z",
+    "peak_viewers": 6454,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 1], [1, 53], [2, 176], [3, 448], [4, 745], [5, 945], [6, 1120], [7, 1254], [8, 1455], [9, 1550], [10, 1726], [11, 1870], [12, 2003], [13, 2142], [14, 2249], [15, 2364], [16, 2475], [17, 2601], [18, 2724], [19, 2905], [21, 3168], [22, 3370], [23, 3521], [24, 3652], [25, 3874], [26, 4053], [27, 4211], [28, 4307], [29, 4422], [30, 4556], [31, 4654], [32, 4749], [33, 4835], [34, 4870], [35, 4971], [36, 5092], [37, 5233], [38, 5353], [39, 5484], [40, 5602], [41, 5708], [42, 5823], [43, 5940], [44, 6054], [45, 6172], [46, 6270], [47, 6361], [48, 6454]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-22T16:33:59.590Z",
+    "duration_minutes": 48,
+    "last_viewers": 6454,
+    "unique_gifters": 0,
+    "source_id": "idn:iya-261222224553"
+  },
+  {
     "id": "idn:alveeria-3750",
     "platform": "idn",
     "member": {
