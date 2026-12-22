@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.44 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 7.937 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 11.172 |
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 11.435 |
-| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 6.245 |
-| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 3.930 |
-| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 9.317 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 3.464 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 5.210 |
-| Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 4.565 |
-| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 6.730 |
+| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 11.871 |
+| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 6.955 |
+| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 4.414 |
+| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 10.258 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 3.909 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 6.050 |
+| Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 5.835 |
+| Virgi | IDN Live | iya | 22 Des 2026, 23.47 | 304 |
 
 ## Live terakhir — Des 2026
 
@@ -63,7 +61,9 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 30m | 7.298 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.50 | 13m | 1.748 | 0 | — | — | 0 |
-| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 48m | 6.454 | 0 | — | — | 0 |
+| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 58m | 6.730 | 0 | — | — | 0 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 100m | 11.172 | 0 | — | — | 0 |
+| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 104m | 8.076 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 102m | 8.582 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 21.12 | 64m | 2.717 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 22 Des 2026, 21.07 | 84m | 19.771 | 0 | — | — | 0 |
@@ -99,8 +99,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Marsha | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.02 | 95m | 16.940 | 0 | — | — | 0 |
 | Eli | IDN Live | Annyeong | 21 Des 2026, 14.02 | 98m | 12.192 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 14.01 | 37m | 9.818 | 0 | — | — | 0 |
-| Greesel | IDN Live | helow | 21 Des 2026, 14.01 | 59m | 12.344 | 0 | — | — | 0 |
-| Lia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.15 | 61m | 3.608 | 0 | — | — | 0 |
 
 ## Lisensi
 
