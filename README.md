@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 22.32 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 22.37 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Levi | IDN Live | hai | 22 Des 2026, 21.05 | 10.334 |
-| Michie | IDN Live | hai guys | 22 Des 2026, 21.07 | 19.771 |
-| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 2.789 |
-| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 2.335 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 3.555 |
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 1.358 |
+| Levi | IDN Live | hai | 22 Des 2026, 21.05 | 11.074 |
+| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 3.365 |
+| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 2.825 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 4.332 |
+| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 2.566 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 21.12 | 64m | 2.717 | 0 | — | — | 0 |
+| Michie | IDN Live | hai guys | 22 Des 2026, 21.07 | 84m | 19.771 | 0 | — | — | 0 |
 | Rara | IDN Live | Hai hai hai | 22 Des 2026, 21.01 | 69m | 3.727 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 96m | 7.315 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 33m | 2.195 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 00.01 | 63m | 5.392 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 21 Des 2026, 00.00 | 65m | 5.962 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.59 | 63m | 3.961 | 0 | — | — | 0 |
-| Daisy | IDN Live | Hellowww | 20 Des 2026, 23.57 | 64m | 3.806 | 0 | — | — | 0 |
 
 ## Lisensi
 
