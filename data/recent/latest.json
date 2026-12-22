@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3740",
+    "platform": "idn",
+    "member": {
+      "name": "Danella",
+      "username": "jkt48_danella",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/be61050d0a932e43131b95020de99eb5.webp?v=1778755347"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_danella/live/ayo-ngobrol-bareng-261222203836",
+    "image": "https://cdn.idn.app/livestream/953ad45e808386c9c1905c656a6043a4.webp",
+    "started_at": "2026-12-22T13:38:42.000Z",
+    "last_seen_at": "2026-12-22T14:11:59.457Z",
+    "peak_viewers": 2195,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 25], [2, 104], [3, 188], [4, 242], [5, 301], [6, 379], [7, 469], [8, 557], [9, 625], [10, 711], [11, 751], [12, 812], [13, 857], [14, 908], [15, 975], [16, 1030], [17, 1089], [18, 1151], [19, 1201], [20, 1263], [21, 1324], [22, 1400], [23, 1470], [24, 1536], [25, 1605], [26, 1683], [27, 1723], [28, 1809], [29, 1897], [30, 1970], [31, 2041], [32, 2107], [33, 2167]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-22T14:11:59.457Z",
+    "duration_minutes": 33,
+    "last_viewers": 2195,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261222203836"
+  },
+  {
     "id": "idn:alveeria-3739",
     "platform": "idn",
     "member": {
@@ -6240,36 +6271,5 @@
     "last_viewers": 8354,
     "unique_gifters": 0,
     "source_id": "idn:hii-261208144536"
-  },
-  {
-    "id": "idn:alveeria-3543",
-    "platform": "idn",
-    "member": {
-      "name": "Giaa",
-      "username": "jkt48_giaa",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1cf340bb3a2b74fb5ba8dd469fa999c3.webp?v=1743097386"
-    },
-    "title": "p",
-    "url": "https://www.idn.app/jkt48_giaa/live/p-261208143551",
-    "image": "https://cdn.idn.app/livestream/6b23b7eb89eaf79e202a351e30476ec6.webp",
-    "started_at": "2026-12-08T07:36:01.000Z",
-    "last_seen_at": "2026-12-08T08:15:24.431Z",
-    "peak_viewers": 2987,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[1, 13], [2, 124], [3, 229], [4, 290], [5, 340], [6, 390], [7, 449], [8, 500], [9, 547], [10, 588], [11, 659], [12, 742], [13, 767], [14, 800], [15, 843], [16, 892], [17, 956], [18, 995], [19, 1058], [20, 1130], [21, 1222], [22, 1325], [23, 1406], [24, 1476], [25, 1540], [26, 1623], [27, 1779], [28, 1860], [29, 1961], [30, 2035], [31, 2128], [32, 2192], [33, 2284], [34, 2387], [35, 2461], [36, 2548], [37, 2658], [38, 2765], [39, 2922]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/bvrb49s4z5Ds",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-08T08:15:24.431Z",
-    "duration_minutes": 39,
-    "last_viewers": 2987,
-    "unique_gifters": 0,
-    "source_id": "idn:p-261208143551"
   }
 ]
