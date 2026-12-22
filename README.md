@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 21.30 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 21.35 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 7.906 |
-| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 5.660 |
-| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 6.127 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 4.085 |
-| Rara | IDN Live | Hai hai hai | 22 Des 2026, 21.01 | 1.645 |
-| Levi | IDN Live | hai | 22 Des 2026, 21.05 | 3.678 |
-| Michie | IDN Live | hai guys | 22 Des 2026, 21.07 | 7.427 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 21.12 | 782 |
+| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 6.120 |
+| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 6.834 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 4.460 |
+| Rara | IDN Live | Hai hai hai | 22 Des 2026, 21.01 | 1.913 |
+| Levi | IDN Live | hai | 22 Des 2026, 21.05 | 4.221 |
+| Michie | IDN Live | hai guys | 22 Des 2026, 21.07 | 8.679 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 21.12 | 1.018 |
 
 ## Live terakhir — Des 2026
 
@@ -61,6 +60,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 33m | 2.195 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 22 Des 2026, 20.02 | 66m | 5.740 | 0 | — | — | 0 |
+| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 95m | 7.941 | 0 | — | — | 0 |
 | Sona | IDN Live | haii | 22 Des 2026, 19.00 | 106m | 8.086 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 22 Des 2026, 17.30 | 109m | 8.896 | 0 | — | — | 0 |
 | Lyn | IDN Live | hi | 22 Des 2026, 17.28 | 60m | 3.204 | 0 | — | — | 0 |
@@ -98,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Indah | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.48 | 60m | 9.459 | 0 | — | — | 0 |
 | Gita | IDN Live | Gits | 20 Des 2026, 23.48 | 61m | 9.528 | 0 | — | — | 0 |
 | Jessi | IDN Live | sby | 20 Des 2026, 23.47 | 79m | 10.321 | 0 | — | — | 0 |
-| Olla | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.47 | 2m | 231 | 0 | — | — | 0 |
 
 ## Lisensi
 
