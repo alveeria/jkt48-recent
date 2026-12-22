@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.13 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.19 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 6.721 |
-| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 5.886 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 8.277 |
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 8.364 |
-| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 4.307 |
-| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 3.238 |
-| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 1.742 |
-| Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 3.858 |
-| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 4.077 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 1.009 |
+| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 7.180 |
+| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 6.259 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 8.777 |
+| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 8.989 |
+| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 4.835 |
+| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 3.925 |
+| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 2.225 |
+| Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 5.521 |
+| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 5.221 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 1.435 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 1 |
 
 ## Live terakhir — Des 2026
 
