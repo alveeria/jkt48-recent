@@ -31,6 +31,37 @@
     "source_id": "idn:hi-261222172825"
   },
   {
+    "id": "idn:alveeria-3736",
+    "platform": "idn",
+    "member": {
+      "name": "Eli",
+      "username": "jkt48_eli",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/0f4369fe4c881fe2dc077df5d1c6bba2.webp?v=1778756126"
+    },
+    "title": "Annyeong",
+    "url": "https://www.idn.app/jkt48_eli/live/annyeong-261222165214",
+    "image": "https://cdn.idn.app/livestream/a6056b74a3ce748e2c3702e8d3a50425.webp",
+    "started_at": "2026-12-22T09:52:20.000Z",
+    "last_seen_at": "2026-12-22T12:12:56.284Z",
+    "peak_viewers": 8155,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[91, 5317], [92, 5343], [93, 5362], [94, 5394], [95, 5422], [96, 5457], [97, 5505], [98, 5572], [99, 5663], [100, 5722], [101, 5774], [102, 5832], [103, 5891], [104, 5947], [105, 5989], [106, 6069], [107, 6131], [108, 6162], [109, 6218], [110, 6279], [111, 6326], [112, 6374], [113, 6420], [114, 6471], [115, 6531], [116, 6561], [117, 6616], [118, 6664], [119, 6707], [120, 6758], [121, 6818], [122, 6883], [123, 6926], [124, 6952], [125, 6991], [126, 7033], [127, 7086], [128, 7124], [129, 7163], [130, 7198], [131, 7274], [132, 7327], [133, 7381], [134, 7436], [135, 7499], [136, 7561], [137, 7619], [138, 7826], [139, 7904], [140, 8020], [141, 8155]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/C93cx9bobpGd",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-22T12:12:56.284Z",
+    "duration_minutes": 141,
+    "last_viewers": 8155,
+    "unique_gifters": 0,
+    "source_id": "idn:annyeong-261222165214"
+  },
+  {
     "id": "idn:alveeria-3734",
     "platform": "idn",
     "member": {
@@ -6240,36 +6271,5 @@
     "last_viewers": 7323,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261208141226"
-  },
-  {
-    "id": "idn:alveeria-3541",
-    "platform": "idn",
-    "member": {
-      "name": "Maxine",
-      "username": "jkt48_maxine",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2047774f0cf81a814865c9e0923b4709.webp?v=1779088248"
-    },
-    "title": "jreng",
-    "url": "https://www.idn.app/jkt48_maxine/live/jreng-261208140111",
-    "image": "https://cdn.idn.app/livestream/c27b063dc006bab150d1880069699c26.webp",
-    "started_at": "2026-12-08T07:01:18.000Z",
-    "last_seen_at": "2026-12-08T08:13:21.732Z",
-    "peak_viewers": 5592,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[35, 3065], [36, 3110], [37, 3234], [38, 3328], [39, 3409], [40, 3471], [41, 3506], [42, 3586], [43, 3670], [44, 3738], [45, 3785], [46, 3866], [47, 3947], [48, 4004], [49, 4056], [50, 4128], [51, 4195], [52, 4252], [53, 4296], [54, 4353], [55, 4418], [56, 4481], [57, 4602], [58, 4694], [59, 4765], [60, 4829], [61, 4891], [62, 4968], [63, 5027], [64, 5093], [65, 5134], [66, 5184], [67, 5252], [68, 5330], [69, 5415], [70, 5463], [71, 5516], [72, 5549]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-08T08:13:21.732Z",
-    "duration_minutes": 72,
-    "last_viewers": 5592,
-    "unique_gifters": 0,
-    "source_id": "idn:jreng-261208140111"
   }
 ]
