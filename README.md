@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 22.58 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.03 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 5.386 |
-| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 4.627 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 6.743 |
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 6.183 |
-| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 2.076 |
-| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 1.479 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.50 | 1.154 |
-| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 341 |
+| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 5.831 |
+| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 5.008 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 7.211 |
+| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 6.996 |
+| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 2.656 |
+| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 1.963 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.50 | 1.748 |
+| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 646 |
+| Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 1.035 |
+| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 1.298 |
 
 ## Live terakhir — Des 2026
 
