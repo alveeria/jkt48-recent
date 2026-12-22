@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3739",
+    "platform": "idn",
+    "member": {
+      "name": "Fera",
+      "username": "jkt48_fera",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d66f83efb55bc65f61f4a3943dfd6c95.webp?v=1779088009"
+    },
+    "title": "Ayo masuk",
+    "url": "https://www.idn.app/jkt48_fera/live/ayo-masuk-261222200207",
+    "image": "https://cdn.idn.app/livestream/4d87400e77942f87f52560d08f764f8f.webp",
+    "started_at": "2026-12-22T13:02:12.000Z",
+    "last_seen_at": "2026-12-22T14:07:50.493Z",
+    "peak_viewers": 5740,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 10], [1, 67], [2, 211], [3, 249], [4, 327], [5, 395], [6, 475], [7, 583], [8, 648], [9, 721], [10, 788], [11, 882], [12, 985], [13, 1092], [14, 1156], [15, 1212], [16, 1270], [17, 1353], [18, 1431], [19, 1550], [20, 1645], [21, 1728], [22, 1779], [23, 1854], [24, 1934], [25, 2015], [26, 2113], [27, 2197], [28, 2273], [29, 2351], [30, 2446], [31, 2581], [32, 2692], [33, 2753], [34, 2834], [35, 2944], [36, 3019], [37, 3101], [38, 3210], [39, 3314], [40, 3400], [41, 3506], [42, 3596], [43, 3689], [44, 3797], [45, 3896], [46, 4011], [47, 4125], [48, 4175], [49, 4255], [50, 4317], [51, 4409], [52, 4500], [53, 4580], [54, 4676], [55, 4763], [56, 4840], [57, 4915], [58, 5025], [59, 5112], [60, 5211], [61, 5314], [62, 5400], [63, 5454], [64, 5549], [65, 5657], [66, 5740]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/POC6D488qiQY",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-22T14:07:50.493Z",
+    "duration_minutes": 66,
+    "last_viewers": 5740,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-masuk-261222200207"
+  },
+  {
     "id": "idn:alveeria-3738",
     "platform": "idn",
     "member": {
