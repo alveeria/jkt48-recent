@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 20.59 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 21.04 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 6.034 |
-| Fera | IDN Live | Ayo masuk | 22 Des 2026, 20.02 | 4.915 |
-| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 3.008 |
-| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 2.724 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 1.292 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 1.244 |
+| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 6.387 |
+| Fera | IDN Live | Ayo masuk | 22 Des 2026, 20.02 | 5.400 |
+| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 3.445 |
+| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 3.321 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 1.644 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 1.629 |
+| Rara | IDN Live | Hai hai hai | 22 Des 2026, 21.01 | 94 |
 
 ## Live terakhir — Des 2026
 
