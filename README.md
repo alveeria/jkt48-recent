@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 00.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 12.364 |
-| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 5.032 |
-| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 11.544 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 4.413 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 7.020 |
-| Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 7.363 |
+| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 12.941 |
+| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 5.616 |
+| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 13.022 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 4.894 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 7.962 |
+| Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 9.113 |
 
 ## Live terakhir — Des 2026
 
