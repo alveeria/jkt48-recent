@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.24 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 23.29 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 7.571 |
-| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 6.584 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 9.350 |
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 9.451 |
-| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 5.418 |
-| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 4.416 |
-| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 2.546 |
-| Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 6.520 |
-| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 6.145 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 1.829 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 1.469 |
+| Jazzy | IDN Live | ini jeji | 22 Des 2026, 21.58 | 7.894 |
+| Rilly | IDN Live | YAAAAASSSS  | 22 Des 2026, 22.02 | 6.900 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 9.790 |
+| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 9.962 |
+| Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 6.005 |
+| Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 4.856 |
+| Giaa | IDN Live | p | 22 Des 2026, 22.52 | 2.831 |
+| Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 7.298 |
+| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 7.125 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 2.184 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 2.389 |
+| Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 249 |
 
 ## Live terakhir — Des 2026
 
