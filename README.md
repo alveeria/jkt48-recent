@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 20.43 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 22 Des 2026, 20.48 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Sona | IDN Live | haii | 22 Des 2026, 19.00 | 7.892 |
-| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 4.844 |
-| Fera | IDN Live | Ayo masuk | 22 Des 2026, 20.02 | 3.543 |
-| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 1.586 |
-| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 906 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 301 |
-| Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 9 |
+| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 5.356 |
+| Fera | IDN Live | Ayo masuk | 22 Des 2026, 20.02 | 4.069 |
+| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 2.167 |
+| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 1.676 |
+| Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 711 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 563 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Sona | IDN Live | haii | 22 Des 2026, 19.00 | 106m | 8.086 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 22 Des 2026, 17.30 | 109m | 8.896 | 0 | — | — | 0 |
 | Lyn | IDN Live | hi | 22 Des 2026, 17.28 | 60m | 3.204 | 0 | — | — | 0 |
 | Eli | IDN Live | Annyeong | 22 Des 2026, 16.52 | 141m | 8.155 | 0 | — | — | 0 |
@@ -97,7 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Olla | IDN Live | Ayo ngobrol bareng! | 20 Des 2026, 23.47 | 2m | 231 | 0 | — | — | 0 |
 | JKT48 | IDN Live | AYO SENYUMLAH \| 15th Anniversary Concert | 19 Des 2026, 18.00 | 284m | 30.334 | 0 | — | — | 0 |
 | Olla | IDN Live | Ayo ngobrol bareng! | 18 Des 2026, 09.01 | 41m | 4.515 | 0 | — | — | 0 |
-| Jessi | IDN Live | sby | 18 Des 2026, 08.39 | 62m | 7.197 | 0 | — | — | 0 |
 
 ## Lisensi
 
