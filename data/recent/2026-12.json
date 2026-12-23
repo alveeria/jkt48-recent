@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3785",
+    "platform": "idn",
+    "member": {
+      "name": "Lily",
+      "username": "jkt48_lily",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/82c594a3ba1e3ef986d941a4ec936fa9.webp?v=1778761669"
+    },
+    "title": "Hai",
+    "url": "https://www.idn.app/jkt48_lily/live/hai-261224000409",
+    "image": "https://cdn.idn.app/livestream/8daad49578c9c15273f9f958aeb523a2.webp",
+    "started_at": "2026-12-23T17:04:18.000Z",
+    "last_seen_at": "2026-12-23T17:40:11.536Z",
+    "peak_viewers": 6185,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 3], [1, 108], [2, 320], [3, 924], [4, 1226], [5, 1469], [6, 1736], [7, 1977], [8, 2119], [9, 2321], [10, 2535], [11, 2701], [12, 2870], [13, 3073], [14, 3196], [15, 3340], [16, 3478], [17, 3616], [18, 3763], [19, 3920], [20, 4067], [21, 4233], [22, 4390], [23, 4511], [24, 4583], [25, 4707], [26, 4849], [27, 4969], [28, 5096], [29, 5229], [30, 5336], [31, 5409], [32, 5502], [33, 5651], [34, 5766], [35, 5865], [36, 6185]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/ERh0u6azjSIB",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-23T17:40:11.536Z",
+    "duration_minutes": 36,
+    "last_viewers": 6185,
+    "unique_gifters": 0,
+    "source_id": "idn:hai-261224000409"
+  },
+  {
     "id": "idn:alveeria-3783",
     "platform": "idn",
     "member": {
