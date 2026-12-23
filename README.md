@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 23.08 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 23.13 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ribka | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.30 | 11.994 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.40 | 8.745 |
-| Aralie | IDN Live | absen dulu  | 23 Des 2026, 23.01 | 2.672 |
-| Erine | IDN Live | hai | 23 Des 2026, 23.01 | 3.367 |
+| Aralie | IDN Live | absen dulu  | 23 Des 2026, 23.01 | 4.610 |
+| Erine | IDN Live | hai | 23 Des 2026, 23.01 | 5.530 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.40 | 88m | 8.745 | 0 | — | — | 0 |
+| Ribka | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.30 | 98m | 12.155 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 23 Des 2026, 19.37 | 10m | 3.803 | 0 | — | — | 0 |
 | Greesel | IDN Live | helow | 23 Des 2026, 19.36 | 10m | 2.919 | 0 | — | — | 0 |
 | JKT48 | IDN Live | KIRA KIRA GIRLS - 2026/12/23 | 23 Des 2026, 18.44 | 63m | 309 | 0 | — | — | 0 |
@@ -93,8 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Rara | IDN Live | Hai hai hai | 22 Des 2026, 21.01 | 69m | 3.727 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.43 | 96m | 7.315 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 33m | 2.195 | 0 | — | — | 0 |
-| Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 92m | 10.586 | 0 | — | — | 0 |
-| Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 106m | 9.396 | 0 | — | — | 0 |
 
 ## Lisensi
 
