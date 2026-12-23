@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 19.47 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 22.47 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | KIRA KIRA GIRLS - 2026/12/23 | 23 Des 2026, 18.44 | 309 |
-| Greesel | IDN Live | helow | 23 Des 2026, 19.36 | 2.919 |
-| Michie | IDN Live | hai guys | 23 Des 2026, 19.37 | 3.803 |
+| Ribka | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.30 | 10.145 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.40 | 7.174 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Michie | IDN Live | hai guys | 23 Des 2026, 19.37 | 10m | 3.803 | 0 | — | — | 0 |
+| Greesel | IDN Live | helow | 23 Des 2026, 19.36 | 10m | 2.919 | 0 | — | — | 0 |
+| JKT48 | IDN Live | KIRA KIRA GIRLS - 2026/12/23 | 23 Des 2026, 18.44 | 63m | 309 | 0 | — | — | 0 |
 | Muthe | IDN Live | Hi | 23 Des 2026, 17.29 | 91m | 12.733 | 0 | — | — | 0 |
 | Jessi | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 17.28 | 91m | 10.361 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 23 Des 2026, 16.15 | 92m | 4.707 | 0 | — | — | 0 |
@@ -91,9 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Danella | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 20.38 | 33m | 2.195 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 22 Des 2026, 20.37 | 92m | 10.586 | 0 | — | — | 0 |
 | Fahira | IDN Live | Princess imup | 22 Des 2026, 20.30 | 106m | 9.396 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 22 Des 2026, 20.02 | 66m | 5.740 | 0 | — | — | 0 |
-| Ralyne | IDN Live | HAIII | 22 Des 2026, 19.55 | 95m | 7.941 | 0 | — | — | 0 |
-| Sona | IDN Live | haii | 22 Des 2026, 19.00 | 106m | 8.086 | 0 | — | — | 0 |
 
 ## Lisensi
 
