@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 16.21 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 16.26 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lyn | IDN Live | hi | 23 Des 2026, 15.45 | 4.902 |
-| JKT48 | IDN Live | TEMEN MAIN EP.4!!! | 23 Des 2026, 15.52 | 7.200 |
-| Fera | IDN Live | Ayo masuk | 23 Des 2026, 16.10 | 1.131 |
-| Elin | IDN Live | Hai | 23 Des 2026, 16.15 | 463 |
+| Lyn | IDN Live | hi | 23 Des 2026, 15.45 | 5.462 |
+| JKT48 | IDN Live | TEMEN MAIN EP.4!!! | 23 Des 2026, 15.52 | 8.497 |
+| Fera | IDN Live | Ayo masuk | 23 Des 2026, 16.10 | 1.569 |
+| Elin | IDN Live | Hai | 23 Des 2026, 16.15 | 811 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Fera | IDN Live | Ayo masuk | 23 Des 2026, 15.59 | 10m | 1.559 | 0 | — | — | 0 |
-| Eli | IDN Live | Annyeong | 23 Des 2026, 14.35 | 83m | 6.788 | 0 | — | — | 0 |
+| Eli | IDN Live | Annyeong | 23 Des 2026, 14.35 | 109m | 6.986 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 23 Des 2026, 12.59 | 32m | 2.905 | 0 | — | — | 0 |
 | Oniel | IDN Live | grem | 23 Des 2026, 12.30 | 61m | 6.056 | 0 | — | — | 0 |
 | Oniel | IDN Live | grem | 23 Des 2026, 12.29 | 0m | 0 | 0 | — | — | 0 |
