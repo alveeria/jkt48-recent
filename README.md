@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 12.25 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 23 Des 2026, 12.31 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Danella | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 11.25 | 1.846 |
+| Oniel | IDN Live | grem | 23 Des 2026, 12.29 | 0 |
+| Oniel | IDN Live | grem | 23 Des 2026, 12.30 | 23 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Danella | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 11.25 | 63m | 1.895 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 10.52 | 32m | 2.006 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 23 Des 2026, 01.07 | 70m | 7.455 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 23 Des 2026, 01.06 | 70m | 4.453 | 0 | — | — | 0 |
@@ -91,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Danella | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.24 | 61m | 2.663 | 0 | — | — | 0 |
 | Daisy | IDN Live | Hellowww | 21 Des 2026, 23.21 | 35m | 1.753 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 23.12 | 56m | 3.718 | 0 | — | — | 0 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 21 Des 2026, 22.28 | 91m | 7.045 | 0 | — | — | 0 |
 
 ## Lisensi
 
