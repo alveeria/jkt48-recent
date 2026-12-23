@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3772",
+    "platform": "idn",
+    "member": {
+      "name": "Lyn",
+      "username": "jkt48_lyn",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ee2e0cc39430cd350beff149bf93ee6d.webp?v=1778756223"
+    },
+    "title": "hi",
+    "url": "https://www.idn.app/jkt48_lyn/live/hi-261223154544",
+    "image": "https://cdn.idn.app/livestream/f2f29318f5d1d72d27fa0e3f0cc53665.webp",
+    "started_at": "2026-12-23T08:45:49.000Z",
+    "last_seen_at": "2026-12-23T09:46:49.187Z",
+    "peak_viewers": 6676,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 19], [2, 87], [3, 174], [4, 237], [5, 319], [6, 413], [7, 644], [8, 872], [9, 1027], [10, 1197], [11, 1377], [12, 1558], [13, 1748], [14, 1836], [15, 2134], [16, 2389], [17, 2563], [18, 2702], [19, 2829], [20, 2942], [21, 3082], [22, 3183], [23, 3289], [24, 3408], [25, 3580], [26, 3744], [27, 3858], [28, 3940], [29, 4065], [30, 4139], [31, 4375], [32, 4491], [33, 4600], [34, 4698], [35, 4775], [36, 4902], [37, 5094], [38, 5185], [39, 5280], [40, 5384], [41, 5462], [42, 5536], [43, 5594], [44, 5650], [45, 5696], [46, 5727], [47, 5778], [48, 5837], [49, 5899], [50, 5951], [51, 6007], [52, 6060], [53, 6134], [54, 6241], [55, 6331], [56, 6407], [57, 6466], [58, 6516], [59, 6580], [60, 6635], [61, 6676]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/zKX62TOOW3xt",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-23T09:46:49.187Z",
+    "duration_minutes": 61,
+    "last_viewers": 6676,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261223154544"
+  },
+  {
     "id": "idn:alveeria-3771",
     "platform": "idn",
     "member": {
