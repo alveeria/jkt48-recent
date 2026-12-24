@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3824",
+    "platform": "idn",
+    "member": {
+      "name": "Nayla",
+      "username": "jkt48_nayla",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/910f26252548bf370c7492e9ec668250.webp?v=1778761743"
+    },
+    "title": "Habis main ",
+    "url": "https://www.idn.app/jkt48_nayla/live/habis-main-261224235225",
+    "image": "https://cdn.idn.app/livestream/5675589a38bcb13c20045323ab5ec635.webp",
+    "started_at": "2026-12-24T16:52:30.000Z",
+    "last_seen_at": "2026-12-24T18:25:50.690Z",
+    "peak_viewers": 6919,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[47, 3834], [48, 3881], [49, 3942], [50, 3979], [51, 4056], [52, 4138], [53, 4227], [54, 4305], [55, 4377], [56, 4467], [57, 4546], [58, 4639], [59, 4704], [60, 4770], [61, 4853], [62, 4924], [63, 4980], [64, 5048], [65, 5113], [66, 5182], [67, 5218], [68, 5296], [69, 5391], [70, 5456], [71, 5538], [72, 5661], [73, 5724], [74, 5802], [75, 5887], [76, 5935], [77, 6006], [78, 6060], [79, 6126], [80, 6235], [81, 6307], [82, 6336], [83, 6384], [84, 6447], [85, 6500], [86, 6569], [87, 6622], [88, 6685], [89, 6734], [90, 6781], [91, 6819], [92, 6853], [93, 6897]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-24T18:25:50.690Z",
+    "duration_minutes": 93,
+    "last_viewers": 6919,
+    "unique_gifters": 0,
+    "source_id": "idn:habis-main-261224235225"
+  },
+  {
     "id": "idn:alveeria-3820",
     "platform": "idn",
     "member": {
@@ -6221,36 +6252,5 @@
     "last_viewers": 7057,
     "unique_gifters": 0,
     "source_id": "idn:p-261214182517"
-  },
-  {
-    "id": "idn:alveeria-3625",
-    "platform": "idn",
-    "member": {
-      "name": "Fera",
-      "username": "jkt48_fera",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d66f83efb55bc65f61f4a3943dfd6c95.webp?v=1779088009"
-    },
-    "title": "Ayo masuk",
-    "url": "https://www.idn.app/jkt48_fera/live/ayo-masuk-261214170118",
-    "image": "https://cdn.idn.app/livestream/2f835d90c94339f92adcbd0231ffa566.webp",
-    "started_at": "2026-12-14T10:01:25.000Z",
-    "last_seen_at": "2026-12-14T11:05:29.739Z",
-    "peak_viewers": 3995,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 11], [1, 30], [2, 57], [3, 107], [4, 152], [5, 201], [6, 249], [7, 316], [8, 394], [9, 459], [10, 509], [11, 555], [12, 614], [13, 668], [14, 741], [15, 811], [16, 887], [17, 962], [18, 1030], [19, 1096], [20, 1171], [21, 1245], [22, 1321], [23, 1364], [24, 1433], [25, 1506], [26, 1566], [27, 1638], [28, 1713], [29, 1779], [30, 1838], [31, 1911], [32, 1974], [33, 2051], [34, 2104], [35, 2152], [36, 2218], [37, 2282], [38, 2348], [39, 2413], [40, 2482], [41, 2561], [42, 2632], [43, 2668], [44, 2727], [45, 2794], [46, 2859], [47, 2921], [48, 2984], [49, 3052], [50, 3102], [51, 3172], [52, 3293], [53, 3387], [54, 3463], [55, 3529], [56, 3581], [57, 3646], [58, 3701], [59, 3748], [60, 3794], [61, 3852], [62, 3868], [63, 3925], [64, 3976]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/POC6D488qiQY",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-14T11:05:29.739Z",
-    "duration_minutes": 64,
-    "last_viewers": 3995,
-    "unique_gifters": 0,
-    "source_id": "idn:ayo-masuk-261214170118"
   }
 ]

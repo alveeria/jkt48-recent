@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 01.26 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 01.31 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Aralie | IDN Live | absen dulu  | 25 Des 2026, 00.23 | 10.954 |
-| Nayla | IDN Live | Habis main  | 24 Des 2026, 23.52 | 6.919 |
-| Erine | IDN Live | hai | 25 Des 2026, 00.23 | 13.181 |
+| Aralie | IDN Live | absen dulu  | 25 Des 2026, 00.23 | 11.372 |
+| Erine | IDN Live | hai | 25 Des 2026, 00.23 | 13.635 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Nayla | IDN Live | Habis main  | 24 Des 2026, 23.52 | 93m | 6.919 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 23.37 | 67m | 5.660 | 0 | — | — | 0 |
 | Trisha | IDN Live | haaii | 24 Des 2026, 23.23 | 99m | 17.504 | 0 | — | — | 0 |
 | Delynn | IDN Live | HELOHELO  | 24 Des 2026, 23.17 | 101m | 16.999 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Lily | IDN Live | Hai | 24 Des 2026, 00.04 | 36m | 6.185 | 0 | — | — | 0 |
 | Nayla | IDN Live | Habis main  | 23 Des 2026, 23.21 | 94m | 7.848 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 23 Des 2026, 23.14 | 91m | 8.395 | 0 | — | — | 0 |
-| Aralie | IDN Live | absen dulu  | 23 Des 2026, 23.01 | 97m | 21.031 | 0 | — | — | 0 |
 
 ## Lisensi
 
