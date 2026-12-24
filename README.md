@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 19.11 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 19.16 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 1.023 |
-| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.09 | 47 |
-| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.11 | 59 |
+| Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 1.658 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 19.14 | 348 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.13 | 0m | 46 | 0 | — | — | 0 |
+| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.11 | 1m | 188 | 0 | — | — | 0 |
+| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.09 | 1m | 47 | 0 | — | — | 0 |
 | Carissa | IDN Live | Eyy kangen! Long time no see✌🏻😘 | 24 Des 2026, 17.29 | 100m | 6.364 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 24 Des 2026, 17.11 | 104m | 6.609 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 24 Des 2026, 16.59 | 82m | 5.114 | 0 | — | — | 0 |
@@ -91,9 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Nayla | IDN Live | Hai | 23 Des 2026, 01.06 | 70m | 4.453 | 0 | — | — | 0 |
 | Virgi | IDN Live | iya | 22 Des 2026, 23.47 | 4m | 397 | 0 | — | — | 0 |
 | Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 36m | 10.085 | 0 | — | — | 0 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 45m | 8.561 | 0 | — | — | 0 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 60m | 5.085 | 0 | — | — | 0 |
-| Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 64m | 13.969 | 0 | — | — | 0 |
 
 ## Lisensi
 
