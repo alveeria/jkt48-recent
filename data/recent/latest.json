@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3801",
+    "platform": "idn",
+    "member": {
+      "name": "Maira",
+      "username": "jkt48_maira",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/70b9fc067b21bedcee7946cdd12e11d9.webp?v=1743097448"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_maira/live/ayo-ngobrol-bareng-261224191405",
+    "image": "https://cdn.idn.app/livestream/fc89ff3097a24d810454e05334f70a67.webp",
+    "started_at": "2026-12-24T12:14:11.000Z",
+    "last_seen_at": "2026-12-24T13:19:23.876Z",
+    "peak_viewers": 5762,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 50], [1, 120], [2, 178], [3, 348], [4, 439], [5, 506], [6, 612], [7, 718], [8, 902], [9, 1043], [10, 1156], [11, 1262], [12, 1360], [13, 1463], [14, 1540], [15, 1628], [16, 1660], [17, 1752], [18, 1843], [19, 1958], [20, 2077], [21, 2170], [22, 2241], [23, 2333], [24, 2429], [25, 2509], [26, 2581], [27, 2678], [28, 2797], [29, 2876], [30, 2957], [31, 2989], [32, 3072], [33, 3120], [34, 3179], [35, 3287], [36, 3405], [37, 3502], [38, 3593], [39, 3676], [40, 3792], [41, 3871], [42, 3954], [43, 4079], [44, 4163], [45, 4233], [46, 4264], [47, 4349], [48, 4428], [49, 4514], [50, 4589], [51, 4650], [52, 4729], [53, 4801], [54, 4871], [55, 4938], [56, 5004], [57, 5081], [58, 5181], [59, 5268], [60, 5367], [61, 5405], [62, 5484], [63, 5564], [64, 5648], [65, 5722]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-24T13:19:23.876Z",
+    "duration_minutes": 65,
+    "last_viewers": 5762,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261224191405"
+  },
+  {
     "id": "idn:alveeria-3800",
     "platform": "idn",
     "member": {
@@ -6240,36 +6271,5 @@
     "last_viewers": 4482,
     "unique_gifters": 0,
     "source_id": "idn:grwm-tipis-261211122954"
-  },
-  {
-    "id": "idn:alveeria-3603",
-    "platform": "idn",
-    "member": {
-      "name": "Aralie",
-      "username": "jkt48_aralie",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/71e9df185dcc84e99ddf1dc97cc37467.webp?v=1778755244"
-    },
-    "title": "absen dulu ",
-    "url": "https://www.idn.app/jkt48_aralie/live/absen-dulu-261211115154",
-    "image": "https://cdn.idn.app/livestream/8132448b94e9fd5337d6448fbe27e8d1.webp",
-    "started_at": "2026-12-11T04:52:00.000Z",
-    "last_seen_at": "2026-12-11T05:53:07.505Z",
-    "peak_viewers": 5778,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 3], [1, 21], [2, 119], [3, 175], [4, 215], [5, 249], [6, 294], [8, 957], [9, 1035], [10, 1187], [11, 1296], [12, 1406], [13, 1507], [14, 1601], [15, 1690], [16, 1774], [17, 1872], [18, 1915], [19, 1983], [20, 2045], [21, 2117], [22, 2204], [23, 2288], [24, 2364], [25, 2426], [26, 2496], [27, 2578], [28, 2647], [29, 2722], [30, 2776], [31, 2855], [32, 2920], [33, 2997], [34, 3122], [35, 3231], [36, 3328], [37, 3379], [38, 3486], [39, 3575], [40, 3699], [41, 3806], [42, 3896], [43, 3996], [44, 4103], [45, 4213], [46, 4308], [47, 4415], [48, 4514], [49, 4632], [50, 4715], [51, 4816], [52, 4919], [53, 5022], [54, 5105], [55, 5189], [56, 5261], [57, 5316], [58, 5427], [59, 5523], [60, 5619], [61, 5718]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E0I7e29Eqkw6",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-11T05:53:07.505Z",
-    "duration_minutes": 61,
-    "last_viewers": 5778,
-    "unique_gifters": 0,
-    "source_id": "idn:absen-dulu-261211115154"
   }
 ]

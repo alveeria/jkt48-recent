@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 20.18 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 20.24 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 6.815 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 19.14 | 5.722 |
-| Fritzy | IDN Live | eh live.. | 24 Des 2026, 19.42 | 6.024 |
-| Ralyne | IDN Live | HAIII | 24 Des 2026, 19.58 | 2.101 |
-| Gita | IDN Live | Gits | 24 Des 2026, 20.03 | 2.640 |
-| Elin | IDN Live | Hai | 24 Des 2026, 20.16 | 98 |
+| Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 7.160 |
+| Fritzy | IDN Live | eh live.. | 24 Des 2026, 19.42 | 6.688 |
+| Ralyne | IDN Live | HAIII | 24 Des 2026, 19.58 | 2.566 |
+| Gita | IDN Live | Gits | 24 Des 2026, 20.03 | 3.384 |
+| Elin | IDN Live | Hai | 24 Des 2026, 20.16 | 344 |
+| Rara | IDN Live | Yooo | 24 Des 2026, 20.24 | 0 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maira | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 19.14 | 65m | 5.762 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.13 | 0m | 46 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.11 | 1m | 188 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.09 | 1m | 47 | 0 | — | — | 0 |
@@ -96,7 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Erine | IDN Live | hai | 23 Des 2026, 01.07 | 70m | 7.455 | 0 | — | — | 0 |
 | Nayla | IDN Live | Hai | 23 Des 2026, 01.06 | 70m | 4.453 | 0 | — | — | 0 |
 | Virgi | IDN Live | iya | 22 Des 2026, 23.47 | 4m | 397 | 0 | — | — | 0 |
-| Delynn | IDN Live | Malms | 22 Des 2026, 23.27 | 36m | 10.085 | 0 | — | — | 0 |
 
 ## Lisensi
 
