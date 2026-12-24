@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 19.06 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 19.11 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Carissa | IDN Live | Eyy kangen! Long time no see✌🏻😘 | 24 Des 2026, 17.29 | 6.174 |
-| Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 458 |
+| Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 1.023 |
+| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.09 | 47 |
+| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.11 | 59 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Carissa | IDN Live | Eyy kangen! Long time no see✌🏻😘 | 24 Des 2026, 17.29 | 100m | 6.364 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 24 Des 2026, 17.11 | 104m | 6.609 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 24 Des 2026, 16.59 | 82m | 5.114 | 0 | — | — | 0 |
 | Sona | IDN Live | haii | 24 Des 2026, 16.30 | 98m | 6.344 | 0 | — | — | 0 |
@@ -92,7 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Nachia | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.18 | 45m | 8.561 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 23.03 | 60m | 5.085 | 0 | — | — | 0 |
 | Trisha | IDN Live | haai | 22 Des 2026, 22.59 | 64m | 13.969 | 0 | — | — | 0 |
-| Fritzy | IDN Live | Hii | 22 Des 2026, 22.58 | 30m | 7.298 | 0 | — | — | 0 |
 
 ## Lisensi
 
