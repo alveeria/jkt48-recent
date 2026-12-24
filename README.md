@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 15.43 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 17.12 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Greesel | IDN Live | helow | 24 Des 2026, 14.37 | 12.149 |
-| Michie | IDN Live | hai guys | 24 Des 2026, 14.43 | 13.778 |
+| Fera | IDN Live | Ayo masuk | 24 Des 2026, 16.59 | 1.031 |
+| Sona | IDN Live | haii | 24 Des 2026, 16.30 | 3.138 |
+| Oniel | IDN Live | 🙌🏻 | 24 Des 2026, 16.08 | 6.766 |
+| Maxine | IDN Live | hi | 24 Des 2026, 17.11 | 40 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Michie | IDN Live | hai guys | 24 Des 2026, 14.43 | 59m | 13.778 | 0 | — | — | 0 |
+| Greesel | IDN Live | helow | 24 Des 2026, 14.37 | 65m | 12.149 | 0 | — | — | 0 |
 | Virgi | IDN Live | iya | 24 Des 2026, 14.06 | 56m | 6.675 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 12.12 | 61m | 4.413 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 24 Des 2026, 08.39 | 93m | 6.401 | 0 | — | — | 0 |
@@ -91,8 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.50 | 13m | 1.748 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 22 Des 2026, 22.47 | 65m | 7.296 | 0 | — | — | 0 |
 | Virgi | IDN Live | iya | 22 Des 2026, 22.46 | 58m | 6.730 | 0 | — | — | 0 |
-| Lana | IDN Live | Haii | 22 Des 2026, 22.25 | 97m | 13.124 | 0 | — | — | 0 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 22 Des 2026, 22.05 | 100m | 11.172 | 0 | — | — | 0 |
 
 ## Lisensi
 
