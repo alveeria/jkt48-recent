@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 21.05 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 21.10 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Gita | IDN Live | Gits | 24 Des 2026, 20.03 | 8.414 |
-| Elin | IDN Live | Hai | 24 Des 2026, 20.16 | 2.603 |
-| Rara | IDN Live | Yooo | 24 Des 2026, 20.24 | 2.540 |
-| Lana | IDN Live | Haii | 24 Des 2026, 21.00 | 1.186 |
+| Elin | IDN Live | Hai | 24 Des 2026, 20.16 | 2.902 |
+| Rara | IDN Live | Yooo | 24 Des 2026, 20.24 | 2.963 |
+| Lana | IDN Live | Haii | 24 Des 2026, 21.00 | 2.305 |
+| Eli | IDN Live | Annyeong | 24 Des 2026, 21.05 | 679 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Gita | IDN Live | Gits | 24 Des 2026, 20.03 | 61m | 8.414 | 0 | — | — | 0 |
 | Ralyne | IDN Live | HAIII | 24 Des 2026, 19.58 | 50m | 4.866 | 0 | — | — | 0 |
 | Fritzy | IDN Live | eh live.. | 24 Des 2026, 19.42 | 76m | 10.609 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 19.14 | 65m | 5.762 | 0 | — | — | 0 |
@@ -94,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Oniel | IDN Live | grem | 23 Des 2026, 12.30 | 61m | 6.056 | 0 | — | — | 0 |
 | Oniel | IDN Live | grem | 23 Des 2026, 12.29 | 0m | 0 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 11.25 | 63m | 1.895 | 0 | — | — | 0 |
-| Danella | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 10.52 | 32m | 2.006 | 0 | — | — | 0 |
 
 ## Lisensi
 
