@@ -1,4 +1,32 @@
 {
-  "updated_at": "2026-12-24T07:05:44.238Z",
-  "lives": []
+  "updated_at": "2026-12-24T07:10:54.853Z",
+  "lives": [
+    {
+      "id": "idn:iya-261224140617",
+      "platform": "idn",
+      "member": {
+        "name": "Virgi",
+        "username": "jkt48_virgi",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ea02d0c4199b0f536272811de09a3fc5.webp?v=1743097272"
+      },
+      "title": "iya",
+      "url": "https://www.idn.app/jkt48_virgi/live/iya-261224140617",
+      "image": "https://cdn.idn.app/livestream/83de7032f57af53071fa1a4c4dc72440.webp",
+      "started_at": "2026-12-24T07:06:22.000Z",
+      "viewers": 601,
+      "last_seen_at": "2026-12-24T07:10:53.812Z",
+      "peak_viewers": 601,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 22], [1, 71], [2, 233], [3, 445], [4, 506], [5, 601]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
