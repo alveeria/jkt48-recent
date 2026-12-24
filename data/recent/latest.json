@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3820",
+    "platform": "idn",
+    "member": {
+      "name": "Mikaela",
+      "username": "jkt48_mikaela",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/b58d5d3823f1ec33c15f9495dc491e53.webp?v=1743097539"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_mikaela/live/ayo-ngobrol-bareng-261224233720",
+    "image": "https://cdn.idn.app/livestream/9fb9a4ff60c06f409c305be4f8179704.webp",
+    "started_at": "2026-12-24T16:37:25.000Z",
+    "last_seen_at": "2026-12-24T17:44:33.917Z",
+    "peak_viewers": 5660,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[62, 5171], [63, 5250], [64, 5293], [65, 5400], [66, 5506], [67, 5605]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/9CSt22Hi6AIV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-24T17:44:33.917Z",
+    "duration_minutes": 67,
+    "last_viewers": 5660,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261224233720"
+  },
+  {
     "id": "idn:alveeria-3819",
     "platform": "idn",
     "member": {
@@ -6240,36 +6271,5 @@
     "last_viewers": 1487,
     "unique_gifters": 43,
     "source_id": "showroom:572576:1797237526"
-  },
-  {
-    "id": "idn:alveeria-3621",
-    "platform": "idn",
-    "member": {
-      "name": "Maxine",
-      "username": "jkt48_maxine",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2047774f0cf81a814865c9e0923b4709.webp?v=1779088248"
-    },
-    "title": "haaaaii",
-    "url": "https://www.idn.app/jkt48_maxine/live/haaaaii-261214150056",
-    "image": "https://cdn.idn.app/livestream/6e5d2c77e2a38015d4ed3a941b10af4d.webp",
-    "started_at": "2026-12-14T08:01:01.000Z",
-    "last_seen_at": "2026-12-14T08:36:06.383Z",
-    "peak_viewers": 4939,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 6], [1, 42], [2, 121], [3, 180], [4, 234], [5, 294], [6, 339], [7, 466], [8, 538], [9, 600], [10, 666], [11, 766], [12, 802], [13, 884], [14, 983], [15, 1095], [16, 1210], [17, 1402], [18, 1623], [19, 1821], [20, 2115], [21, 2328], [22, 2522], [23, 2624], [24, 2717], [25, 2823], [26, 2978], [27, 3163], [28, 3382], [29, 3579], [30, 3812], [31, 4000], [32, 4258], [33, 4314], [34, 4482], [35, 4712]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-14T08:36:06.383Z",
-    "duration_minutes": 35,
-    "last_viewers": 4939,
-    "unique_gifters": 0,
-    "source_id": "idn:haaaaii-261214150056"
   }
 ]

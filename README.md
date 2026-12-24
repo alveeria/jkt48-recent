@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 00.45 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 00.50 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Aralie | IDN Live | absen dulu  | 25 Des 2026, 00.23 | 5.648 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 23.37 | 5.660 |
-| Trisha | IDN Live | haaii | 24 Des 2026, 23.23 | 14.572 |
-| Nayla | IDN Live | Habis main  | 24 Des 2026, 23.52 | 4.227 |
-| Erine | IDN Live | hai | 25 Des 2026, 00.23 | 7.038 |
-| Delynn | IDN Live | HELOHELO  | 24 Des 2026, 23.17 | 15.272 |
-| Ribka | IDN Live | P | 24 Des 2026, 23.12 | 12.431 |
+| Aralie | IDN Live | absen dulu  | 25 Des 2026, 00.23 | 6.580 |
+| Trisha | IDN Live | haaii | 24 Des 2026, 23.23 | 15.628 |
+| Nayla | IDN Live | Habis main  | 24 Des 2026, 23.52 | 4.639 |
+| Erine | IDN Live | hai | 25 Des 2026, 00.23 | 8.136 |
+| Delynn | IDN Live | HELOHELO  | 24 Des 2026, 23.17 | 16.026 |
+| Ribka | IDN Live | P | 24 Des 2026, 23.12 | 13.150 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 23.37 | 67m | 5.660 | 0 | — | — | 0 |
 | Ekin | IDN Live | hai hai | 24 Des 2026, 22.31 | 15m | 2.907 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 24 Des 2026, 22.30 | 17m | 1.508 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 24 Des 2026, 22.26 | 21m | 1.092 | 0 | — | — | 0 |
@@ -97,7 +97,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Erine | IDN Live | hai | 23 Des 2026, 23.01 | 97m | 24.010 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.40 | 88m | 8.745 | 0 | — | — | 0 |
 | Ribka | IDN Live | Ayo ngobrol bareng! | 23 Des 2026, 21.30 | 98m | 12.155 | 0 | — | — | 0 |
-| Michie | IDN Live | hai guys | 23 Des 2026, 19.37 | 10m | 3.803 | 0 | — | — | 0 |
 
 ## Lisensi
 
