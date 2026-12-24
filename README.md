@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 22.12 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 24 Des 2026, 22.17 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lana | IDN Live | Haii | 24 Des 2026, 21.00 | 9.591 |
-| Eli | IDN Live | Annyeong | 24 Des 2026, 21.05 | 5.550 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 21.25 | 5.822 |
-| Rilly | IDN Live | YAAAAASSSS  | 24 Des 2026, 21.29 | 2.726 |
-| Heidi | IDN Live | malem | 24 Des 2026, 21.40 | 1.769 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 21.43 | 6.530 |
+| Lana | IDN Live | Haii | 24 Des 2026, 21.00 | 10.222 |
+| Eli | IDN Live | Annyeong | 24 Des 2026, 21.05 | 6.063 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 21.25 | 6.549 |
+| Rilly | IDN Live | YAAAAASSSS  | 24 Des 2026, 21.29 | 3.151 |
+| Heidi | IDN Live | malem | 24 Des 2026, 21.40 | 2.092 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 21.43 | 7.548 |
+| Intan | IDN Live | freekitiew | 24 Des 2026, 22.15 | 624 |
 
 ## Live terakhir — Des 2026
 
