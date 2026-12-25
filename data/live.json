@@ -1,4 +1,100 @@
 {
-  "updated_at": "2026-12-25T06:27:57.072Z",
-  "lives": []
+  "updated_at": "2026-12-25T06:33:06.511Z",
+  "lives": [
+    {
+      "id": "showroom:510071:1798180140",
+      "platform": "showroom",
+      "room_id": 510071,
+      "member": {
+        "name": "Nala",
+        "username": "JKT48_Nala",
+        "avatar": null
+      },
+      "title": "",
+      "url": "https://www.showroom-live.com/r/JKT48_Nala",
+      "image": "https://static.showroom-live.com/image/room/cover/e44adf3c6b43f688c3203dc24922621299a959827611d233c5390bc97e68e217_s.jpeg?v=1798180140",
+      "started_at": "2026-12-25T06:29:00.000Z",
+      "viewers": 661,
+      "last_seen_at": "2026-12-25T06:33:05.415Z",
+      "peak_viewers": 661,
+      "gifts": 87,
+      "gift_points": 1110,
+      "stars": 124,
+      "comments": 149,
+      "gift_breakdown": {
+        "snow flower(anime)": 36,
+        "Squirrel(anime)": 1,
+        "Twinkle Star (anime)": 45,
+        "Ornament(anime)": 1,
+        "colorful confetti (anime)": 3,
+        "mirror ball(anime)": 1
+      },
+      "top_gifters": [
+        {
+          "rank": 1,
+          "name": "Riyan⚡YAW",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/2000303.png?v=110"
+        },
+        {
+          "rank": 2,
+          "name": "150.203.1.3",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/39.png?v=110"
+        },
+        {
+          "rank": 3,
+          "name": "Prasetya Aditama",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/2001415.png?v=110"
+        },
+        {
+          "rank": 4,
+          "name": "Ashurin",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1132849.png?v=110"
+        },
+        {
+          "rank": 5,
+          "name": "ysf_y",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1137699.png?v=110"
+        },
+        {
+          "rank": 6,
+          "name": "MUKTAFI ",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1122193.png?v=110"
+        },
+        {
+          "rank": 7,
+          "name": "Alifiian Arrafi",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1033824.png?v=110"
+        },
+        {
+          "rank": 8,
+          "name": "ᯓ𔒝gorif.ᐟ♯",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1125206.png?v=110"
+        },
+        {
+          "rank": 9,
+          "name": "Renaldi.sispranata",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1055830.png?v=110"
+        },
+        {
+          "rank": 10,
+          "name": "Tsukamoto@Malaysia",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1043595.png?v=110"
+        }
+      ],
+      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511]],
+      "estimated_gift_value_idr": 126828.6,
+      "gift_rate_idr": 114.26,
+      "gift_value_basis": "paid_points"
+    }
+  ]
 }
