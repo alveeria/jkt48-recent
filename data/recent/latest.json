@@ -31,6 +31,37 @@
     "source_id": "idn:haiii-261225195819"
   },
   {
+    "id": "idn:alveeria-3841",
+    "platform": "idn",
+    "member": {
+      "name": "Maira",
+      "username": "jkt48_maira",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/70b9fc067b21bedcee7946cdd12e11d9.webp?v=1743097448"
+    },
+    "title": "Kangen maira?, join aja",
+    "url": "https://www.idn.app/jkt48_maira/live/kangen-maira-join-aja-261225194218",
+    "image": "https://cdn.idn.app/livestream/2e6a43e69d986ff22b19ac3162ba369c.webp",
+    "started_at": "2026-12-25T12:42:26.000Z",
+    "last_seen_at": "2026-12-25T13:51:51.333Z",
+    "peak_viewers": 5868,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 6], [1, 51], [2, 196], [3, 341], [4, 433], [5, 478], [6, 599], [7, 702], [8, 790], [9, 881], [10, 961], [11, 1052], [12, 1126], [13, 1199], [14, 1293], [15, 1369], [16, 1478], [17, 1575], [18, 1659], [19, 1762], [20, 1863], [21, 1951], [22, 2006], [23, 2036], [24, 2101], [25, 2241], [26, 2364], [27, 2460], [28, 2548], [29, 2643], [30, 2741], [31, 2827], [32, 2982], [33, 3110], [34, 3215], [35, 3316], [36, 3422], [37, 3510], [38, 3596], [39, 3668], [40, 3698], [41, 3765], [42, 3845], [43, 3892], [44, 3955], [45, 4008], [46, 4071], [47, 4136], [48, 4201], [49, 4250], [50, 4291], [51, 4336], [52, 4419], [53, 4485], [54, 4546], [55, 4617], [56, 4664], [57, 4749], [58, 4820], [59, 4866], [60, 4922], [61, 4988], [62, 5046], [63, 5110], [64, 5174], [65, 5245], [66, 5339], [67, 5411], [68, 5619], [69, 5803]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/E3NDetuVTDVI",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-25T13:51:51.333Z",
+    "duration_minutes": 69,
+    "last_viewers": 5868,
+    "unique_gifters": 0,
+    "source_id": "idn:kangen-maira-join-aja-261225194218"
+  },
+  {
     "id": "idn:alveeria-3840",
     "platform": "idn",
     "member": {
@@ -6253,36 +6284,5 @@
     "last_viewers": 10432,
     "unique_gifters": 0,
     "source_id": "idn:temen-masak-ep-3-261215134819"
-  },
-  {
-    "id": "idn:alveeria-3643",
-    "platform": "idn",
-    "member": {
-      "name": "Indah",
-      "username": "jkt48_indah",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/909548d57b8bc9ce5b7784107fa36858.webp?v=1778761549"
-    },
-    "title": "Ayo ngobrol bareng!",
-    "url": "https://www.idn.app/jkt48_indah/live/ayo-ngobrol-bareng-261215140710",
-    "image": "https://cdn.idn.app/livestream/1868556de4a59ff4928a0139ad1ec616.webp",
-    "started_at": "2026-12-15T07:07:16.000Z",
-    "last_seen_at": "2026-12-15T08:00:11.481Z",
-    "peak_viewers": 4460,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 23], [1, 152], [2, 396], [3, 667], [4, 831], [5, 959], [6, 1031], [7, 1170], [8, 1281], [9, 1369], [10, 1501], [11, 1599], [12, 1666], [13, 1752], [14, 1819], [15, 1899], [16, 2026], [17, 2134], [18, 2233], [19, 2308], [20, 2383], [21, 2471], [22, 2535], [23, 2573], [24, 2648], [25, 2702], [26, 2761], [27, 2822], [28, 2890], [29, 2961], [30, 3046], [31, 3126], [32, 3199], [33, 3265], [34, 3313], [35, 3368], [36, 3418], [37, 3465], [38, 3522], [39, 3585], [40, 3615], [41, 3678], [42, 3742], [43, 3799], [44, 3863], [45, 3920], [46, 3970], [47, 4045], [48, 4094], [49, 4152], [50, 4206], [51, 4298], [52, 4360], [53, 4460]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-15T08:00:11.481Z",
-    "duration_minutes": 53,
-    "last_viewers": 4460,
-    "unique_gifters": 0,
-    "source_id": "idn:ayo-ngobrol-bareng-261215140710"
   }
 ]
