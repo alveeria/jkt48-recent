@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3828",
+    "platform": "idn",
+    "member": {
+      "name": "Maxine",
+      "username": "jkt48_maxine",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/2047774f0cf81a814865c9e0923b4709.webp?v=1779088248"
+    },
+    "title": "hi",
+    "url": "https://www.idn.app/jkt48_maxine/live/hi-261225150507",
+    "image": "https://cdn.idn.app/livestream/8a5aa49c06766f6ae2d5d98719ee8f00.webp",
+    "started_at": "2026-12-25T08:05:12.000Z",
+    "last_seen_at": "2026-12-25T08:43:14.875Z",
+    "peak_viewers": 2991,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[1, 13], [2, 99], [3, 282], [4, 408], [5, 480], [6, 561], [7, 623], [8, 689], [9, 748], [10, 806], [11, 970], [12, 1188], [13, 1304], [14, 1384], [15, 1484], [16, 1577], [17, 1659], [18, 1745], [19, 1791], [20, 1882], [21, 1946], [22, 2001], [23, 2073], [24, 2161], [25, 2279], [26, 2339], [27, 2404], [28, 2454], [29, 2509], [30, 2561], [31, 2615], [32, 2669], [33, 2714], [34, 2774], [35, 2838], [36, 2896], [37, 2947], [38, 2965]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/h82ZXdIi3f7Q",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-25T08:43:14.875Z",
+    "duration_minutes": 38,
+    "last_viewers": 2991,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261225150507"
+  },
+  {
     "id": "showroom:alveeria-6",
     "platform": "showroom",
     "room_id": 510071,
