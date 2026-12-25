@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:43:27.258Z",
+  "updated_at": "2026-12-25T06:48:36.978Z",
   "lives": [
     {
       "id": "showroom:510071:1798180140",
@@ -14,48 +14,52 @@
       "url": "https://www.showroom-live.com/r/JKT48_Nala",
       "image": "https://static.showroom-live.com/image/room/cover/e44adf3c6b43f688c3203dc24922621299a959827611d233c5390bc97e68e217_s.jpeg?v=1798180140",
       "started_at": "2026-12-25T06:29:00.000Z",
-      "viewers": 3443,
-      "last_seen_at": "2026-12-25T06:43:26.221Z",
-      "peak_viewers": 3443,
-      "gifts": 613,
-      "gift_points": 3042,
-      "stars": 1115,
-      "comments": 619,
+      "viewers": 4674,
+      "last_seen_at": "2026-12-25T06:48:35.855Z",
+      "peak_viewers": 4674,
+      "gifts": 729,
+      "gift_points": 4416,
+      "stars": 1421,
+      "comments": 737,
       "gift_breakdown": {
-        "snow flower(anime)": 93,
-        "Squirrel(anime)": 6,
-        "Twinkle Star (anime)": 171,
-        "Ornament(anime)": 3,
-        "colorful confetti (anime)": 10,
-        "mirror ball(anime)": 1,
-        "Life heart(anime)": 89,
-        "AWARD You’ve Got Mail (anime)": 21,
-        "heart": 160,
-        "daruma(red)": 28,
+        "snow flower(anime)": 110,
+        "Squirrel(anime)": 12,
+        "Twinkle Star (anime)": 177,
+        "Ornament(anime)": 4,
+        "colorful confetti (anime)": 15,
+        "mirror ball(anime)": 2,
+        "Life heart(anime)": 110,
+        "AWARD You’ve Got Mail (anime)": 26,
+        "heart": 162,
+        "daruma(red)": 46,
         "Heart(white)(anime)": 10,
-        "hand clap(anime)": 2,
-        "Ika Pachi(anime)": 11,
-        "Heart(red)(anime)": 7,
-        "Headphones Penguin(anime)": 1
+        "hand clap(anime)": 3,
+        "Ika Pachi(anime)": 16,
+        "Heart(red)(anime)": 17,
+        "Headphones Penguin(anime)": 2,
+        "Squid(anime)": 1,
+        "Daruma(red)(anime)": 3,
+        "Heart(pink)(anime)": 10,
+        "Hanaonpu(anime)": 3
       },
       "top_gifters": [
         {
           "rank": 1,
+          "name": "sHanKagami ✊🏼",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1118964.png?v=110"
+        },
+        {
+          "rank": 2,
           "name": "Farul Zidny ",
           "points": null,
           "avatar": "https://static.showroom-live.com/image/avatar/35.png?v=110"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "An —",
           "points": null,
           "avatar": "https://static.showroom-live.com/image/avatar/1138932.png?v=110"
-        },
-        {
-          "rank": 3,
-          "name": "sHanKagami ✊🏼",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1118964.png?v=110"
         },
         {
           "rank": 4,
@@ -95,13 +99,13 @@
         },
         {
           "rank": 10,
-          "name": "Ashurin",
+          "name": "Arsy4h_ ",
           "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1132849.png?v=110"
+          "avatar": "https://static.showroom-live.com/image/avatar/1144937.png?v=110"
         }
       ],
-      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511], [5, 778], [6, 979], [7, 1299], [8, 1541], [9, 1752], [10, 2174], [11, 2401], [12, 2760], [13, 2912], [14, 3255]],
-      "estimated_gift_value_idr": 347578.92,
+      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511], [5, 778], [6, 979], [7, 1299], [8, 1541], [9, 1752], [10, 2174], [11, 2401], [12, 2760], [13, 2912], [14, 3255], [15, 3769], [16, 4108], [17, 4309], [18, 4354], [19, 4515], [20, 4674]],
+      "estimated_gift_value_idr": 504572.16,
       "gift_rate_idr": 114.26,
       "gift_value_basis": "paid_points"
     }
