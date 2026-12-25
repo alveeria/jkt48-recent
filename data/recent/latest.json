@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3827",
+    "platform": "idn",
+    "member": {
+      "name": "Jessi",
+      "username": "jkt48_jessi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/dfa51cbb14d8a3185c35228f1f765ae5.webp?v=1778755467"
+    },
+    "title": "merry christmas",
+    "url": "https://www.idn.app/jkt48_jessi/live/merry-christmas-261225113438",
+    "image": "https://cdn.idn.app/livestream/753a9d2e6a2270700d9d77a2880483b8.webp",
+    "started_at": "2026-12-25T04:34:43.000Z",
+    "last_seen_at": "2026-12-25T05:57:40.647Z",
+    "peak_viewers": 4919,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[26, 2418], [27, 2438], [28, 2484], [29, 2536], [30, 2577], [31, 2622], [32, 2669], [33, 2711], [34, 2740], [35, 2774], [36, 2825], [37, 2876], [38, 2911], [39, 2949], [40, 3000], [41, 3043], [42, 3092], [43, 3129], [44, 3167], [45, 3208], [46, 3251], [47, 3277], [48, 3327], [49, 3363], [50, 3413], [51, 3458], [52, 3502], [53, 3545], [54, 3598], [55, 3644], [56, 3696], [57, 3747], [58, 3800], [59, 3866], [60, 3912], [61, 3998], [62, 4065], [63, 4109], [64, 4153], [65, 4202], [66, 4217], [67, 4258], [68, 4305], [69, 4343], [70, 4378], [71, 4415], [72, 4464], [73, 4515], [74, 4559], [75, 4601], [76, 4642], [77, 4677], [78, 4711], [79, 4764], [80, 4801], [81, 4842], [82, 4884], [83, 4919]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/DB4L56nemB2B",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-25T05:57:40.647Z",
+    "duration_minutes": 83,
+    "last_viewers": 4919,
+    "unique_gifters": 0,
+    "source_id": "idn:merry-christmas-261225113438"
+  },
+  {
     "id": "idn:alveeria-3825",
     "platform": "idn",
     "member": {
@@ -6221,36 +6252,5 @@
     "last_viewers": 6617,
     "unique_gifters": 0,
     "source_id": "idn:gits-261214193008"
-  },
-  {
-    "id": "idn:alveeria-3628",
-    "platform": "idn",
-    "member": {
-      "name": "Intan",
-      "username": "jkt48_intan",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d8906cd39a85bd0a92a38e1dc0733182.webp?v=1743097568"
-    },
-    "title": "tmnin cewe cntik",
-    "url": "https://www.idn.app/jkt48_intan/live/tmnin-cewe-cntik-261214191338",
-    "image": "https://cdn.idn.app/livestream/ff0f323e6d2f121dce4a418dd07a5c07.webp",
-    "started_at": "2026-12-14T12:13:44.000Z",
-    "last_seen_at": "2026-12-14T13:23:35.896Z",
-    "peak_viewers": 11286,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[1, 45], [2, 227], [3, 409], [4, 580], [5, 764], [6, 917], [7, 1104], [8, 1275], [9, 1426], [10, 1574], [11, 1726], [12, 1886], [13, 2032], [14, 2172], [15, 2303], [16, 2645], [17, 2977], [18, 3212], [19, 3324], [20, 3560], [21, 3736], [22, 3930], [23, 4114], [24, 4295], [25, 4467], [26, 4650], [27, 4794], [28, 4945], [29, 5120], [30, 5385], [31, 5661], [32, 5846], [33, 6042], [34, 6235], [35, 6393], [36, 6565], [37, 6732], [38, 6889], [39, 6988], [40, 7138], [41, 7299], [42, 7459], [43, 7603], [44, 7753], [45, 7879], [46, 8046], [47, 8303], [48, 8491], [49, 8653], [50, 8795], [51, 8950], [52, 9077], [53, 9217], [54, 9350], [55, 9503], [56, 9622], [57, 9733], [58, 9778], [59, 9879], [60, 10025], [61, 10207], [62, 10361], [63, 10473], [64, 10590], [65, 10727], [66, 10858], [67, 10988], [68, 11096], [69, 11196], [70, 11286]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-14T13:23:35.896Z",
-    "duration_minutes": 70,
-    "last_viewers": 11286,
-    "unique_gifters": 0,
-    "source_id": "idn:tmnin-cewe-cntik-261214191338"
   }
 ]
