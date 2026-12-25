@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:38:16.467Z",
+  "updated_at": "2026-12-25T06:43:27.258Z",
   "lives": [
     {
       "id": "showroom:510071:1798180140",
@@ -14,28 +14,29 @@
       "url": "https://www.showroom-live.com/r/JKT48_Nala",
       "image": "https://static.showroom-live.com/image/room/cover/e44adf3c6b43f688c3203dc24922621299a959827611d233c5390bc97e68e217_s.jpeg?v=1798180140",
       "started_at": "2026-12-25T06:29:00.000Z",
-      "viewers": 2062,
-      "last_seen_at": "2026-12-25T06:38:15.183Z",
-      "peak_viewers": 2062,
-      "gifts": 286,
-      "gift_points": 1930,
-      "stars": 476,
-      "comments": 422,
+      "viewers": 3443,
+      "last_seen_at": "2026-12-25T06:43:26.221Z",
+      "peak_viewers": 3443,
+      "gifts": 613,
+      "gift_points": 3042,
+      "stars": 1115,
+      "comments": 619,
       "gift_breakdown": {
-        "snow flower(anime)": 51,
-        "Squirrel(anime)": 5,
-        "Twinkle Star (anime)": 106,
-        "Ornament(anime)": 2,
-        "colorful confetti (anime)": 4,
+        "snow flower(anime)": 93,
+        "Squirrel(anime)": 6,
+        "Twinkle Star (anime)": 171,
+        "Ornament(anime)": 3,
+        "colorful confetti (anime)": 10,
         "mirror ball(anime)": 1,
-        "Life heart(anime)": 7,
-        "AWARD You’ve Got Mail (anime)": 12,
-        "heart": 64,
-        "daruma(red)": 6,
+        "Life heart(anime)": 89,
+        "AWARD You’ve Got Mail (anime)": 21,
+        "heart": 160,
+        "daruma(red)": 28,
         "Heart(white)(anime)": 10,
-        "hand clap(anime)": 1,
-        "Ika Pachi(anime)": 10,
-        "Heart(red)(anime)": 7
+        "hand clap(anime)": 2,
+        "Ika Pachi(anime)": 11,
+        "Heart(red)(anime)": 7,
+        "Headphones Penguin(anime)": 1
       },
       "top_gifters": [
         {
@@ -52,55 +53,55 @@
         },
         {
           "rank": 3,
+          "name": "sHanKagami ✊🏼",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1118964.png?v=110"
+        },
+        {
+          "rank": 4,
+          "name": "Yosua Muskitta",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1050770.png?v=110"
+        },
+        {
+          "rank": 5,
+          "name": "Alsagiya, P ",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/2000066.png?v=110"
+        },
+        {
+          "rank": 6,
           "name": "hanieffh",
           "points": null,
           "avatar": "https://static.showroom-live.com/image/avatar/1147862.png?v=110"
         },
         {
-          "rank": 4,
-          "name": "Nachia Jkt48",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/29.png?v=110"
-        },
-        {
-          "rank": 5,
-          "name": "Anisatrii",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1120508.png?v=110"
-        },
-        {
-          "rank": 6,
-          "name": "Berlin",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1142758.png?v=110"
-        },
-        {
           "rank": 7,
-          "name": "イッチー👑🩷",
-          "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1115514.png?v=110"
-        },
-        {
-          "rank": 8,
           "name": "Riyan⚡YAW",
           "points": null,
           "avatar": "https://static.showroom-live.com/image/avatar/2000303.png?v=110"
         },
         {
-          "rank": 9,
-          "name": "Ashurin",
+          "rank": 8,
+          "name": "Zian 🌱",
           "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1132849.png?v=110"
+          "avatar": "https://static.showroom-live.com/image/avatar/1111817.png?v=110"
+        },
+        {
+          "rank": 9,
+          "name": "Anisatrii",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1120508.png?v=110"
         },
         {
           "rank": 10,
-          "name": "Yosua Muskitta",
+          "name": "Ashurin",
           "points": null,
-          "avatar": "https://static.showroom-live.com/image/avatar/1050770.png?v=110"
+          "avatar": "https://static.showroom-live.com/image/avatar/1132849.png?v=110"
         }
       ],
-      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511], [5, 778], [6, 979], [7, 1299], [8, 1541], [9, 1752]],
-      "estimated_gift_value_idr": 220521.8,
+      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511], [5, 778], [6, 979], [7, 1299], [8, 1541], [9, 1752], [10, 2174], [11, 2401], [12, 2760], [13, 2912], [14, 3255]],
+      "estimated_gift_value_idr": 347578.92,
       "gift_rate_idr": 114.26,
       "gift_value_basis": "paid_points"
     }
