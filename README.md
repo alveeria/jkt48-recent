@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 19.55 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 20.00 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Eli | IDN Live | Annyeong | 25 Des 2026, 18.03 | 8.782 |
-| Fera | IDN Live | Ayo masuk | 25 Des 2026, 19.30 | 2.000 |
-| Maira | IDN Live | Kangen maira?, join aja | 25 Des 2026, 19.42 | 1.199 |
-| Lulu | IDN Live | mlm | 25 Des 2026, 19.45 | 1.185 |
+| Fera | IDN Live | Ayo masuk | 25 Des 2026, 19.30 | 2.418 |
+| Maira | IDN Live | Kangen maira?, join aja | 25 Des 2026, 19.42 | 1.659 |
+| Lulu | IDN Live | mlm | 25 Des 2026, 19.45 | 1.755 |
+| Ralyne | IDN Live | HAIII | 25 Des 2026, 19.58 | 158 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Eli | IDN Live | Annyeong | 25 Des 2026, 18.03 | 113m | 8.888 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 25 Des 2026, 17.40 | 38m | 10.413 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 86m | 11.341 | 0 | — | — | 0 |
 | Sona | IDN Live | haii | 25 Des 2026, 17.31 | 57m | 5.338 | 0 | — | — | 0 |
@@ -94,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Maira | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 19.14 | 65m | 5.762 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.13 | 0m | 46 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.11 | 1m | 188 | 0 | — | — | 0 |
-| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.09 | 1m | 47 | 0 | — | — | 0 |
 
 ## Lisensi
 
