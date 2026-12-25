@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 14.09 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 14.14 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Nala | SHOWROOM |  | 25 Des 2026, 13.29 | 7.153 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Nala | SHOWROOM |  | 25 Des 2026, 13.29 | 41m | 7.197 | 1.256 | 9.176 | 1.988 | 1.294 |
 | Jessi | IDN Live | merry christmas | 25 Des 2026, 11.34 | 83m | 4.919 | 0 | — | — | 0 |
 | Aralie | IDN Live | absen dulu  | 25 Des 2026, 00.23 | 103m | 13.378 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 25 Des 2026, 00.23 | 103m | 15.854 | 0 | — | — | 0 |
@@ -91,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Greesel | IDN Live | helow | 24 Des 2026, 14.37 | 65m | 12.149 | 0 | — | — | 0 |
 | Virgi | IDN Live | iya | 24 Des 2026, 14.06 | 56m | 6.675 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 12.12 | 61m | 4.413 | 0 | — | — | 0 |
-| Levi | IDN Live | hai | 24 Des 2026, 08.39 | 93m | 6.401 | 0 | — | — | 0 |
 
 ## Lisensi
 
