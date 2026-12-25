@@ -31,6 +31,37 @@
     "source_id": "idn:hi-261225150507"
   },
   {
+    "id": "idn:alveeria-3829",
+    "platform": "idn",
+    "member": {
+      "name": "Rara",
+      "username": "jkt48_rara",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1c1ced380ede33a7e1f493b00b877630.webp?v=1779088190"
+    },
+    "title": "Halllooo",
+    "url": "https://www.idn.app/jkt48_rara/live/halllooo-261225150030",
+    "image": "https://cdn.idn.app/livestream/67dbc61a617870bed37fd8c90044d5f8.webp",
+    "started_at": "2026-12-25T08:00:36.000Z",
+    "last_seen_at": "2026-12-25T09:05:20.079Z",
+    "peak_viewers": 3366,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[1, 11], [2, 60], [3, 166], [4, 226], [5, 286], [6, 328], [7, 391], [8, 455], [9, 509], [10, 556], [11, 588], [12, 615], [13, 663], [14, 697], [15, 762], [16, 922], [17, 1052], [18, 1122], [19, 1156], [20, 1225], [21, 1320], [22, 1379], [23, 1465], [24, 1534], [25, 1593], [26, 1636], [27, 1677], [28, 1726], [29, 1838], [30, 1929], [31, 1968], [32, 2025], [33, 2082], [34, 2128], [35, 2173], [36, 2203], [37, 2239], [38, 2262], [39, 2297], [40, 2360], [41, 2414], [42, 2461], [43, 2506], [44, 2635], [45, 2700], [46, 2754], [47, 2809], [48, 2866], [49, 2899], [50, 2928], [51, 2964], [52, 2994], [53, 3025], [54, 3058], [55, 3091], [56, 3117], [57, 3131], [58, 3160], [59, 3177], [60, 3209], [61, 3238], [62, 3276], [63, 3304], [64, 3337], [65, 3366]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-25T09:05:20.079Z",
+    "duration_minutes": 65,
+    "last_viewers": 3366,
+    "unique_gifters": 0,
+    "source_id": "idn:halllooo-261225150030"
+  },
+  {
     "id": "showroom:alveeria-6",
     "platform": "showroom",
     "room_id": 510071,
@@ -6253,36 +6284,5 @@
     "last_viewers": 773,
     "unique_gifters": 0,
     "source_id": "idn:yap-261214201024"
-  },
-  {
-    "id": "idn:alveeria-3631",
-    "platform": "idn",
-    "member": {
-      "name": "Heidi",
-      "username": "jkt48_heidi",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3c7e04aaf311e80759ac3cc2acf6569.webp?v=1779088220"
-    },
-    "title": "temenin",
-    "url": "https://www.idn.app/jkt48_heidi/live/temenin-261214200139",
-    "image": "https://cdn.idn.app/livestream/3cd1786059ace30496edb088582356f8.webp",
-    "started_at": "2026-12-14T13:01:46.000Z",
-    "last_seen_at": "2026-12-14T13:23:35.896Z",
-    "peak_viewers": 1923,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 3], [1, 29], [2, 110], [3, 173], [4, 236], [5, 292], [6, 344], [7, 405], [8, 458], [9, 525], [10, 589], [11, 634], [12, 740], [13, 923], [14, 1070], [15, 1190], [16, 1311], [17, 1404], [18, 1531], [19, 1635], [20, 1728], [21, 1818], [22, 1923]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/RlEQ5n2DKXVz",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-14T13:23:35.896Z",
-    "duration_minutes": 22,
-    "last_viewers": 1923,
-    "unique_gifters": 0,
-    "source_id": "idn:temenin-261214200139"
   }
 ]
