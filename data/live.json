@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:58:56.334Z",
+  "updated_at": "2026-12-25T07:04:06.666Z",
   "lives": [
     {
       "id": "showroom:510071:1798180140",
@@ -14,24 +14,24 @@
       "url": "https://www.showroom-live.com/r/JKT48_Nala",
       "image": "https://static.showroom-live.com/image/room/cover/e44adf3c6b43f688c3203dc24922621299a959827611d233c5390bc97e68e217_s.jpeg?v=1798180140",
       "started_at": "2026-12-25T06:29:00.000Z",
-      "viewers": 6275,
-      "last_seen_at": "2026-12-25T06:58:55.291Z",
-      "peak_viewers": 6275,
-      "gifts": 1072,
-      "gift_points": 7820,
-      "stars": 1909,
-      "comments": 1010,
+      "viewers": 6722,
+      "last_seen_at": "2026-12-25T07:04:05.279Z",
+      "peak_viewers": 6722,
+      "gifts": 1164,
+      "gift_points": 8727,
+      "stars": 1958,
+      "comments": 1139,
       "gift_breakdown": {
-        "snow flower(anime)": 128,
+        "snow flower(anime)": 142,
         "Squirrel(anime)": 17,
-        "Twinkle Star (anime)": 238,
-        "Ornament(anime)": 8,
-        "colorful confetti (anime)": 28,
-        "mirror ball(anime)": 2,
-        "Life heart(anime)": 149,
-        "AWARD You’ve Got Mail (anime)": 29,
-        "heart": 234,
-        "daruma(red)": 107,
+        "Twinkle Star (anime)": 264,
+        "Ornament(anime)": 9,
+        "colorful confetti (anime)": 30,
+        "mirror ball(anime)": 3,
+        "Life heart(anime)": 159,
+        "AWARD You’ve Got Mail (anime)": 32,
+        "heart": 244,
+        "daruma(red)": 127,
         "Heart(white)(anime)": 20,
         "hand clap(anime)": 3,
         "Ika Pachi(anime)": 27,
@@ -49,7 +49,9 @@
         "Star Shower(anime)": 1,
         "octopus(anime)": 4,
         "Heart(black)(anime)": 10,
-        "Aurora(anime)": 1
+        "Aurora(anime)": 1,
+        "Daruma(pink)(anime)": 1,
+        "Daruma(light blue)(anime)": 4
       },
       "top_gifters": [
         {
@@ -113,8 +115,8 @@
           "avatar": "https://static.showroom-live.com/image/avatar/2001415.png?v=110"
         }
       ],
-      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511], [5, 778], [6, 979], [7, 1299], [8, 1541], [9, 1752], [10, 2174], [11, 2401], [12, 2760], [13, 2912], [14, 3255], [15, 3769], [16, 4108], [17, 4309], [18, 4354], [19, 4515], [20, 4674], [21, 4896], [22, 4995], [23, 5181], [24, 5413], [25, 5541], [26, 5767], [27, 5857], [28, 5976], [29, 6080], [30, 6275]],
-      "estimated_gift_value_idr": 893513.2,
+      "viewer_series": [[1, 47], [2, 47], [3, 271], [4, 511], [5, 778], [6, 979], [7, 1299], [8, 1541], [9, 1752], [10, 2174], [11, 2401], [12, 2760], [13, 2912], [14, 3255], [15, 3769], [16, 4108], [17, 4309], [18, 4354], [19, 4515], [20, 4674], [21, 4896], [22, 4995], [23, 5181], [24, 5413], [25, 5541], [26, 5767], [27, 5857], [28, 5976], [29, 6080], [30, 6275], [31, 6386], [32, 6477], [33, 6574], [34, 6605], [35, 6666]],
+      "estimated_gift_value_idr": 997147.02,
       "gift_rate_idr": 114.26,
       "gift_value_basis": "paid_points"
     }
