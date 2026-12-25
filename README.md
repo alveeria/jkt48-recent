@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 17.51 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 17.56 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,10 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Gita | IDN Live | Gits | 25 Des 2026, 16.22 | 13.662 |
-| Greesel | IDN Live | helow | 25 Des 2026, 16.22 | 13.557 |
-| Fahira | IDN Live | Princess imup | 25 Des 2026, 17.04 | 5.258 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 3.954 |
-| Sona | IDN Live | haii | 25 Des 2026, 17.31 | 2.679 |
-| Michie | IDN Live | hai guys | 25 Des 2026, 17.40 | 4.021 |
+| Fahira | IDN Live | Princess imup | 25 Des 2026, 17.04 | 5.851 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 5.036 |
+| Sona | IDN Live | haii | 25 Des 2026, 17.31 | 3.176 |
+| Michie | IDN Live | hai guys | 25 Des 2026, 17.40 | 6.194 |
 
 ## Live terakhir — Des 2026
 
@@ -59,6 +57,8 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Michie | IDN Live | hai guys | 25 Des 2026, 17.40 | 9m | 3.817 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 25 Des 2026, 16.29 | 45m | 4.273 | 0 | — | — | 0 |
+| Greesel | IDN Live | helow | 25 Des 2026, 16.22 | 91m | 13.891 | 0 | — | — | 0 |
+| Gita | IDN Live | Gits | 25 Des 2026, 16.22 | 91m | 13.943 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 25 Des 2026, 15.44 | 80m | 4.753 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 25 Des 2026, 15.05 | 38m | 2.991 | 0 | — | — | 0 |
 | Rara | IDN Live | Halllooo | 25 Des 2026, 15.00 | 65m | 3.366 | 0 | — | — | 0 |
@@ -95,8 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 121m | 10.460 | 0 | — | — | 0 |
 | Carissa | IDN Live | Eyy kangen! Long time no see✌🏻😘 | 24 Des 2026, 17.29 | 100m | 6.364 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 24 Des 2026, 17.11 | 104m | 6.609 | 0 | — | — | 0 |
-| Fera | IDN Live | Ayo masuk | 24 Des 2026, 16.59 | 82m | 5.114 | 0 | — | — | 0 |
-| Sona | IDN Live | haii | 24 Des 2026, 16.30 | 98m | 6.344 | 0 | — | — | 0 |
 
 ## Lisensi
 
