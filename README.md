@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 17.34 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 17.39 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Gita | IDN Live | Gits | 25 Des 2026, 16.22 | 9.915 |
-| Greesel | IDN Live | helow | 25 Des 2026, 16.22 | 10.132 |
-| Jazzy | IDN Live | ini jeji | 25 Des 2026, 16.29 | 5.982 |
-| Fahira | IDN Live | Princess imup | 25 Des 2026, 17.04 | 2.670 |
-| Sona | IDN Live | haii | 25 Des 2026, 17.31 | 291 |
+| Gita | IDN Live | Gits | 25 Des 2026, 16.22 | 11.290 |
+| Greesel | IDN Live | helow | 25 Des 2026, 16.22 | 11.364 |
+| Fahira | IDN Live | Princess imup | 25 Des 2026, 17.04 | 3.523 |
+| Sona | IDN Live | haii | 25 Des 2026, 17.31 | 979 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 715 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Jazzy | IDN Live | ini jeji | 25 Des 2026, 16.29 | 67m | 6.174 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 25 Des 2026, 15.44 | 80m | 4.753 | 0 | — | — | 0 |
 | Maxine | IDN Live | hi | 25 Des 2026, 15.05 | 38m | 2.991 | 0 | — | — | 0 |
 | Rara | IDN Live | Halllooo | 25 Des 2026, 15.00 | 65m | 3.366 | 0 | — | — | 0 |
@@ -95,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fera | IDN Live | Ayo masuk | 24 Des 2026, 16.59 | 82m | 5.114 | 0 | — | — | 0 |
 | Sona | IDN Live | haii | 24 Des 2026, 16.30 | 98m | 6.344 | 0 | — | — | 0 |
 | Oniel | IDN Live | 🙌🏻 | 24 Des 2026, 16.08 | 64m | 6.766 | 0 | — | — | 0 |
-| Michie | IDN Live | hai guys | 24 Des 2026, 14.43 | 59m | 13.778 | 0 | — | — | 0 |
 
 ## Lisensi
 
