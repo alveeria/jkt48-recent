@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 20.36 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 20.41 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fera | IDN Live | Ayo masuk | 25 Des 2026, 19.30 | 4.650 |
-| Maira | IDN Live | Kangen maira?, join aja | 25 Des 2026, 19.42 | 4.546 |
-| Lulu | IDN Live | mlm | 25 Des 2026, 19.45 | 5.041 |
-| Ralyne | IDN Live | HAIII | 25 Des 2026, 19.58 | 3.696 |
-| Kathrina | IDN Live | temenin pergi | 25 Des 2026, 20.11 | 4.493 |
+| Fera | IDN Live | Ayo masuk | 25 Des 2026, 19.30 | 5.025 |
+| Maira | IDN Live | Kangen maira?, join aja | 25 Des 2026, 19.42 | 4.897 |
+| Lulu | IDN Live | mlm | 25 Des 2026, 19.45 | 5.412 |
+| Kathrina | IDN Live | temenin pergi | 25 Des 2026, 20.11 | 5.244 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 20.39 | 248 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Ralyne | IDN Live | HAIII | 25 Des 2026, 19.58 | 40m | 3.830 | 0 | — | — | 0 |
 | Eli | IDN Live | Annyeong | 25 Des 2026, 18.03 | 113m | 8.888 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 25 Des 2026, 17.40 | 38m | 10.413 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 86m | 11.341 | 0 | — | — | 0 |
@@ -95,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fritzy | IDN Live | eh live.. | 24 Des 2026, 19.42 | 76m | 10.609 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 19.14 | 65m | 5.762 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.13 | 0m | 46 | 0 | — | — | 0 |
-| Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.11 | 1m | 188 | 0 | — | — | 0 |
 
 ## Lisensi
 
