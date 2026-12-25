@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 18.27 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 18.32 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 25 Des 2026, 17.04 | 8.719 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 8.662 |
-| Sona | IDN Live | haii | 25 Des 2026, 17.31 | 5.297 |
-| Eli | IDN Live | Annyeong | 25 Des 2026, 18.03 | 1.995 |
+| Fahira | IDN Live | Princess imup | 25 Des 2026, 17.04 | 9.050 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 17.35 | 9.124 |
+| Eli | IDN Live | Annyeong | 25 Des 2026, 18.03 | 2.394 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Michie | IDN Live | hai guys | 25 Des 2026, 17.40 | 38m | 10.413 | 0 | — | — | 0 |
+| Sona | IDN Live | haii | 25 Des 2026, 17.31 | 57m | 5.338 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 25 Des 2026, 16.29 | 45m | 4.273 | 0 | — | — | 0 |
 | Greesel | IDN Live | helow | 25 Des 2026, 16.22 | 91m | 13.891 | 0 | — | — | 0 |
 | Gita | IDN Live | Gits | 25 Des 2026, 16.22 | 91m | 13.943 | 0 | — | — | 0 |
@@ -94,7 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Maira | IDN Live | Kangen maira?, join aja | 24 Des 2026, 19.09 | 1m | 47 | 0 | — | — | 0 |
 | Fahira | IDN Live | Princess imup | 24 Des 2026, 19.01 | 121m | 10.460 | 0 | — | — | 0 |
 | Carissa | IDN Live | Eyy kangen! Long time no see✌🏻😘 | 24 Des 2026, 17.29 | 100m | 6.364 | 0 | — | — | 0 |
-| Maxine | IDN Live | hi | 24 Des 2026, 17.11 | 104m | 6.609 | 0 | — | — | 0 |
 
 ## Lisensi
 

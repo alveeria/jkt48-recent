@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3835",
+    "platform": "idn",
+    "member": {
+      "name": "Sona",
+      "username": "jkt48_sona",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/6f1bd93a2a91dc2008c833dc724f8298.webp?v=1779088328"
+    },
+    "title": "haii",
+    "url": "https://www.idn.app/jkt48_sona/live/haii-261225173129",
+    "image": "https://cdn.idn.app/livestream/a7703b961670d46b3566ca28ff59ae36.webp",
+    "started_at": "2026-12-25T10:31:34.000Z",
+    "last_seen_at": "2026-12-25T11:28:15.076Z",
+    "peak_viewers": 5338,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[10, 1153], [11, 1266], [12, 1351], [13, 1531], [14, 1788], [15, 1997], [16, 2123], [17, 2273], [18, 2440], [19, 2514], [20, 2626], [21, 2735], [22, 2833], [23, 2918], [24, 3029], [25, 3128], [26, 3211], [27, 3286], [28, 3349], [29, 3420], [30, 3495], [31, 3578], [32, 3643], [33, 3717], [34, 3749], [35, 3826], [36, 3897], [37, 3982], [38, 4048], [39, 4095], [40, 4159], [41, 4250], [42, 4305], [43, 4392], [44, 4460], [45, 4528], [46, 4594], [47, 4669], [48, 4787], [49, 4857], [50, 4924], [51, 4995], [52, 5014], [53, 5082], [54, 5141], [55, 5214], [56, 5274], [57, 5338]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/XTx9Djrnh3Cm",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-25T11:28:15.076Z",
+    "duration_minutes": 57,
+    "last_viewers": 5338,
+    "unique_gifters": 0,
+    "source_id": "idn:haii-261225173129"
+  },
+  {
     "id": "idn:alveeria-3833",
     "platform": "idn",
     "member": {
