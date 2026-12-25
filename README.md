@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 25 Des 2026, 23.21 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 00.44 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Giaa | IDN Live | p | 25 Des 2026, 22.16 | 3.073 |
-| Ekin | IDN Live | hai hai | 25 Des 2026, 22.58 | 3.587 |
-| Lia | SHOWROOM |  | 25 Des 2026, 22.59 | 2.514 |
-| Trisha | IDN Live | haai | 25 Des 2026, 23.20 | 30 |
+| Trisha | IDN Live | haai | 25 Des 2026, 23.20 | 16.305 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 23.47 | 3.785 |
+| Delynn | IDN Live | Xmas | 25 Des 2026, 23.24 | 16.340 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Lia | SHOWROOM |  | 25 Des 2026, 22.59 | 21m | 2.514 | 652 | 7.530 | 597 | 294 |
+| Ekin | IDN Live | hai hai | 25 Des 2026, 22.58 | 22m | 3.587 | 0 | — | — | 0 |
+| Giaa | IDN Live | p | 25 Des 2026, 22.16 | 64m | 3.073 | 0 | — | — | 0 |
 | Intan | IDN Live | freekitiew | 25 Des 2026, 20.59 | 99m | 12.313 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 25 Des 2026, 20.52 | 92m | 7.617 | 0 | — | — | 0 |
 | Gracie | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 20.39 | 108m | 12.847 | 0 | — | — | 0 |
@@ -92,9 +94,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Rilly | IDN Live | YAAAAASSSS  | 24 Des 2026, 21.29 | 77m | 4.915 | 0 | — | — | 0 |
 | Rilly | IDN Live | YAAAAASSSS  | 24 Des 2026, 21.28 | 1m | 48 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 21.25 | 81m | 9.877 | 0 | — | — | 0 |
-| Rilly | IDN Live | YAAAAASSSS  | 24 Des 2026, 21.25 | 2m | 130 | 0 | — | — | 0 |
-| Eli | IDN Live | Annyeong | 24 Des 2026, 21.05 | 102m | 8.159 | 0 | — | — | 0 |
-| Lana | IDN Live | Haii | 24 Des 2026, 21.00 | 101m | 12.181 | 0 | — | — | 0 |
 
 ## Lisensi
 
