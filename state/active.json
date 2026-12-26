@@ -1,1 +1,30 @@
-{}
+{
+  "idn:ayo-ngobrol-bareng-261226104757": {
+    "id": "idn:ayo-ngobrol-bareng-261226104757",
+    "platform": "idn",
+    "member": {
+      "name": "Indah",
+      "username": "jkt48_indah",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/909548d57b8bc9ce5b7784107fa36858.webp?v=1778761549"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_indah/live/ayo-ngobrol-bareng-261226104757",
+    "image": "https://cdn.idn.app/livestream/cfa8759aeb275e9652ed7ca6bef53a33.webp",
+    "started_at": "2026-12-26T03:48:04.000Z",
+    "viewers": 825,
+    "last_seen_at": "2026-12-26T03:51:37.791Z",
+    "peak_viewers": 825,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 21], [1, 88], [2, 161], [3, 608], [4, 825]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/KZIPsPXjhPua",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
