@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 22.09 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 22.15 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 8.691 |
-| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 7.236 |
-| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 4.815 |
-| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 7.411 |
-| Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 3.551 |
-| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 2.096 |
-| Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 2.620 |
-| Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 1.732 |
-| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 1.255 |
-| Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 226 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 73 |
-| Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 159 |
+| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 9.216 |
+| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 8.012 |
+| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 5.484 |
+| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 8.428 |
+| Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 4.174 |
+| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 2.784 |
+| Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 3.515 |
+| Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 2.679 |
+| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 4.060 |
+| Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 1.834 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 1.256 |
+| Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 2.433 |
+| Daisy | IDN Live | hiii | 26 Des 2026, 22.13 | 218 |
 
 ## Live terakhir — Des 2026
 
