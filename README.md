@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 18.22 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 18.27 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.19 | 737 |
-| Giaa | IDN Live | p | 26 Des 2026, 18.19 | 361 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.20 | 409 |
-| Maira | IDN Live | Kangen maira?, join aja | 26 Des 2026, 18.20 | 185 |
-| Rilly | IDN Live | YAUR | 26 Des 2026, 18.20 | 137 |
-| Ekin | IDN Live | hai hai | 26 Des 2026, 18.20 | 319 |
-| Virgi | IDN Live | iya | 26 Des 2026, 18.21 | 20 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.19 | 1.670 |
+| Giaa | IDN Live | p | 26 Des 2026, 18.19 | 933 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.20 | 1.546 |
+| Rilly | IDN Live | YAUR | 26 Des 2026, 18.20 | 713 |
+| Ekin | IDN Live | hai hai | 26 Des 2026, 18.20 | 1.875 |
+| Virgi | IDN Live | iya | 26 Des 2026, 18.21 | 924 |
+| Gita | IDN Live | Gits | 26 Des 2026, 18.25 | 286 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Maira | IDN Live | Kangen maira?, join aja | 26 Des 2026, 18.20 | 4m | 575 | 0 | — | — | 0 |
 | Elin | IDN Live | Yowww | 26 Des 2026, 15.32 | 39m | 1.702 | 0 | — | — | 0 |
 | Lily | IDN Live | Grwm sebentarr | 26 Des 2026, 14.06 | 23m | 6.561 | 0 | — | — | 0 |
 | Danella | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 13.57 | 7m | 550 | 0 | — | — | 0 |
@@ -97,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Aralie | IDN Live | absen dulu  | 25 Des 2026, 00.23 | 103m | 13.378 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 25 Des 2026, 00.23 | 103m | 15.854 | 0 | — | — | 0 |
 | Nayla | IDN Live | Habis main  | 24 Des 2026, 23.52 | 93m | 6.919 | 0 | — | — | 0 |
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 23.37 | 67m | 5.660 | 0 | — | — | 0 |
 
 ## Lisensi
 
