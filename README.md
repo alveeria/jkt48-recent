@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 21.53 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 21.59 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 7.548 |
-| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 5.802 |
-| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 3.662 |
-| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 5.704 |
-| Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 2.379 |
-| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 924 |
-| Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 142 |
+| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 7.967 |
+| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 6.361 |
+| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 4.113 |
+| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 6.276 |
+| Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 2.849 |
+| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 1.461 |
+| Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 1.303 |
+| Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 741 |
 
 ## Live terakhir — Des 2026
 
