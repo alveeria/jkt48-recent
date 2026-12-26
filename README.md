@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 13.47 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 13.53 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Eli | IDN Live | Annyeong | 26 Des 2026, 11.23 | 7.438 |
-| Oniel | IDN Live | 🙌🏻 | 26 Des 2026, 13.10 | 4.630 |
-| JKT48 | IDN Live | KIRA KIRA GIRLS - 2026/12/26 | 26 Des 2026, 13.42 | 57 |
+| Oniel | IDN Live | 🙌🏻 | 26 Des 2026, 13.10 | 5.162 |
+| JKT48 | IDN Live | KIRA KIRA GIRLS - 2026/12/26 | 26 Des 2026, 13.42 | 98 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Eli | IDN Live | Annyeong | 26 Des 2026, 11.23 | 147m | 7.521 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 10.48 | 91m | 8.865 | 0 | — | — | 0 |
 | Mikaela | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 23.47 | 63m | 4.112 | 0 | — | — | 0 |
 | Delynn | IDN Live | Xmas | 25 Des 2026, 23.24 | 101m | 19.348 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Anindya | IDN Live | hlo | 24 Des 2026, 22.30 | 17m | 1.508 | 0 | — | — | 0 |
 | Giaa | IDN Live | p | 24 Des 2026, 22.26 | 21m | 1.092 | 0 | — | — | 0 |
 | Intan | IDN Live | freekitiew | 24 Des 2026, 22.15 | 32m | 4.981 | 0 | — | — | 0 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 24 Des 2026, 21.43 | 64m | 11.925 | 0 | — | — | 0 |
 
 ## Lisensi
 
