@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 18.47 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 18.53 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Mikaela | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.19 | 4.662 |
-| Giaa | IDN Live | p | 26 Des 2026, 18.19 | 2.761 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.20 | 5.325 |
-| Rilly | IDN Live | YAUR | 26 Des 2026, 18.20 | 2.516 |
-| Ekin | IDN Live | hai hai | 26 Des 2026, 18.20 | 5.795 |
-| Virgi | IDN Live | iya | 26 Des 2026, 18.21 | 4.001 |
-| Gita | IDN Live | Gits | 26 Des 2026, 18.25 | 3.427 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.28 | 1.607 |
-| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/26 | 26 Des 2026, 18.43 | 237 |
+| Mikaela | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.19 | 5.302 |
+| Giaa | IDN Live | p | 26 Des 2026, 18.19 | 3.158 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.20 | 6.101 |
+| Rilly | IDN Live | YAUR | 26 Des 2026, 18.20 | 2.943 |
+| Ekin | IDN Live | hai hai | 26 Des 2026, 18.20 | 6.595 |
+| Virgi | IDN Live | iya | 26 Des 2026, 18.21 | 4.628 |
+| Gita | IDN Live | Gits | 26 Des 2026, 18.25 | 4.084 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.28 | 1.958 |
+| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/26 | 26 Des 2026, 18.43 | 376 |
 
 ## Live terakhir — Des 2026
 
