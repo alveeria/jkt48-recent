@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 21.07 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 21.12 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/26 | 26 Des 2026, 18.43 | 1.956 |
-| Intan | IDN Live | temenin mam taichan | 26 Des 2026, 19.51 | 9.256 |
-| Kathrina | IDN Live | temenin pergi | 26 Des 2026, 20.29 | 5.755 |
-| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 2.981 |
-| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 1.753 |
-| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 594 |
-| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 548 |
+| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/26 | 26 Des 2026, 18.43 | 1.986 |
+| Intan | IDN Live | temenin mam taichan | 26 Des 2026, 19.51 | 9.800 |
+| Kathrina | IDN Live | temenin pergi | 26 Des 2026, 20.29 | 6.468 |
+| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 3.492 |
+| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 2.272 |
+| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 988 |
+| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 1.314 |
 
 ## Live terakhir — Des 2026
 
