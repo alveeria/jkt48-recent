@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 22.25 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 22.30 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 10.051 |
-| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 8.997 |
-| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 6.505 |
-| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 9.514 |
-| Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 5.322 |
-| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 3.422 |
-| Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 5.103 |
-| Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 4.261 |
-| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 7.656 |
-| Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 3.822 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 3.250 |
-| Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 5.342 |
-| Daisy | IDN Live | hiii | 26 Des 2026, 22.13 | 1.390 |
+| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 10.404 |
+| Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 9.423 |
+| Sona | IDN Live | haii | 26 Des 2026, 21.00 | 7.138 |
+| Levi | IDN Live | hai | 26 Des 2026, 21.04 | 9.970 |
+| Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 5.906 |
+| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 3.626 |
+| Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 5.754 |
+| Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 4.893 |
+| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 9.145 |
+| Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 4.632 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 3.956 |
+| Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 6.549 |
+| Daisy | IDN Live | hiii | 26 Des 2026, 22.13 | 1.804 |
 
 ## Live terakhir — Des 2026
 
