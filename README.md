@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 23.37 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 26 Des 2026, 23.42 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 5.353 |
-| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 23.925 |
-| Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 12.358 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 11.566 |
-| Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 20.256 |
-| Ribka | IDN Live | P | 26 Des 2026, 22.39 | 6.316 |
-| Lulu | IDN Live | mlm | 26 Des 2026, 23.25 | 949 |
+| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 5.434 |
+| Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 13.178 |
+| Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 21.574 |
+| Ribka | IDN Live | P | 26 Des 2026, 22.39 | 7.257 |
+| Lulu | IDN Live | mlm | 26 Des 2026, 23.25 | 1.493 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Daisy | IDN Live | hiii | 26 Des 2026, 22.13 | 32m | 3.424 | 0 | — | — | 0 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 91m | 11.915 | 0 | — | — | 0 |
+| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 91m | 23.925 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 94m | 10.020 | 0 | — | — | 0 |
 | Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 91m | 12.787 | 0 | — | — | 0 |
 | Maxine | IDN Live | terimakaci KKG 🥺💓 | 26 Des 2026, 21.21 | 94m | 8.609 | 0 | — | — | 0 |
@@ -96,8 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Intan | IDN Live | freekitiew | 25 Des 2026, 20.59 | 99m | 12.313 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 25 Des 2026, 20.52 | 92m | 7.617 | 0 | — | — | 0 |
 | Gracie | IDN Live | Ayo ngobrol bareng! | 25 Des 2026, 20.39 | 108m | 12.847 | 0 | — | — | 0 |
-| Kathrina | IDN Live | temenin pergi | 25 Des 2026, 20.11 | 64m | 10.147 | 0 | — | — | 0 |
-| Ralyne | IDN Live | HAIII | 25 Des 2026, 19.58 | 40m | 3.830 | 0 | — | — | 0 |
 
 ## Lisensi
 
