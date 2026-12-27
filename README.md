@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 21.25 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 21.31 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 5.470 |
-| Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 4.398 |
-| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 4.107 |
-| Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 2.471 |
-| Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 1.268 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 555 |
-| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 425 |
+| Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 6.318 |
+| Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 5.306 |
+| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 5.343 |
+| Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 3.267 |
+| Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 1.867 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 1.684 |
+| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 1.888 |
+| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 45 |
 
 ## Live terakhir — Des 2026
 
