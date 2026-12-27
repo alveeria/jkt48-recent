@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 23.41 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 23.46 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 5.916 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.21 | 8.810 |
-| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 11.724 |
-| Levi | IDN Live | hai | 27 Des 2026, 22.28 | 8.323 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 10.121 |
-| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 10.708 |
-| Oniel | IDN Live | 🙌🏻 | 27 Des 2026, 23.08 | 3.836 |
-| Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 4.647 |
+| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 6.167 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.21 | 9.227 |
+| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 12.231 |
+| Levi | IDN Live | hai | 27 Des 2026, 22.28 | 8.658 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 11.178 |
+| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 11.675 |
+| Oniel | IDN Live | 🙌🏻 | 27 Des 2026, 23.08 | 4.354 |
+| Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 5.380 |
 
 ## Live terakhir — Des 2026
 
