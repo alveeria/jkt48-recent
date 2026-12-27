@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 22.08 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 22.13 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,20 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 10.210 |
-| Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 9.253 |
-| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 10.195 |
-| Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 7.454 |
-| Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 5.427 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 7.521 |
-| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 7.677 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 2.608 |
-| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 4.001 |
-| Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 1.637 |
-| Jazzy | IDN Live | ini jeji | 27 Des 2026, 21.58 | 807 |
-| Virgi | IDN Live | iya | 27 Des 2026, 21.41 | 4.005 |
-| Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 5.256 |
+| Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 10.640 |
+| Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 9.691 |
+| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 10.633 |
+| Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 7.942 |
+| Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 5.882 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 8.198 |
+| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 8.370 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 3.060 |
+| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 4.538 |
+| Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 2.119 |
+| Jazzy | IDN Live | ini jeji | 27 Des 2026, 21.58 | 1.346 |
+| Virgi | IDN Live | iya | 27 Des 2026, 21.41 | 4.763 |
+| Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 6.273 |
+| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 1 |
 
 ## Live terakhir — Des 2026
 
