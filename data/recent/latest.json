@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3889",
+    "platform": "idn",
+    "member": {
+      "name": "JKT48",
+      "username": "jkt48-official",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/82baca53b222467300863a9f63b08d1b.webp?v=1731060895"
+    },
+    "title": "Pajama Drive - 2026/12/27",
+    "url": "https://www.idn.app/jkt48-official/live/pajama-drive-2026-12-27-261215214657",
+    "image": "https://cdn.idn.app/livestream/eecb724fb09a88e3046cef5223adcbe7.webp",
+    "started_at": "2026-12-27T08:47:22.000Z",
+    "last_seen_at": "2026-12-27T11:02:57.513Z",
+    "peak_viewers": 829,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[35, 409], [36, 410], [37, 412], [38, 419], [39, 423], [40, 423], [41, 433], [42, 433], [43, 437], [44, 451], [45, 454], [46, 458], [47, 464], [48, 467], [49, 471], [50, 474], [51, 476], [52, 480], [53, 492], [54, 499], [55, 506], [56, 509], [57, 514], [58, 515], [59, 521], [60, 521], [61, 524], [62, 526], [63, 532], [64, 537], [65, 541], [66, 546], [67, 548], [68, 551], [69, 554], [70, 557], [71, 562], [72, 565], [73, 568], [74, 571], [75, 574], [76, 577], [77, 580], [78, 580], [79, 583], [80, 584], [81, 587], [82, 593], [83, 597], [84, 598], [85, 603], [86, 611], [87, 614], [88, 619], [89, 624], [90, 628], [91, 632], [92, 640], [93, 651], [94, 656], [95, 658], [96, 661], [97, 667], [98, 669], [99, 670], [100, 673], [101, 675], [102, 676], [103, 679], [104, 681], [105, 683], [106, 685], [107, 687], [108, 691], [109, 695], [110, 703], [111, 708], [112, 714], [113, 723], [114, 732], [115, 737], [116, 741], [117, 743], [118, 746], [119, 751], [120, 754], [121, 756], [122, 761], [123, 766], [124, 771], [125, 772], [126, 776], [127, 782], [128, 788], [129, 791], [130, 797], [131, 798], [132, 801], [133, 801], [134, 802], [135, 809], [136, 829]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/GR0h41Utm65E",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-27T11:02:57.513Z",
+    "duration_minutes": 136,
+    "last_viewers": 829,
+    "unique_gifters": 0,
+    "source_id": "idn:pajama-drive-2026-12-27-261215214657"
+  },
+  {
     "id": "idn:alveeria-3888",
     "platform": "idn",
     "member": {
@@ -6312,36 +6343,5 @@
     "last_viewers": 3965,
     "unique_gifters": 0,
     "source_id": "idn:haiii-261217190246"
-  },
-  {
-    "id": "idn:alveeria-3692",
-    "platform": "idn",
-    "member": {
-      "name": "Rara",
-      "username": "jkt48_rara",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1c1ced380ede33a7e1f493b00b877630.webp?v=1779088190"
-    },
-    "title": "Hallo",
-    "url": "https://www.idn.app/jkt48_rara/live/hallo-261217190126",
-    "image": "https://cdn.idn.app/livestream/178bce914c39ef64ee3977b0d76ca37c.webp",
-    "started_at": "2026-12-17T12:01:32.000Z",
-    "last_seen_at": "2026-12-17T12:40:22.276Z",
-    "peak_viewers": 2418,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 1], [1, 17], [2, 98], [3, 159], [4, 331], [5, 468], [6, 574], [7, 644], [8, 722], [9, 833], [10, 980], [11, 1086], [12, 1176], [13, 1238], [14, 1302], [15, 1343], [16, 1406], [17, 1477], [18, 1548], [19, 1608], [20, 1641], [21, 1685], [22, 1738], [23, 1788], [24, 1834], [25, 1866], [26, 1910], [27, 1943], [28, 1969], [29, 2016], [30, 2041], [31, 2064], [32, 2102], [33, 2138], [34, 2183], [35, 2238], [36, 2276], [37, 2324], [38, 2372], [39, 2418]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-17T12:40:22.276Z",
-    "duration_minutes": 39,
-    "last_viewers": 2418,
-    "unique_gifters": 0,
-    "source_id": "idn:hallo-261217190126"
   }
 ]
