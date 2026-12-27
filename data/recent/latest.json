@@ -124,6 +124,37 @@
     "source_id": "idn:ayo-ngobrol-bareng-261227214201"
   },
   {
+    "id": "idn:alveeria-3905",
+    "platform": "idn",
+    "member": {
+      "name": "Intan",
+      "username": "jkt48_intan",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d8906cd39a85bd0a92a38e1dc0733182.webp?v=1743097568"
+    },
+    "title": "mkn",
+    "url": "https://www.idn.app/jkt48_intan/live/mkn-261227214156",
+    "image": "https://cdn.idn.app/livestream/2f3a8b493b225d73038ed66eb0800887.webp",
+    "started_at": "2026-12-27T14:42:00.000Z",
+    "last_seen_at": "2026-12-27T16:15:32.474Z",
+    "peak_viewers": 14250,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[21, 4586], [22, 4672], [23, 4815], [24, 4933], [25, 5058], [26, 5187], [27, 5414], [28, 5651], [29, 5840], [30, 6027], [31, 6199], [32, 6362], [33, 6488], [34, 6633], [35, 6775], [36, 6894], [37, 7016], [38, 7068], [39, 7203], [40, 7332], [41, 7449], [42, 7572], [43, 7737], [44, 7920], [45, 8119], [46, 8268], [47, 8403], [48, 8548], [49, 8701], [50, 8825], [51, 8953], [52, 9082], [53, 9165], [54, 9309], [55, 9402], [56, 9535], [57, 9664], [58, 9817], [59, 10091], [60, 10273], [61, 10413], [62, 10548], [63, 10700], [64, 10858], [65, 10995], [66, 11110], [67, 11242], [68, 11330], [69, 11419], [70, 11526], [71, 11577], [72, 11669], [73, 11752], [74, 11860], [75, 11946], [76, 12047], [77, 12173], [78, 12327], [79, 12488], [80, 12746], [81, 12807], [82, 12861], [83, 13012], [84, 13218], [85, 13360], [86, 13458], [87, 13551], [88, 13648], [89, 13772], [90, 13907], [91, 14007], [92, 14083], [93, 14137], [94, 14250]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/xESastKkr5A5",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-27T16:15:32.474Z",
+    "duration_minutes": 94,
+    "last_viewers": 14250,
+    "unique_gifters": 0,
+    "source_id": "idn:mkn-261227214156"
+  },
+  {
     "id": "idn:alveeria-3891",
     "platform": "idn",
     "member": {
@@ -6312,36 +6343,5 @@
     "last_viewers": 5962,
     "unique_gifters": 0,
     "source_id": "idn:hlo-261221000004"
-  },
-  {
-    "id": "idn:alveeria-3706",
-    "platform": "idn",
-    "member": {
-      "name": "Danella",
-      "username": "jkt48_danella",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/be61050d0a932e43131b95020de99eb5.webp?v=1778755347"
-    },
-    "title": "Ayo ngobrol bareng!",
-    "url": "https://www.idn.app/jkt48_danella/live/ayo-ngobrol-bareng-261220235914",
-    "image": "https://cdn.idn.app/livestream/02566fe7d48db3b1844fa459dad6ec73.webp",
-    "started_at": "2026-12-20T16:59:19.000Z",
-    "last_seen_at": "2026-12-20T18:02:06.183Z",
-    "peak_viewers": 3961,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 13], [1, 78], [2, 134], [3, 280], [4, 462], [5, 660], [6, 781], [7, 913], [8, 1037], [9, 1141], [10, 1253], [11, 1345], [12, 1436], [13, 1535], [14, 1651], [15, 1717], [16, 1753], [17, 1850], [18, 1947], [19, 2033], [20, 2117], [21, 2176], [22, 2243], [23, 2315], [24, 2380], [25, 2449], [26, 2526], [27, 2601], [28, 2657], [29, 2701], [30, 2750], [31, 2796], [32, 2844], [33, 2895], [34, 2916], [35, 2964], [36, 3002], [37, 3038], [38, 3071], [39, 3108], [40, 3140], [41, 3179], [42, 3216], [43, 3250], [44, 3280], [45, 3312], [46, 3329], [47, 3354], [48, 3391], [49, 3429], [50, 3461], [51, 3497], [52, 3543], [53, 3560], [54, 3614], [55, 3655], [56, 3696], [57, 3732], [58, 3764], [59, 3811], [60, 3855], [61, 3893], [62, 3933], [63, 3961]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oVyfRQMZJsNA",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-20T18:02:06.183Z",
-    "duration_minutes": 63,
-    "last_viewers": 3961,
-    "unique_gifters": 0,
-    "source_id": "idn:ayo-ngobrol-bareng-261220235914"
   }
 ]
