@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3898",
+    "platform": "idn",
+    "member": {
+      "name": "Nala",
+      "username": "jkt48_nala",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/23ec81c50947a98e513e2371ccd140e5.webp?v=1778756416"
+    },
+    "title": "oy",
+    "url": "https://www.idn.app/jkt48_nala/live/oy-261227225843",
+    "image": "https://cdn.idn.app/livestream/d1c3525cdc2648bf88a7b9852c38f15f.webp",
+    "started_at": "2026-12-27T15:58:50.000Z",
+    "last_seen_at": "2026-12-27T16:00:45.297Z",
+    "peak_viewers": 689,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 6], [1, 86], [2, 689]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/Pqb57KR18YXr",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-27T16:00:45.297Z",
+    "duration_minutes": 2,
+    "last_viewers": 689,
+    "unique_gifters": 0,
+    "source_id": "idn:oy-261227225843"
+  },
+  {
     "id": "idn:alveeria-3891",
     "platform": "idn",
     "member": {
@@ -6312,36 +6343,5 @@
     "last_viewers": 10321,
     "unique_gifters": 0,
     "source_id": "idn:sby-261220234742"
-  },
-  {
-    "id": "idn:alveeria-3701",
-    "platform": "idn",
-    "member": {
-      "name": "Olla",
-      "username": "jkt48_olla",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/76a2fcff460e27571b5abe640d269819.webp?v=1778755935"
-    },
-    "title": "Ayo ngobrol bareng!",
-    "url": "https://www.idn.app/jkt48_olla/live/ayo-ngobrol-bareng-261220234739",
-    "image": "https://cdn.idn.app/livestream/cdc9669a192f3610dc9cc81e4c319b53.webp",
-    "started_at": "2026-12-20T16:47:45.000Z",
-    "last_seen_at": "2026-12-20T16:49:27.845Z",
-    "peak_viewers": 231,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 0], [1, 21], [2, 231]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/SK28AfS4UtdL",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-20T16:49:27.845Z",
-    "duration_minutes": 2,
-    "last_viewers": 231,
-    "unique_gifters": 0,
-    "source_id": "idn:ayo-ngobrol-bareng-261220234739"
   }
 ]
