@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 22.54 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 22.59 WIB.
 
 ## Interval pembaruan
 
@@ -46,19 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 12.826 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 6.006 |
-| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 7.901 |
-| Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 4.923 |
-| Jazzy | IDN Live | ini jeji | 27 Des 2026, 21.58 | 4.359 |
-| Virgi | IDN Live | iya | 27 Des 2026, 21.41 | 9.175 |
-| Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 11.752 |
-| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 2.595 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.21 | 4.123 |
-| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 5.467 |
-| Levi | IDN Live | hai | 27 Des 2026, 22.28 | 3.598 |
-| Maxine | IDN Live | malaaaam  | 27 Des 2026, 22.30 | 1.856 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 12.843 |
+| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 13.181 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 6.283 |
+| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 8.219 |
+| Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 5.202 |
+| Jazzy | IDN Live | ini jeji | 27 Des 2026, 21.58 | 4.663 |
+| Virgi | IDN Live | iya | 27 Des 2026, 21.41 | 9.632 |
+| Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 12.327 |
+| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 2.819 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.21 | 4.505 |
+| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 6.123 |
+| Levi | IDN Live | hai | 27 Des 2026, 22.28 | 3.979 |
+| Maxine | IDN Live | malaaaam  | 27 Des 2026, 22.30 | 2.128 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 13.332 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 61 |
+| Nala | IDN Live | oy | 27 Des 2026, 22.58 | 86 |
 
 ## Live terakhir — Des 2026
 
