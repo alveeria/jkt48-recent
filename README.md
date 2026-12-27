@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 21.57 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 22.02 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 9.335 |
-| Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 8.409 |
-| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 9.290 |
-| Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 6.573 |
-| Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 4.631 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 6.300 |
-| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 6.489 |
-| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 3.013 |
-| Virgi | IDN Live | iya | 27 Des 2026, 21.41 | 2.761 |
-| Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 1.718 |
-| Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 3.562 |
-| Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 792 |
+| Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 9.843 |
+| Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 8.794 |
+| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 9.779 |
+| Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 7.003 |
+| Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 5.049 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 6.927 |
+| Ribka | IDN Live | P | 27 Des 2026, 21.23 | 7.101 |
+| Carissa | IDN Live | Helloooo 🫰🏻 | 27 Des 2026, 21.30 | 3.520 |
+| Virgi | IDN Live | iya | 27 Des 2026, 21.41 | 3.382 |
+| Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 2.183 |
+| Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 4.453 |
+| Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 1.168 |
+| Jazzy | IDN Live | ini jeji | 27 Des 2026, 21.58 | 315 |
 
 ## Live terakhir — Des 2026
 
