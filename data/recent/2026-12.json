@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3891",
+    "platform": "idn",
+    "member": {
+      "name": "Heidi",
+      "username": "jkt48_heidi",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/d3c7e04aaf311e80759ac3cc2acf6569.webp?v=1779088220"
+    },
+    "title": "hi",
+    "url": "https://www.idn.app/jkt48_heidi/live/hi-261227214132",
+    "image": "https://cdn.idn.app/livestream/5b6e5950ac8529826fc1fad6d6112917.webp",
+    "started_at": "2026-12-27T14:41:40.000Z",
+    "last_seen_at": "2026-12-27T14:46:43.271Z",
+    "peak_viewers": 643,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 3], [1, 30], [2, 135], [3, 261], [4, 415], [5, 643]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/RlEQ5n2DKXVz",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-27T14:46:43.271Z",
+    "duration_minutes": 5,
+    "last_viewers": 643,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261227214132"
+  },
+  {
     "id": "idn:alveeria-3890",
     "platform": "idn",
     "member": {
