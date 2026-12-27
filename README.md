@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 28 Des 2026, 00.17 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 28 Des 2026, 00.22 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 16.900 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 16.451 |
-| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 17.299 |
-| Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 9.991 |
+| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 17.673 |
+| Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 10.839 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Oniel | IDN Live | 🙌🏻 | 27 Des 2026, 23.08 | 64m | 6.684 | 0 | — | — | 0 |
+| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 75m | 17.299 | 0 | — | — | 0 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 78m | 16.451 | 0 | — | — | 0 |
 | Nala | IDN Live | oy | 27 Des 2026, 22.58 | 2m | 689 | 0 | — | — | 0 |
 | Maxine | IDN Live | malaaaam  | 27 Des 2026, 22.30 | 65m | 5.132 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 27 Des 2026, 22.28 | 92m | 9.661 | 0 | — | — | 0 |
@@ -93,8 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Levi | IDN Live | hai | 26 Des 2026, 21.04 | 94m | 10.732 | 0 | — | — | 0 |
 | Sona | IDN Live | haii | 26 Des 2026, 21.00 | 111m | 9.717 | 0 | — | — | 0 |
 | Jessi | IDN Live | abis vc | 26 Des 2026, 20.51 | 101m | 9.542 | 0 | — | — | 0 |
-| Fahira | IDN Live | Princess imup | 26 Des 2026, 20.35 | 117m | 10.460 | 0 | — | — | 0 |
-| Kathrina | IDN Live | temenin pergi | 26 Des 2026, 20.29 | 63m | 8.877 | 0 | — | — | 0 |
 
 ## Lisensi
 
