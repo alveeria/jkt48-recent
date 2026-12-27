@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 23.46 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 27 Des 2026, 23.51 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 6.167 |
-| Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.21 | 9.227 |
-| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 12.231 |
-| Levi | IDN Live | hai | 27 Des 2026, 22.28 | 8.658 |
-| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 11.178 |
-| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 11.675 |
-| Oniel | IDN Live | 🙌🏻 | 27 Des 2026, 23.08 | 4.354 |
-| Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 5.380 |
+| Cynthia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.21 | 9.700 |
+| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 12.699 |
+| Levi | IDN Live | hai | 27 Des 2026, 22.28 | 8.977 |
+| Nachia | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 22.58 | 12.335 |
+| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 12.955 |
+| Oniel | IDN Live | 🙌🏻 | 27 Des 2026, 23.08 | 4.789 |
+| Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 6.050 |
 
 ## Live terakhir — Des 2026
 
@@ -61,6 +60,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Nala | IDN Live | oy | 27 Des 2026, 22.58 | 2m | 689 | 0 | — | — | 0 |
 | Maxine | IDN Live | malaaaam  | 27 Des 2026, 22.30 | 65m | 5.132 | 0 | — | — | 0 |
+| Giaa | IDN Live | p | 27 Des 2026, 22.12 | 96m | 6.292 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 27 Des 2026, 21.58 | 67m | 5.184 | 0 | — | — | 0 |
 | Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 76m | 5.400 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 92m | 7.356 | 0 | — | — | 0 |
@@ -98,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Intan | IDN Live | temenin mam taichan | 26 Des 2026, 19.51 | 103m | 11.872 | 0 | — | — | 0 |
 | JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/26 | 26 Des 2026, 18.43 | 160m | 2.095 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 18.28 | 55m | 4.041 | 0 | — | — | 0 |
-| Gita | IDN Live | Gits | 26 Des 2026, 18.25 | 61m | 8.377 | 0 | — | — | 0 |
 
 ## Lisensi
 
