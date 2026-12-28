@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3922",
+    "platform": "idn",
+    "member": {
+      "name": "Lulu",
+      "username": "jkt48_lulu",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/36ba8026da4af74247c2a8ddf919b6d3.webp?v=1778755600"
+    },
+    "title": "hi",
+    "url": "https://www.idn.app/jkt48_lulu/live/hi-261228221919",
+    "image": "https://cdn.idn.app/livestream/25af52657634856b10e3b8492ddd9dc4.webp",
+    "started_at": "2026-12-28T15:19:24.000Z",
+    "last_seen_at": "2026-12-28T16:51:18.802Z",
+    "peak_viewers": 9611,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[63, 7727], [64, 7764], [65, 7831], [66, 7904], [67, 8009], [68, 8059], [69, 8112], [70, 8180], [71, 8247], [72, 8302], [73, 8370], [74, 8485], [75, 8571], [76, 8643], [77, 8711], [78, 8765], [79, 8849], [80, 8893], [81, 8969], [82, 9034], [83, 9108], [84, 9180], [85, 9235], [86, 9292], [87, 9347], [88, 9385], [89, 9436], [90, 9493], [91, 9563], [92, 9611]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/EZZYneuW0wRV",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-28T16:51:18.802Z",
+    "duration_minutes": 92,
+    "last_viewers": 9611,
+    "unique_gifters": 0,
+    "source_id": "idn:hi-261228221919"
+  },
+  {
     "id": "idn:alveeria-3921",
     "platform": "idn",
     "member": {
