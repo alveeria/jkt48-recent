@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 28 Des 2026, 18.57 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 28 Des 2026, 19.02 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Oniel | IDN Live | 🙌🏻 | 28 Des 2026, 17.58 | 11.335 |
-| Gita | IDN Live | Gits | 28 Des 2026, 17.58 | 9.996 |
-| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/28 | 28 Des 2026, 18.44 | 489 |
+| JKT48 | IDN Live | Pertaruhan Cinta - 2026/12/28 | 28 Des 2026, 18.44 | 753 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Gita | IDN Live | Gits | 28 Des 2026, 17.58 | 62m | 10.682 | 0 | — | — | 0 |
+| Oniel | IDN Live | 🙌🏻 | 28 Des 2026, 17.58 | 62m | 12.027 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 28 Des 2026, 16.51 | 14m | 2.519 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 28 Des 2026, 15.18 | 77m | 13.929 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 28 Des 2026, 15.18 | 59m | 14.898 | 0 | — | — | 0 |
@@ -92,8 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Trisha | IDN Live | haiii | 26 Des 2026, 22.07 | 99m | 22.272 | 0 | — | — | 0 |
 | Cynthia | IDN Live | Ayo ngobrol bareng! | 26 Des 2026, 22.07 | 91m | 11.915 | 0 | — | — | 0 |
 | Nayla | IDN Live | Habis main  | 26 Des 2026, 22.06 | 94m | 13.178 | 0 | — | — | 0 |
-| Erine | IDN Live | hai | 26 Des 2026, 22.06 | 91m | 23.925 | 0 | — | — | 0 |
-| Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 94m | 10.020 | 0 | — | — | 0 |
 
 ## Lisensi
 
