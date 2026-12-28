@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 28 Des 2026, 16.32 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 28 Des 2026, 16.37 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Indah | IDN Live | Ayo ngobrol bareng! | 28 Des 2026, 15.18 | 13.734 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Indah | IDN Live | Ayo ngobrol bareng! | 28 Des 2026, 15.18 | 77m | 13.929 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 28 Des 2026, 15.18 | 59m | 14.898 | 0 | — | — | 0 |
 | Elin | IDN Live | Hai | 28 Des 2026, 15.04 | 34m | 3.612 | 0 | — | — | 0 |
 | Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 92m | 13.387 | 0 | — | — | 0 |
@@ -91,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Erine | IDN Live | hai | 26 Des 2026, 22.06 | 91m | 23.925 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 26 Des 2026, 21.54 | 94m | 10.020 | 0 | — | — | 0 |
 | Greesel | IDN Live | helow | 26 Des 2026, 21.52 | 91m | 12.787 | 0 | — | — | 0 |
-| Olla | SHOWROOM |  | 26 Des 2026, 21.43 | 121m | 5.497 | 1.436 | 13.342 | 1.196 | 2.402 |
 
 ## Lisensi
 
