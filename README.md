@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 01.05 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 01.10 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Aralie | IDN Live | absen dulu  | 29 Des 2026, 23.29 | 20.815 |
-| Trisha | IDN Live | haai | 29 Des 2026, 23.20 | 20.792 |
-| Erine | IDN Live | hai | 30 Des 2026, 00.29 | 9.126 |
+| Aralie | IDN Live | absen dulu  | 29 Des 2026, 23.29 | 21.471 |
+| Erine | IDN Live | hai | 30 Des 2026, 00.29 | 10.215 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Trisha | IDN Live | haai | 29 Des 2026, 23.20 | 104m | 20.792 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 29 Des 2026, 23.00 | 98m | 11.638 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 29 Des 2026, 22.54 | 94m | 12.809 | 0 | — | — | 0 |
 | Ralyne | IDN Live | HAIII | 29 Des 2026, 19.54 | 56m | 4.515 | 0 | — | — | 0 |
@@ -93,7 +93,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Nala | IDN Live | oy | 27 Des 2026, 22.58 | 2m | 689 | 0 | — | — | 0 |
 | Maxine | IDN Live | malaaaam  | 27 Des 2026, 22.30 | 65m | 5.132 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 27 Des 2026, 22.28 | 92m | 9.661 | 0 | — | — | 0 |
-| Ekin | IDN Live | hai hai | 27 Des 2026, 22.25 | 123m | 18.357 | 0 | — | — | 0 |
 
 ## Lisensi
 
