@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 29 Des 2026, 11.41 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 29 Des 2026, 11.46 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Christy | IDN Live | Wedeh | 29 Des 2026, 10.56 | 29.438 |
-| Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 11.02 | 21.650 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
-| Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 11.02 | 27m | 16.771 | 0 | — | — | 0 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 11.02 | 42m | 23.473 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 10.57 | 3m | 2.647 | 0 | — | — | 0 |
+| Christy | IDN Live | Wedeh | 29 Des 2026, 10.56 | 44m | 29.438 | 0 | — | — | 0 |
 | Kathrina | IDN Live | temenin pergi | 29 Des 2026, 10.56 | 43m | 27.617 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 10.52 | 3m | 2.217 | 0 | — | — | 0 |
 | Oniel | IDN Live | 🙌🏻 | 29 Des 2026, 00.11 | 32m | 4.045 | 0 | — | — | 0 |
@@ -92,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 96m | 12.162 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 27 Des 2026, 20.56 | 96m | 11.484 | 0 | — | — | 0 |
 | Fahira | IDN Live | Princess imup | 27 Des 2026, 20.42 | 102m | 11.417 | 0 | — | — | 0 |
-| Eli | IDN Live | Annyeong | 27 Des 2026, 17.43 | 101m | 5.874 | 0 | — | — | 0 |
 
 ## Lisensi
 
