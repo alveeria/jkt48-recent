@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 29 Des 2026, 18.17 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 29 Des 2026, 18.22 WIB.
 
 ## Interval pembaruan
 
@@ -46,7 +46,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jazzy | IDN Live | ini jeji | 29 Des 2026, 16.48 | 10.786 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
@@ -54,6 +54,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Oniel | IDN Live | 🙌🏻 | 29 Des 2026, 16.59 | 60m | 9.548 | 0 | — | — | 0 |
 | Oniel | IDN Live | 🙌🏻 | 29 Des 2026, 16.56 | 0m | 0 | 0 | — | — | 0 |
+| Jazzy | IDN Live | ini jeji | 29 Des 2026, 16.48 | 92m | 10.922 | 0 | — | — | 0 |
 | Nayla | SHOWROOM |  | 29 Des 2026, 16.38 | 39m | 2.846 | 563 | 4.990 | 274 | 726 |
 | Kathrina | IDN Live | temenin pergi | 29 Des 2026, 16.05 | 66m | 22.404 | 0 | — | — | 0 |
 | Christy | IDN Live | Wedeh | 29 Des 2026, 16.04 | 65m | 40.579 | 0 | — | — | 0 |
@@ -91,7 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Heidi | IDN Live | hi | 27 Des 2026, 21.47 | 76m | 5.400 | 0 | — | — | 0 |
 | Maira | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.42 | 92m | 7.356 | 0 | — | — | 0 |
 | Intan | IDN Live | mkn | 27 Des 2026, 21.42 | 94m | 14.250 | 0 | — | — | 0 |
-| Heidi | IDN Live | hi | 27 Des 2026, 21.41 | 5m | 643 | 0 | — | — | 0 |
 
 ## Lisensi
 
