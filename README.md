@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 29 Des 2026, 16.54 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 29 Des 2026, 16.59 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,19 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Maxine | IDN Live | hai | 29 Des 2026, 15.35 | 18.471 |
-| Marsha | IDN Live | Haiiiuuu | 29 Des 2026, 16.03 | 31.403 |
-| Christy | IDN Live | Wedeh | 29 Des 2026, 16.04 | 31.445 |
-| Kathrina | IDN Live | temenin pergi | 29 Des 2026, 16.05 | 17.095 |
-| Nayla | SHOWROOM |  | 29 Des 2026, 16.38 | 1.649 |
-| Jazzy | IDN Live | ini jeji | 29 Des 2026, 16.48 | 1.023 |
+| Maxine | IDN Live | hai | 29 Des 2026, 15.35 | 20.840 |
+| Marsha | IDN Live | Haiiiuuu | 29 Des 2026, 16.03 | 34.773 |
+| Christy | IDN Live | Wedeh | 29 Des 2026, 16.04 | 35.104 |
+| Kathrina | IDN Live | temenin pergi | 29 Des 2026, 16.05 | 19.311 |
+| Nayla | SHOWROOM |  | 29 Des 2026, 16.38 | 1.913 |
+| Jazzy | IDN Live | ini jeji | 29 Des 2026, 16.48 | 2.137 |
+| Oniel | IDN Live | 🙌🏻 | 29 Des 2026, 16.59 | 0 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Oniel | IDN Live | 🙌🏻 | 29 Des 2026, 16.56 | 0m | 0 | 0 | — | — | 0 |
 | Lulu | IDN Live | hi | 29 Des 2026, 13.34 | 6m | 717 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 29 Des 2026, 12.44 | 56m | 5.619 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 11.02 | 42m | 23.473 | 0 | — | — | 0 |
@@ -96,7 +98,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Gracie | IDN Live | Ayo ngobrol bareng! | 27 Des 2026, 21.22 | 101m | 13.867 | 0 | — | — | 0 |
 | Rara | IDN Live | Halllooo | 27 Des 2026, 21.10 | 73m | 6.492 | 0 | — | — | 0 |
 | Lulu | IDN Live | hii | 27 Des 2026, 21.07 | 92m | 10.391 | 0 | — | — | 0 |
-| Anindya | IDN Live | hlo | 27 Des 2026, 21.00 | 96m | 12.162 | 0 | — | — | 0 |
 
 ## Lisensi
 
