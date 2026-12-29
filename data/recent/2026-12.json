@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3928",
+    "platform": "idn",
+    "member": {
+      "name": "Marsha",
+      "username": "jkt48_marsha",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/fca5baa79d491e3ae5767af905c1b25b.webp?v=1778756256"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_marsha/live/ayo-ngobrol-bareng-261229110213",
+    "image": "https://cdn.idn.app/livestream/2e7bc279b7444f2a4a527ee9d1efb80d.webp",
+    "started_at": "2026-12-29T04:02:21.000Z",
+    "last_seen_at": "2026-12-29T04:29:03.785Z",
+    "peak_viewers": 16771,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 32], [1, 215], [2, 657], [3, 1433], [4, 2603], [5, 3310], [6, 3929], [7, 4648], [8, 5052], [9, 5918], [10, 6908], [11, 7868], [12, 8409], [13, 8990], [14, 9749], [15, 10575], [16, 11242], [17, 11702], [18, 12228], [19, 12787], [20, 13308], [21, 13848], [22, 14116], [23, 14533], [24, 15135], [25, 15688], [26, 16207], [27, 16771]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-29T04:29:03.785Z",
+    "duration_minutes": 27,
+    "last_viewers": 16771,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261229110213"
+  },
+  {
     "id": "idn:alveeria-3927",
     "platform": "idn",
     "member": {
