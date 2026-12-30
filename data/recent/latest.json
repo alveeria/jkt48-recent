@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3959",
+    "platform": "idn",
+    "member": {
+      "name": "Carissa",
+      "username": "jkt48_carissa",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/be7df69330e6c87a93d6b484dad4620c.webp?v=1779706174"
+    },
+    "title": "Tebak apa yang berbeda 😽",
+    "url": "https://www.idn.app/jkt48_carissa/live/tebak-apa-yang-berbeda-261230203012",
+    "image": "https://cdn.idn.app/livestream/f6c041dba5595eb969b6b29384ea5f50.webp",
+    "started_at": "2026-12-30T13:30:18.000Z",
+    "last_seen_at": "2026-12-30T15:12:51.965Z",
+    "peak_viewers": 9540,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[36, 3608], [37, 3689], [38, 3776], [39, 3858], [40, 3991], [41, 4119], [42, 4226], [43, 4327], [44, 4408], [45, 4493], [46, 4584], [47, 4678], [48, 4742], [49, 4803], [50, 4851], [51, 4922], [52, 5025], [53, 5132], [54, 5229], [55, 5324], [56, 5415], [57, 5493], [58, 5586], [59, 5668], [60, 5758], [61, 5860], [62, 5966], [63, 6045], [64, 6133], [65, 6211], [66, 6282], [67, 6383], [68, 6444], [69, 6550], [70, 6638], [71, 6756], [72, 6907], [73, 7050], [74, 7154], [75, 7294], [76, 7398], [77, 7534], [78, 7631], [79, 7698], [80, 7758], [81, 7853], [82, 7938], [83, 7992], [84, 8093], [85, 8205], [86, 8332], [87, 8430], [88, 8528], [89, 8610], [90, 8690], [91, 8761], [92, 8828], [93, 8887], [94, 8945], [95, 9043], [96, 9105], [97, 9172], [98, 9235], [99, 9302], [100, 9366], [101, 9405], [102, 9464], [103, 9540]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/uFfgGxueaWlO",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-30T15:12:51.965Z",
+    "duration_minutes": 103,
+    "last_viewers": 9540,
+    "unique_gifters": 0,
+    "source_id": "idn:tebak-apa-yang-berbeda-261230203012"
+  },
+  {
     "id": "idn:alveeria-3957",
     "platform": "idn",
     "member": {
@@ -6342,36 +6373,5 @@
     "last_viewers": 7455,
     "unique_gifters": 0,
     "source_id": "idn:hai-261223010729"
-  },
-  {
-    "id": "idn:alveeria-3763",
-    "platform": "idn",
-    "member": {
-      "name": "Nayla",
-      "username": "jkt48_nayla",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/910f26252548bf370c7492e9ec668250.webp?v=1778761743"
-    },
-    "title": "Hai",
-    "url": "https://www.idn.app/jkt48_nayla/live/hai-261223010648",
-    "image": "https://cdn.idn.app/livestream/189d09960260e353ab914b0a9c520397.webp",
-    "started_at": "2026-12-22T18:06:52.000Z",
-    "last_seen_at": "2026-12-22T19:16:55.398Z",
-    "peak_viewers": 4453,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[65, 4288], [66, 4323], [67, 4347], [68, 4371], [69, 4395], [70, 4427]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/LjFMV7rpbjHp",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-22T19:16:55.398Z",
-    "duration_minutes": 70,
-    "last_viewers": 4453,
-    "unique_gifters": 0,
-    "source_id": "idn:hai-261223010648"
   }
 ]
