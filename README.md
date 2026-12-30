@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 23.35 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 23.41 WIB.
 
 ## Interval pembaruan
 
@@ -46,21 +46,21 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ekin | IDN Live | hai hai | 30 Des 2026, 21.39 | 18.811 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.56 | 10.887 |
-| Lana | IDN Live | Haii | 30 Des 2026, 22.03 | 13.623 |
-| Jessi | IDN Live | hi | 30 Des 2026, 22.17 | 8.625 |
-| Michie | IDN Live | hai guys | 30 Des 2026, 22.41 | 15.426 |
-| Anindya | IDN Live | hlo | 30 Des 2026, 23.00 | 4.059 |
-| Nayla | SHOWROOM |  | 30 Des 2026, 23.08 | 1.422 |
-| Oniel | IDN Live | 🙌🏻 | 30 Des 2026, 23.21 | 1.951 |
-| Erine | IDN Live | hai | 30 Des 2026, 23.31 | 1.707 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.56 | 11.597 |
+| Lana | IDN Live | Haii | 30 Des 2026, 22.03 | 14.363 |
+| Jessi | IDN Live | hi | 30 Des 2026, 22.17 | 9.179 |
+| Michie | IDN Live | hai guys | 30 Des 2026, 22.41 | 16.769 |
+| Anindya | IDN Live | hlo | 30 Des 2026, 23.00 | 4.744 |
+| Nayla | SHOWROOM |  | 30 Des 2026, 23.08 | 1.630 |
+| Oniel | IDN Live | 🙌🏻 | 30 Des 2026, 23.21 | 2.730 |
+| Erine | IDN Live | hai | 30 Des 2026, 23.31 | 3.380 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Jazzy | IDN Live | ini jeji | 30 Des 2026, 21.50 | 63m | 4.976 | 0 | — | — | 0 |
+| Ekin | IDN Live | hai hai | 30 Des 2026, 21.39 | 119m | 19.155 | 0 | — | — | 0 |
 | Maxine | IDN Live | dor | 30 Des 2026, 21.35 | 71m | 6.752 | 0 | — | — | 0 |
 | Gracie | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.32 | 96m | 13.847 | 0 | — | — | 0 |
 | Sona | IDN Live | haii | 30 Des 2026, 21.00 | 96m | 9.189 | 0 | — | — | 0 |
@@ -99,7 +99,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 10.57 | 3m | 2.647 | 0 | — | — | 0 |
 | Christy | IDN Live | Wedeh | 29 Des 2026, 10.56 | 44m | 29.438 | 0 | — | — | 0 |
 | Kathrina | IDN Live | temenin pergi | 29 Des 2026, 10.56 | 43m | 27.617 | 0 | — | — | 0 |
-| Marsha | IDN Live | Ayo ngobrol bareng! | 29 Des 2026, 10.52 | 3m | 2.217 | 0 | — | — | 0 |
 
 ## Lisensi
 
