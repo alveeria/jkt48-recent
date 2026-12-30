@@ -31,6 +31,37 @@
     "source_id": "idn:ayo-ngobrol-bareng-261230202641"
   },
   {
+    "id": "idn:alveeria-3958",
+    "platform": "idn",
+    "member": {
+      "name": "Greesel",
+      "username": "jkt48_greesel",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/44057259b756c4d190b2283ebfb952b6.webp?v=1778756088"
+    },
+    "title": "helow",
+    "url": "https://www.idn.app/jkt48_greesel/live/helow-261230200855",
+    "image": "https://cdn.idn.app/livestream/77f54ea8e0847ed9f8d2f9fd193ad4a1.webp",
+    "started_at": "2026-12-30T13:09:00.000Z",
+    "last_seen_at": "2026-12-30T14:46:34.959Z",
+    "peak_viewers": 12955,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[57, 8709], [58, 8836], [59, 8941], [60, 8986], [61, 9114], [62, 9294], [63, 9406], [64, 9518], [65, 9614], [66, 9714], [67, 9806], [68, 9915], [69, 10002], [70, 10104], [71, 10193], [72, 10269], [73, 10373], [74, 10485], [75, 10590], [76, 10681], [77, 10773], [78, 10868], [79, 10908], [80, 10992], [81, 11097], [82, 11201], [83, 11321], [84, 11435], [85, 11554], [86, 11660], [87, 11754], [88, 11845], [89, 11958], [90, 12062], [91, 12174], [92, 12273], [93, 12430], [94, 12552], [95, 12612], [96, 12738], [97, 12845], [98, 12955]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/N7Y0Yn2baCsg",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-30T14:46:34.959Z",
+    "duration_minutes": 98,
+    "last_viewers": 12955,
+    "unique_gifters": 0,
+    "source_id": "idn:helow-261230200855"
+  },
+  {
     "id": "idn:alveeria-3956",
     "platform": "idn",
     "member": {
@@ -6342,36 +6373,5 @@
     "last_viewers": 4453,
     "unique_gifters": 0,
     "source_id": "idn:hai-261223010648"
-  },
-  {
-    "id": "idn:alveeria-3755",
-    "platform": "idn",
-    "member": {
-      "name": "Virgi",
-      "username": "jkt48_virgi",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/ea02d0c4199b0f536272811de09a3fc5.webp?v=1743097272"
-    },
-    "title": "iya",
-    "url": "https://www.idn.app/jkt48_virgi/live/iya-261222234705",
-    "image": "https://cdn.idn.app/livestream/913695a588e316dde3bb346225b88a95.webp",
-    "started_at": "2026-12-22T16:47:10.000Z",
-    "last_seen_at": "2026-12-22T16:51:05.749Z",
-    "peak_viewers": 397,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 9], [1, 57], [2, 150], [3, 304], [4, 397]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/5g2pK94iTLKW",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-22T16:51:05.749Z",
-    "duration_minutes": 4,
-    "last_viewers": 397,
-    "unique_gifters": 0,
-    "source_id": "idn:iya-261222234705"
   }
 ]
