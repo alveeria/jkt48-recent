@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-3957",
+    "platform": "idn",
+    "member": {
+      "name": "Raisha",
+      "username": "jkt48_raisha",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/7646a44d606dc17fedf5f425a8df2c96.webp?v=1778755793"
+    },
+    "title": "Ayo ngobrol bareng!",
+    "url": "https://www.idn.app/jkt48_raisha/live/ayo-ngobrol-bareng-261230202641",
+    "image": "https://cdn.idn.app/livestream/87b30fb5592d1a8a310bb0d6069e6936.webp",
+    "started_at": "2026-12-30T13:26:48.000Z",
+    "last_seen_at": "2026-12-30T14:40:24.445Z",
+    "peak_viewers": 7867,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[39, 4781], [40, 4834], [41, 4920], [42, 5003], [43, 5113], [44, 5268], [45, 5379], [46, 5458], [47, 5534], [48, 5616], [49, 5708], [50, 5800], [51, 5879], [52, 5955], [53, 5992], [54, 6070], [55, 6149], [56, 6243], [57, 6334], [58, 6435], [59, 6531], [60, 6603], [61, 6696], [62, 6771], [63, 6859], [64, 6951], [65, 7052], [66, 7158], [67, 7270], [68, 7348], [69, 7418], [70, 7532], [71, 7579], [72, 7677], [73, 7772], [74, 7867]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/OL2DbmrJcGdi",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2026-12-30T14:40:24.445Z",
+    "duration_minutes": 74,
+    "last_viewers": 7867,
+    "unique_gifters": 0,
+    "source_id": "idn:ayo-ngobrol-bareng-261230202641"
+  },
+  {
     "id": "idn:alveeria-3956",
     "platform": "idn",
     "member": {
@@ -6342,36 +6373,5 @@
     "last_viewers": 397,
     "unique_gifters": 0,
     "source_id": "idn:iya-261222234705"
-  },
-  {
-    "id": "idn:alveeria-3762",
-    "platform": "idn",
-    "member": {
-      "name": "Delynn",
-      "username": "jkt48_delynn",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/59da93bbc2b0f06fa8a98329a93f1348.webp?v=1778755871"
-    },
-    "title": "Malms",
-    "url": "https://www.idn.app/jkt48_delynn/live/malms-261222232748",
-    "image": "https://cdn.idn.app/livestream/57592411b61de80246d86279a2d6b81d.webp",
-    "started_at": "2026-12-22T16:27:53.000Z",
-    "last_seen_at": "2026-12-22T17:03:28.768Z",
-    "peak_viewers": 10085,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 26], [1, 120], [2, 412], [3, 543], [4, 801], [5, 1030], [6, 1332], [7, 1785], [8, 2157], [9, 2410], [10, 2639], [11, 3182], [12, 3516], [13, 3749], [14, 3959], [15, 4157], [16, 4351], [17, 4565], [18, 4685], [19, 4906], [20, 5187], [21, 5450], [22, 5714], [23, 5965], [24, 6305], [25, 6632], [26, 6972], [27, 7265], [28, 7504], [29, 7913], [30, 8243], [31, 8690], [32, 8986], [33, 9216], [34, 9403], [35, 9835], [36, 10085]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/mnMORuLVJAeJ",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-22T17:03:28.768Z",
-    "duration_minutes": 36,
-    "last_viewers": 10085,
-    "unique_gifters": 0,
-    "source_id": "idn:malms-261222232748"
   }
 ]
