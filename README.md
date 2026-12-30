@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 18.42 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 21.11 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | Princess imup | 30 Des 2026, 17.05 | 6.529 |
+| Fera | IDN Live | Ayo masuk | 30 Des 2026, 20.59 | 1.066 |
+| Raisha | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 20.26 | 5.339 |
+| Sona | IDN Live | haii | 30 Des 2026, 21.00 | 1.146 |
+| Greesel | IDN Live | helow | 30 Des 2026, 20.09 | 9.353 |
+| Carissa | IDN Live | Tebak apa yang berbeda 😽 | 30 Des 2026, 20.30 | 4.119 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Fahira | IDN Live | Princess imup | 30 Des 2026, 17.05 | 96m | 6.529 | 0 | — | — | 0 |
 | Bella | IDN Live | Hellooo | 30 Des 2026, 15.09 | 92m | 7.604 | 0 | — | — | 0 |
 | Intan | IDN Live | tmnin grwm mau maen | 30 Des 2026, 14.43 | 83m | 12.845 | 0 | — | — | 0 |
 | Christy | IDN Live | Wedeh | 30 Des 2026, 14.15 | 64m | 25.081 | 0 | — | — | 0 |
@@ -91,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Gita | IDN Live | Gits | 28 Des 2026, 17.58 | 62m | 10.682 | 0 | — | — | 0 |
 | Oniel | IDN Live | 🙌🏻 | 28 Des 2026, 17.58 | 62m | 12.027 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 28 Des 2026, 16.51 | 14m | 2.519 | 0 | — | — | 0 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 28 Des 2026, 15.18 | 77m | 13.929 | 0 | — | — | 0 |
 
 ## Lisensi
 
