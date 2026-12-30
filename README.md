@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 00.22 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 00.27 WIB.
 
 ## Interval pembaruan
 
@@ -46,17 +46,17 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Michie | IDN Live | hai guys | 30 Des 2026, 22.41 | 22.860 |
-| Anindya | IDN Live | hlo | 30 Des 2026, 23.00 | 9.930 |
-| Nayla | SHOWROOM |  | 30 Des 2026, 23.08 | 3.607 |
-| Erine | IDN Live | hai | 30 Des 2026, 23.31 | 12.934 |
-| Trisha | IDN Live | haai | 30 Des 2026, 23.46 | 5.991 |
+| Anindya | IDN Live | hlo | 30 Des 2026, 23.00 | 10.612 |
+| Nayla | SHOWROOM |  | 30 Des 2026, 23.08 | 3.705 |
+| Erine | IDN Live | hai | 30 Des 2026, 23.31 | 14.080 |
+| Trisha | IDN Live | haai | 30 Des 2026, 23.46 | 6.678 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Oniel | IDN Live | 🙌🏻 | 30 Des 2026, 23.21 | 36m | 5.564 | 0 | — | — | 0 |
+| Michie | IDN Live | hai guys | 30 Des 2026, 22.41 | 104m | 23.199 | 0 | — | — | 0 |
 | Jessi | IDN Live | hi | 30 Des 2026, 22.17 | 107m | 12.134 | 0 | — | — | 0 |
 | Lana | IDN Live | Haii | 30 Des 2026, 22.03 | 97m | 14.363 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.56 | 105m | 11.684 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Marsha | IDN Live | Haiiiuuu | 29 Des 2026, 16.03 | 64m | 39.449 | 0 | — | — | 0 |
 | Maxine | IDN Live | hai | 29 Des 2026, 15.35 | 115m | 26.414 | 0 | — | — | 0 |
 | Lulu | IDN Live | hi | 29 Des 2026, 13.34 | 6m | 717 | 0 | — | — | 0 |
-| Bella | IDN Live | Hellooo | 29 Des 2026, 12.44 | 56m | 5.619 | 0 | — | — | 0 |
 
 ## Lisensi
 
