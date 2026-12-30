@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 15.10 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 15.15 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Marsha | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 13.48 | 20.661 |
-| Kathrina | IDN Live | jajan | 30 Des 2026, 14.12 | 21.724 |
-| Christy | IDN Live | Wedeh | 30 Des 2026, 14.15 | 21.899 |
-| Intan | IDN Live | tmnin grwm mau maen | 30 Des 2026, 14.43 | 5.933 |
-| Bella | IDN Live | Hellooo | 30 Des 2026, 15.09 | 39 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 13.48 | 22.388 |
+| Christy | IDN Live | Wedeh | 30 Des 2026, 14.15 | 23.770 |
+| Intan | IDN Live | tmnin grwm mau maen | 30 Des 2026, 14.43 | 7.099 |
+| Bella | IDN Live | Hellooo | 30 Des 2026, 15.09 | 990 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Kathrina | IDN Live | jajan | 30 Des 2026, 14.12 | 60m | 22.307 | 0 | — | — | 0 |
 | Oniel | IDN Live | 🙌🏻 | 30 Des 2026, 12.32 | 62m | 5.899 | 0 | — | — | 0 |
 | Indah | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 08.59 | 91m | 6.875 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 30 Des 2026, 00.29 | 99m | 14.530 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Elin | IDN Live | Hai | 28 Des 2026, 15.04 | 34m | 3.612 | 0 | — | — | 0 |
 | Trisha | IDN Live | haaii | 27 Des 2026, 23.16 | 92m | 13.387 | 0 | — | — | 0 |
 | Oniel | IDN Live | 🙌🏻 | 27 Des 2026, 23.08 | 64m | 6.684 | 0 | — | — | 0 |
-| Nala | IDN Live | bismillah  | 27 Des 2026, 23.01 | 75m | 17.299 | 0 | — | — | 0 |
 
 ## Lisensi
 
