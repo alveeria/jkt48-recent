@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 22.18 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 30 Des 2026, 22.23 WIB.
 
 ## Interval pembaruan
 
@@ -46,15 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fera | IDN Live | Ayo masuk | 30 Des 2026, 20.59 | 6.879 |
-| Sona | IDN Live | haii | 30 Des 2026, 21.00 | 7.755 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.32 | 7.322 |
-| Maxine | IDN Live | dor | 30 Des 2026, 21.35 | 4.284 |
-| Ekin | IDN Live | hai hai | 30 Des 2026, 21.39 | 8.166 |
-| Jazzy | IDN Live | ini jeji | 30 Des 2026, 21.50 | 2.219 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.56 | 2.725 |
-| Lana | IDN Live | Haii | 30 Des 2026, 22.03 | 2.789 |
-| Jessi | IDN Live | hi | 30 Des 2026, 22.17 | 2 |
+| Fera | IDN Live | Ayo masuk | 30 Des 2026, 20.59 | 7.296 |
+| Sona | IDN Live | haii | 30 Des 2026, 21.00 | 8.192 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.32 | 7.965 |
+| Maxine | IDN Live | dor | 30 Des 2026, 21.35 | 4.724 |
+| Ekin | IDN Live | hai hai | 30 Des 2026, 21.39 | 8.949 |
+| Jazzy | IDN Live | ini jeji | 30 Des 2026, 21.50 | 2.685 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 21.56 | 3.329 |
+| Lana | IDN Live | Haii | 30 Des 2026, 22.03 | 3.654 |
+| Jessi | IDN Live | hi | 30 Des 2026, 22.17 | 889 |
 
 ## Live terakhir — Des 2026
 
