@@ -1,4 +1,59 @@
 {
-  "updated_at": "2026-12-31T04:27:48.793Z",
-  "lives": []
+  "updated_at": "2026-12-31T04:33:01.399Z",
+  "lives": [
+    {
+      "id": "idn:ayo-ngobrol-bareng-261231113106",
+      "platform": "idn",
+      "member": {
+        "name": "Marsha",
+        "username": "jkt48_marsha",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/fca5baa79d491e3ae5767af905c1b25b.webp?v=1778756256"
+      },
+      "title": "Ayo ngobrol bareng!",
+      "url": "https://www.idn.app/jkt48_marsha/live/ayo-ngobrol-bareng-261231113106",
+      "image": "https://cdn.idn.app/livestream/2ffb5681e0429830eff26bf696f7ccab.webp",
+      "started_at": "2026-12-31T04:31:17.000Z",
+      "viewers": 292,
+      "last_seen_at": "2026-12-31T04:33:00.262Z",
+      "peak_viewers": 292,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 3], [1, 70], [2, 292]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "idn:jajan-261231113128",
+      "platform": "idn",
+      "member": {
+        "name": "Kathrina",
+        "username": "jkt48_kathrina",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/4be4288584db41e48aad4777ce9fa167.webp?v=1778755501"
+      },
+      "title": "jajan",
+      "url": "https://www.idn.app/jkt48_kathrina/live/jajan-261231113128",
+      "image": "https://cdn.idn.app/livestream/f5cbe3510bae1c23bdcb5df3009619bf.webp",
+      "started_at": "2026-12-31T04:31:37.000Z",
+      "viewers": 162,
+      "last_seen_at": "2026-12-31T04:33:00.262Z",
+      "peak_viewers": 162,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 10], [1, 89]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/uweM6GnyxtvD",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
