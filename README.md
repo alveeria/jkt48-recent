@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 21.56 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 22.02 WIB.
 
 ## Interval pembaruan
 
@@ -46,16 +46,16 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Anindya | IDN Live | hlo | 31 Des 2026, 20.43 | 9.527 |
-| Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 6.471 |
-| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 4.139 |
-| Michie | IDN Live | hai guys | 31 Des 2026, 21.32 | 8.857 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 912 |
+| Anindya | IDN Live | hlo | 31 Des 2026, 20.43 | 10.741 |
+| Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 6.888 |
+| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 5.469 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 2.028 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Michie | IDN Live | hai guys | 31 Des 2026, 21.32 | 27m | 10.095 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 31 Des 2026, 19.15 | 93m | 16.788 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 31 Des 2026, 19.02 | 93m | 30.798 | 0 | — | — | 0 |
 | Fera | IDN Live | Ayo masuk | 31 Des 2026, 18.59 | 61m | 10.922 | 0 | — | — | 0 |
@@ -95,7 +95,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Christy | IDN Live | Wedeh | 30 Des 2026, 14.15 | 64m | 25.081 | 0 | — | — | 0 |
 | Kathrina | IDN Live | jajan | 30 Des 2026, 14.12 | 60m | 22.307 | 0 | — | — | 0 |
 | Marsha | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 13.48 | 91m | 23.454 | 0 | — | — | 0 |
-| Oniel | IDN Live | 🙌🏻 | 30 Des 2026, 12.32 | 62m | 5.899 | 0 | — | — | 0 |
 
 ## Lisensi
 
