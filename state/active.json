@@ -1,1 +1,58 @@
-{}
+{
+  "idn:hellooo-261231152949": {
+    "id": "idn:hellooo-261231152949",
+    "platform": "idn",
+    "member": {
+      "name": "Bella",
+      "username": "jkt48_bella",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/cc7dba9f66e9e74856ced7c5d6b674b2.webp?v=1779088114"
+    },
+    "title": "Hellooo",
+    "url": "https://www.idn.app/jkt48_bella/live/hellooo-261231152949",
+    "image": "https://cdn.idn.app/livestream/7e0e2444cb409ea25ca11cc3228e5d94.webp",
+    "started_at": "2026-12-31T08:29:55.000Z",
+    "viewers": 506,
+    "last_seen_at": "2026-12-31T08:34:33.595Z",
+    "peak_viewers": 506,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 35], [2, 118], [3, 257], [4, 402], [5, 506]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  },
+  "idn:lagi-liburan-ya-261231153013": {
+    "id": "idn:lagi-liburan-ya-261231153013",
+    "platform": "idn",
+    "member": {
+      "name": "Rara",
+      "username": "jkt48_rara",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/1c1ced380ede33a7e1f493b00b877630.webp?v=1779088190"
+    },
+    "title": "Lagi liburan ya?",
+    "url": "https://www.idn.app/jkt48_rara/live/lagi-liburan-ya-261231153013",
+    "image": "https://cdn.idn.app/livestream/ef6f1d0be329f139d36d78a38f1a1977.webp",
+    "started_at": "2026-12-31T08:30:19.000Z",
+    "viewers": 276,
+    "last_seen_at": "2026-12-31T08:34:33.595Z",
+    "peak_viewers": 276,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "gifters": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 13], [2, 67], [3, 169], [4, 246]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/r748FLOZfJvO",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null
+  }
+}
