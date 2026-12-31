@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 23.04 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 23.10 WIB.
 
 ## Interval pembaruan
 
@@ -46,18 +46,18 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 11.186 |
-| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 14.088 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 12.323 |
-| Trisha | IDN Live | haaai | 31 Des 2026, 22.12 | 15.286 |
-| Michie | IDN Live | hai guys | 31 Des 2026, 22.17 | 12.958 |
-| Fritzy | IDN Live | hi spesial hehe | 31 Des 2026, 22.32 | 6.654 |
+| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 14.832 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 13.110 |
+| Trisha | IDN Live | haaai | 31 Des 2026, 22.12 | 16.354 |
+| Michie | IDN Live | hai guys | 31 Des 2026, 22.17 | 14.130 |
+| Fritzy | IDN Live | hi spesial hehe | 31 Des 2026, 22.32 | 7.468 |
 
 ## Live terakhir — Des 2026
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
 | Michie | IDN Live | hai guys | 31 Des 2026, 21.32 | 42m | 14.667 | 0 | — | — | 0 |
+| Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 107m | 11.305 | 3.500 | 40.917 | 1.183 | 7.563 |
 | Anindya | IDN Live | hlo | 31 Des 2026, 20.43 | 114m | 15.966 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 31 Des 2026, 19.15 | 93m | 16.788 | 0 | — | — | 0 |
 | Erine | IDN Live | hai | 31 Des 2026, 19.02 | 93m | 30.798 | 0 | — | — | 0 |
@@ -96,7 +96,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Bella | IDN Live | Hellooo | 30 Des 2026, 15.09 | 92m | 7.604 | 0 | — | — | 0 |
 | Intan | IDN Live | tmnin grwm mau maen | 30 Des 2026, 14.43 | 83m | 12.845 | 0 | — | — | 0 |
 | Christy | IDN Live | Wedeh | 30 Des 2026, 14.15 | 64m | 25.081 | 0 | — | — | 0 |
-| Kathrina | IDN Live | jajan | 30 Des 2026, 14.12 | 60m | 22.307 | 0 | — | — | 0 |
 
 ## Lisensi
 
