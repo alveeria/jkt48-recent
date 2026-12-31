@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 23.34 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Jan 2027, 00.55 WIB.
 
 ## Interval pembaruan
 
@@ -46,8 +46,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 18.859 |
-| Trisha | IDN Live | haaai | 31 Des 2026, 22.12 | 22.261 |
+| _Belum ada yang live_ | | | | |
 
 ## Live terakhir — Des 2026
 
@@ -55,8 +54,10 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Fritzy | IDN Live | hi spesial hehe | 31 Des 2026, 22.32 | 44m | 8.538 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 31 Des 2026, 22.17 | 59m | 15.490 | 0 | — | — | 0 |
+| Trisha | IDN Live | haaai | 31 Des 2026, 22.12 | 82m | 22.261 | 0 | — | — | 0 |
 | Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 87m | 14.979 | 0 | — | — | 0 |
 | Michie | IDN Live | hai guys | 31 Des 2026, 21.32 | 42m | 14.667 | 0 | — | — | 0 |
+| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 123m | 18.859 | 0 | — | — | 0 |
 | Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 107m | 11.305 | 3.500 | 40.917 | 1.183 | 7.563 |
 | Anindya | IDN Live | hlo | 31 Des 2026, 20.43 | 114m | 15.966 | 0 | — | — | 0 |
 | Levi | IDN Live | hai | 31 Des 2026, 19.15 | 93m | 16.788 | 0 | — | — | 0 |
@@ -91,8 +92,6 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Fera | IDN Live | Ayo masuk | 30 Des 2026, 20.59 | 85m | 7.378 | 0 | — | — | 0 |
 | Carissa | IDN Live | Tebak apa yang berbeda 😽 | 30 Des 2026, 20.30 | 103m | 9.540 | 0 | — | — | 0 |
 | Raisha | IDN Live | Ayo ngobrol bareng! | 30 Des 2026, 20.26 | 74m | 7.867 | 0 | — | — | 0 |
-| Greesel | IDN Live | helow | 30 Des 2026, 20.09 | 98m | 12.955 | 0 | — | — | 0 |
-| Fahira | IDN Live | Princess imup | 30 Des 2026, 17.05 | 96m | 6.529 | 0 | — | — | 0 |
 
 ## Lisensi
 
