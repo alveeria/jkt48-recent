@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 22.23 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 31 Des 2026, 22.28 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Anindya | IDN Live | hlo | 31 Des 2026, 20.43 | 14.426 |
-| Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 8.691 |
-| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 8.687 |
-| Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 5.183 |
-| Trisha | IDN Live | haaai | 31 Des 2026, 22.12 | 3.164 |
-| Michie | IDN Live | hai guys | 31 Des 2026, 22.17 | 1.769 |
+| Anindya | IDN Live | hlo | 31 Des 2026, 20.43 | 14.999 |
+| Fiony | SHOWROOM | 2026 👉🏻 2027 | 31 Des 2026, 21.21 | 8.990 |
+| Fahira | IDN Live | haiii💗 | 31 Des 2026, 21.30 | 9.315 |
+| Jemima | IDN Live | Ayo ngobrol bareng! | 31 Des 2026, 21.52 | 5.976 |
+| Trisha | IDN Live | haaai | 31 Des 2026, 22.12 | 4.784 |
+| Michie | IDN Live | hai guys | 31 Des 2026, 22.17 | 3.486 |
 
 ## Live terakhir — Des 2026
 
