@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 02.56 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 03.02 WIB.
 
 ## Interval pembaruan
 
