@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-4004",
+    "platform": "idn",
+    "member": {
+      "name": "Anindya",
+      "username": "jkt48_anindya",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/bf258bddd53add17931bcd75a810831c.webp?v=1778761256"
+    },
+    "title": "hlo",
+    "url": "https://www.idn.app/jkt48_anindya/live/hlo-270101231334",
+    "image": "https://cdn.idn.app/livestream/f0ddd9fcb2fcbbbdd9ef4f0590017709.webp",
+    "started_at": "2027-01-01T16:13:39.000Z",
+    "last_seen_at": "2027-01-01T16:51:51.822Z",
+    "peak_viewers": 3745,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 45], [2, 233], [3, 386], [4, 515], [5, 638], [6, 758], [7, 881], [8, 995], [9, 1113], [10, 1242], [11, 1368], [12, 1419], [13, 1530], [14, 1620], [15, 1721], [16, 1820], [17, 1919], [18, 2007], [19, 2109], [20, 2206], [21, 2305], [22, 2398], [23, 2505], [24, 2596], [25, 2677], [26, 2752], [27, 2841], [28, 2921], [29, 3012], [30, 3044], [31, 3125], [32, 3219], [33, 3294], [34, 3376], [35, 3462], [36, 3550], [37, 3614], [38, 3698]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/nWIQ166byDzM",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2027-01-01T16:51:51.822Z",
+    "duration_minutes": 38,
+    "last_viewers": 3745,
+    "unique_gifters": 0,
+    "source_id": "idn:hlo-270101231334"
+  },
+  {
     "id": "idn:alveeria-4003",
     "platform": "idn",
     "member": {
@@ -6439,36 +6470,5 @@
     "last_viewers": 9877,
     "unique_gifters": 0,
     "source_id": "idn:ayo-ngobrol-bareng-261224212549"
-  },
-  {
-    "id": "idn:alveeria-3806",
-    "platform": "idn",
-    "member": {
-      "name": "Rilly",
-      "username": "jkt48_rilly",
-      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/5e38d8edf838fca332ba020f7bb73ec2.webp?v=1743097350"
-    },
-    "title": "YAAAAASSSS\n",
-    "url": "https://www.idn.app/jkt48_rilly/live/yaaaaassss-261224212548",
-    "image": "https://cdn.idn.app/livestream/8bfa6c5ed544efa4e08c542f1e53077b.webp",
-    "started_at": "2026-12-24T14:25:53.000Z",
-    "last_seen_at": "2026-12-24T14:27:42.825Z",
-    "peak_viewers": 130,
-    "gifts": 0,
-    "gift_points": 0,
-    "stars": 0,
-    "comments": 0,
-    "gift_breakdown": {},
-    "top_gifters": [],
-    "viewer_series": [[0, 2], [1, 19], [2, 130]],
-    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/oZ1CtRIp43zh",
-    "estimated_gift_value_idr": null,
-    "gift_rate_idr": null,
-    "gift_value_basis": null,
-    "ended_at": "2026-12-24T14:27:42.825Z",
-    "duration_minutes": 2,
-    "last_viewers": 130,
-    "unique_gifters": 0,
-    "source_id": "idn:yaaaaassss-261224212548"
   }
 ]
