@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 1 Jan 2027, 16.58 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 1 Jan 2027, 17.03 WIB.
 
 ## Interval pembaruan
 
@@ -46,14 +46,14 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Marsha | IDN Live | Ayo ngobrol bareng! | 1 Jan 2027, 16.15 | 17.571 |
-| Christy | IDN Live | Wedeh | 1 Jan 2027, 16.17 | 16.880 |
-| Kathrina | IDN Live | jajan | 1 Jan 2027, 16.20 | 12.178 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 1 Jan 2027, 16.15 | 19.015 |
 
 ## Live terakhir — Jan 2027
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Kathrina | IDN Live | jajan | 1 Jan 2027, 16.20 | 38m | 12.426 | 0 | — | — | 0 |
+| Christy | IDN Live | Wedeh | 1 Jan 2027, 16.17 | 40m | 16.880 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 1 Jan 2027, 14.27 | 64m | 4.062 | 0 | — | — | 0 |
 | Rilly | IDN Live | GEREMMMM 2027  | 1 Jan 2027, 13.48 | 62m | 4.839 | 0 | — | — | 0 |
 
