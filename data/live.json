@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:31:16.856Z",
+  "updated_at": "2027-01-01T11:36:26.754Z",
   "lives": [
     {
       "id": "idn:hellooo-270101183012",
@@ -13,16 +13,16 @@
       "url": "https://www.idn.app/jkt48_bella/live/hellooo-270101183012",
       "image": "https://cdn.idn.app/livestream/7e0bc21c437533c410eacde779bff230.webp",
       "started_at": "2027-01-01T11:30:20.000Z",
-      "viewers": 77,
-      "last_seen_at": "2027-01-01T11:31:15.777Z",
-      "peak_viewers": 77,
+      "viewers": 682,
+      "last_seen_at": "2027-01-01T11:36:25.628Z",
+      "peak_viewers": 682,
       "gifts": 0,
       "gift_points": 0,
       "stars": 0,
       "comments": 0,
       "gift_breakdown": {},
       "top_gifters": [],
-      "viewer_series": [[0, 25], [1, 77]],
+      "viewer_series": [[0, 25], [1, 77], [2, 221], [3, 425], [4, 479], [5, 565], [6, 644]],
       "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
       "estimated_gift_value_idr": null,
       "gift_rate_idr": null,
