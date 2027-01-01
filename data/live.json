@@ -1,4 +1,32 @@
 {
-  "updated_at": "2027-01-01T09:11:31.192Z",
-  "lives": []
+  "updated_at": "2027-01-01T09:16:41.644Z",
+  "lives": [
+    {
+      "id": "idn:ayo-ngobrol-bareng-270101161550",
+      "platform": "idn",
+      "member": {
+        "name": "Marsha",
+        "username": "jkt48_marsha",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/fca5baa79d491e3ae5767af905c1b25b.webp?v=1778756256"
+      },
+      "title": "Ayo ngobrol bareng!",
+      "url": "https://www.idn.app/jkt48_marsha/live/ayo-ngobrol-bareng-270101161550",
+      "image": "https://cdn.idn.app/livestream/e2f88003ccfb49639561ca017cdc02df.webp",
+      "started_at": "2027-01-01T09:15:57.000Z",
+      "viewers": 64,
+      "last_seen_at": "2027-01-01T09:16:40.560Z",
+      "peak_viewers": 64,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 4], [1, 64]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/ZgDVpFoeEbEK",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    }
+  ]
 }
