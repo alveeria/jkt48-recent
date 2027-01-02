@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 21.05 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 21.10 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Lulu | IDN Live | hi | 2 Jan 2027, 19.47 | 10.991 |
-| Jazzy | IDN Live | ini jeji | 2 Jan 2027, 20.00 | 11.013 |
-| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 4.825 |
-| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 2.563 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 20.49 | 3.883 |
-| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 1.479 |
-| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 215 |
+| Lulu | IDN Live | hi | 2 Jan 2027, 19.47 | 11.392 |
+| Jazzy | IDN Live | ini jeji | 2 Jan 2027, 20.00 | 11.623 |
+| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 5.491 |
+| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 3.112 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 20.49 | 4.705 |
+| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 2.375 |
+| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 854 |
 
 ## Live terakhir — Jan 2027
 
