@@ -1,5 +1,36 @@
 [
   {
+    "id": "idn:alveeria-4013",
+    "platform": "idn",
+    "member": {
+      "name": "Oniel",
+      "username": "jkt48_oniel",
+      "avatar": "https://cdn.idn.media/idnaccount/avatar/500/b00afb482407c122800161b0bab0d04b.webp?v=1778755673"
+    },
+    "title": "😁",
+    "url": "https://www.idn.app/jkt48_oniel/live/270102203819",
+    "image": "https://cdn.idn.app/livestream/8f80d37b9dea6849b292d8ee19c5babd.webp",
+    "started_at": "2027-01-02T13:38:24.000Z",
+    "last_seen_at": "2027-01-02T13:44:40.407Z",
+    "peak_viewers": 2044,
+    "gifts": 0,
+    "gift_points": 0,
+    "stars": 0,
+    "comments": 0,
+    "gift_breakdown": {},
+    "top_gifters": [],
+    "viewer_series": [[0, 0], [1, 120], [2, 341], [3, 744], [4, 1340], [5, 1688], [6, 1936]],
+    "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/gBL7dppkk6VQ",
+    "estimated_gift_value_idr": null,
+    "gift_rate_idr": null,
+    "gift_value_basis": null,
+    "ended_at": "2027-01-02T13:44:40.407Z",
+    "duration_minutes": 6,
+    "last_viewers": 2044,
+    "unique_gifters": 0,
+    "source_id": "idn:270102203819"
+  },
+  {
     "id": "idn:alveeria-4012",
     "platform": "idn",
     "member": {
