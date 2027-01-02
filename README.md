@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 19.11 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 19.16 WIB.
 
 ## Interval pembaruan
 
@@ -46,11 +46,11 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Bella | IDN Live | Hay | 2 Jan 2027, 17.56 | 6.785 |
-| Eli | IDN Live | Ngang ngong | 2 Jan 2027, 17.31 | 6.608 |
-| Ralyne | IDN Live | HAIII | 2 Jan 2027, 18.56 | 2.056 |
-| Fera | SHOWROOM |  | 2 Jan 2027, 18.59 | 983 |
-| Maira | IDN Live | Kangen maira?, join aja | 2 Jan 2027, 19.02 | 1.016 |
+| Bella | IDN Live | Hay | 2 Jan 2027, 17.56 | 7.135 |
+| Eli | IDN Live | Ngang ngong | 2 Jan 2027, 17.31 | 6.964 |
+| Ralyne | IDN Live | HAIII | 2 Jan 2027, 18.56 | 2.499 |
+| Fera | SHOWROOM |  | 2 Jan 2027, 18.59 | 1.233 |
+| Maira | IDN Live | Kangen maira?, join aja | 2 Jan 2027, 19.02 | 1.483 |
 
 ## Live terakhir — Jan 2027
 
