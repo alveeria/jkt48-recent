@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 22.12 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 22.17 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 13.082 |
-| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 9.898 |
-| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 12.248 |
-| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 7.368 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 21.32 | 6.334 |
-| Anindya | IDN Live | yobro | 2 Jan 2027, 21.42 | 3.674 |
+| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 13.795 |
+| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 10.737 |
+| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 13.023 |
+| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 7.945 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 21.32 | 7.057 |
+| Anindya | IDN Live | yobro | 2 Jan 2027, 21.42 | 4.195 |
 
 ## Live terakhir — Jan 2027
 
