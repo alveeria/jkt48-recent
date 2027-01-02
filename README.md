@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 21.46 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 21.51 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,13 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 10.192 |
-| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 7.338 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 20.49 | 10.280 |
-| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 8.587 |
-| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 4.826 |
-| Gracie | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 21.32 | 2.490 |
-| Anindya | IDN Live | yobro | 2 Jan 2027, 21.42 | 600 |
+| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 10.933 |
+| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 7.893 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 20.49 | 11.197 |
+| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 9.408 |
+| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 5.320 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 21.32 | 3.300 |
+| Anindya | IDN Live | yobro | 2 Jan 2027, 21.42 | 1.258 |
 
 ## Live terakhir — Jan 2027
 
