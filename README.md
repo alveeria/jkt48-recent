@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 20.29 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 20.34 WIB.
 
 ## Interval pembaruan
 
@@ -46,10 +46,9 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Ralyne | IDN Live | HAIII | 2 Jan 2027, 18.56 | 8.827 |
-| Lulu | IDN Live | hi | 2 Jan 2027, 19.47 | 5.511 |
-| Jazzy | IDN Live | ini jeji | 2 Jan 2027, 20.00 | 5.164 |
-| Oniel | IDN Live | 😁 | 2 Jan 2027, 20.01 | 7.419 |
+| Lulu | IDN Live | hi | 2 Jan 2027, 19.47 | 6.747 |
+| Jazzy | IDN Live | ini jeji | 2 Jan 2027, 20.00 | 6.082 |
+| Oniel | IDN Live | 😁 | 2 Jan 2027, 20.01 | 9.696 |
 
 ## Live terakhir — Jan 2027
 
@@ -57,6 +56,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 |---|---|---|---|---|---|---|---|---|---|
 | Maira | IDN Live | Kangen maira?, join aja | 2 Jan 2027, 19.02 | 65m | 6.096 | 0 | — | — | 0 |
 | Fera | SHOWROOM |  | 2 Jan 2027, 18.59 | 66m | 3.272 | 933 | 13.108 | 312 | 1.235 |
+| Ralyne | IDN Live | HAIII | 2 Jan 2027, 18.56 | 95m | 8.953 | 0 | — | — | 0 |
 | Bella | IDN Live | Hay | 2 Jan 2027, 17.56 | 126m | 10.414 | 0 | — | — | 0 |
 | Eli | IDN Live | Ngang ngong | 2 Jan 2027, 17.31 | 155m | 10.646 | 0 | — | — | 0 |
 | Kathrina | IDN Live | jajan | 2 Jan 2027, 15.47 | 43m | 9.927 | 0 | — | — | 0 |
