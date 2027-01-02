@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:55:46.632Z",
+  "updated_at": "2027-01-02T12:00:58.588Z",
   "lives": [
     {
       "id": "idn:hay-270102175645",
@@ -13,16 +13,16 @@
       "url": "https://www.idn.app/jkt48_bella/live/hay-270102175645",
       "image": "https://cdn.idn.app/livestream/b3260763fc02d7dd6799ec868252b780.webp",
       "started_at": "2027-01-02T10:56:57.000Z",
-      "viewers": 4941,
-      "last_seen_at": "2027-01-02T11:55:45.538Z",
-      "peak_viewers": 4941,
+      "viewers": 5711,
+      "last_seen_at": "2027-01-02T12:00:57.315Z",
+      "peak_viewers": 5711,
       "gifts": 0,
       "gift_points": 0,
       "stars": 0,
       "comments": 0,
       "gift_breakdown": {},
       "top_gifters": [],
-      "viewer_series": [[23, 2227], [24, 2321], [25, 2402], [26, 2486], [27, 2548], [28, 2619], [29, 2737], [30, 2802], [31, 2903], [32, 2975], [33, 3042], [34, 3124], [35, 3197], [36, 3275], [37, 3347], [38, 3403], [39, 3468], [40, 3532], [41, 3612], [42, 3675], [43, 3739], [44, 3808], [45, 3885], [46, 3949], [47, 4003], [48, 4030], [49, 4098], [50, 4159], [51, 4291], [52, 4424], [53, 4510], [54, 4589], [55, 4652], [56, 4724], [57, 4796], [58, 4854], [59, 4941]],
+      "viewer_series": [[23, 2227], [24, 2321], [25, 2402], [26, 2486], [27, 2548], [28, 2619], [29, 2737], [30, 2802], [31, 2903], [32, 2975], [33, 3042], [34, 3124], [35, 3197], [36, 3275], [37, 3347], [38, 3403], [39, 3468], [40, 3532], [41, 3612], [42, 3675], [43, 3739], [44, 3808], [45, 3885], [46, 3949], [47, 4003], [48, 4030], [49, 4098], [50, 4159], [51, 4291], [52, 4424], [53, 4510], [54, 4589], [55, 4652], [56, 4724], [57, 4796], [58, 4854], [59, 4941], [60, 5047], [61, 5133], [62, 5367], [63, 5548], [64, 5711]],
       "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/z9BVDVnpFbGq",
       "estimated_gift_value_idr": null,
       "gift_rate_idr": null,
@@ -40,20 +40,135 @@
       "url": "https://www.idn.app/jkt48_eli/live/ngang-ngong-270102173102",
       "image": "https://cdn.idn.app/livestream/f78a3dae54e75ea07a0d8c51f76100ca.webp",
       "started_at": "2027-01-02T10:31:07.000Z",
-      "viewers": 5186,
-      "last_seen_at": "2027-01-02T11:55:45.538Z",
-      "peak_viewers": 5186,
+      "viewers": 5729,
+      "last_seen_at": "2027-01-02T12:00:57.315Z",
+      "peak_viewers": 5729,
       "gifts": 0,
       "gift_points": 0,
       "stars": 0,
       "comments": 0,
       "gift_breakdown": {},
       "top_gifters": [],
-      "viewer_series": [[49, 3423], [50, 3480], [51, 3533], [52, 3572], [53, 3614], [54, 3674], [55, 3759], [56, 3831], [57, 3883], [58, 3939], [59, 3980], [60, 4025], [61, 4089], [62, 4109], [63, 4166], [64, 4217], [65, 4264], [66, 4303], [67, 4371], [68, 4419], [69, 4463], [70, 4509], [71, 4554], [72, 4610], [73, 4651], [74, 4710], [75, 4760], [76, 4796], [77, 4854], [78, 4896], [79, 4944], [80, 4968], [81, 5006], [82, 5046], [83, 5090], [84, 5120], [85, 5186]],
+      "viewer_series": [[49, 3423], [50, 3480], [51, 3533], [52, 3572], [53, 3614], [54, 3674], [55, 3759], [56, 3831], [57, 3883], [58, 3939], [59, 3980], [60, 4025], [61, 4089], [62, 4109], [63, 4166], [64, 4217], [65, 4264], [66, 4303], [67, 4371], [68, 4419], [69, 4463], [70, 4509], [71, 4554], [72, 4610], [73, 4651], [74, 4710], [75, 4760], [76, 4796], [77, 4854], [78, 4896], [79, 4944], [80, 4968], [81, 5006], [82, 5046], [83, 5090], [84, 5120], [85, 5186], [86, 5249], [87, 5307], [88, 5514], [89, 5643], [90, 5729]],
       "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/C93cx9bobpGd",
       "estimated_gift_value_idr": null,
       "gift_rate_idr": null,
       "gift_value_basis": null
+    },
+    {
+      "id": "idn:haiii-270102185605",
+      "platform": "idn",
+      "member": {
+        "name": "Ralyne",
+        "username": "jkt48_ralyne",
+        "avatar": "https://cdn.idn.media/idnaccount/avatar/500/4a911f3ce532f8b58de31d544fde50f9.webp?v=1779088304"
+      },
+      "title": "HAIII",
+      "url": "https://www.idn.app/jkt48_ralyne/live/haiii-270102185605",
+      "image": "https://cdn.idn.app/livestream/6c55b0ff91376110d3fc7fe3ec2a71b3.webp",
+      "started_at": "2027-01-02T11:56:10.000Z",
+      "viewers": 755,
+      "last_seen_at": "2027-01-02T12:00:57.315Z",
+      "peak_viewers": 755,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 0,
+      "gift_breakdown": {},
+      "top_gifters": [],
+      "viewer_series": [[0, 0], [1, 22], [2, 111], [3, 385], [4, 561], [5, 755]],
+      "chat_room": "arn:aws:ivschat:us-east-1:050891932989:room/IkkRMUVBqeCM",
+      "estimated_gift_value_idr": null,
+      "gift_rate_idr": null,
+      "gift_value_basis": null
+    },
+    {
+      "id": "showroom:572589:1798891163",
+      "platform": "showroom",
+      "room_id": 572589,
+      "member": {
+        "name": "Fera",
+        "username": "JKT48_Fera",
+        "avatar": null
+      },
+      "title": "",
+      "url": "https://www.showroom-live.com/r/JKT48_Fera",
+      "image": "https://static.showroom-live.com/image/room/cover/7ccc802416ec9c4316cdd507369a5478dad05a5aac7a365099c85b6aba732d17_s.jpeg?v=1798891163",
+      "started_at": "2027-01-02T11:59:23.000Z",
+      "viewers": 71,
+      "last_seen_at": "2027-01-02T12:00:57.315Z",
+      "peak_viewers": 71,
+      "gifts": 0,
+      "gift_points": 0,
+      "stars": 0,
+      "comments": 43,
+      "gift_breakdown": {},
+      "top_gifters": [
+        {
+          "rank": 1,
+          "name": "dagdigdugdeerr",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1147862.png?v=110"
+        },
+        {
+          "rank": 2,
+          "name": "Marsha",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1038669.png?v=110"
+        },
+        {
+          "rank": 3,
+          "name": "ARDIAN SUKANYA SONA",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/5.png?v=110"
+        },
+        {
+          "rank": 4,
+          "name": "Dhika | ディカ🥭",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1126534.png?v=110"
+        },
+        {
+          "rank": 5,
+          "name": "hideakie",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/5.png?v=110"
+        },
+        {
+          "rank": 6,
+          "name": "Dhika🥭",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1126534.png?v=110"
+        },
+        {
+          "rank": 7,
+          "name": "Rangga Fatih",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1069028.png?v=110"
+        },
+        {
+          "rank": 8,
+          "name": "Gladys",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/25.png?v=110"
+        },
+        {
+          "rank": 9,
+          "name": "Irfan",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1045981.png?v=110"
+        },
+        {
+          "rank": 10,
+          "name": "KakBoo",
+          "points": null,
+          "avatar": "https://static.showroom-live.com/image/avatar/1050812.png?v=110"
+        }
+      ],
+      "viewer_series": [[1, 0], [2, 71]],
+      "estimated_gift_value_idr": 0,
+      "gift_rate_idr": 114.26,
+      "gift_value_basis": "paid_points"
     }
   ]
 }
