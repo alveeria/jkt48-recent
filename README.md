@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 16.31 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 18.24 WIB.
 
 ## Interval pembaruan
 
@@ -46,13 +46,15 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Marsha | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 15.47 | 11.307 |
-| Kathrina | IDN Live | jajan | 2 Jan 2027, 15.47 | 9.927 |
+| Bella | IDN Live | Hay | 2 Jan 2027, 17.56 | 2.619 |
+| Eli | IDN Live | Ngang ngong | 2 Jan 2027, 17.31 | 3.674 |
 
 ## Live terakhir — Jan 2027
 
 | Member | Platform | Caption | Mulai (WIB) | Durasi | Penonton puncak | Gift | Gold / Poin | Star | Komentar |
 |---|---|---|---|---|---|---|---|---|---|
+| Kathrina | IDN Live | jajan | 2 Jan 2027, 15.47 | 43m | 9.927 | 0 | — | — | 0 |
+| Marsha | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 15.47 | 43m | 11.307 | 0 | — | — | 0 |
 | Anindya | IDN Live | hlo | 1 Jan 2027, 23.13 | 38m | 3.745 | 0 | — | — | 0 |
 | Trisha | IDN Live | haai | 1 Jan 2027, 22.53 | 127m | 14.292 | 0 | — | — | 0 |
 | Jazzy | IDN Live | ini jeji | 1 Jan 2027, 22.02 | 63m | 6.579 | 0 | — | — | 0 |
