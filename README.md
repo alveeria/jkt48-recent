@@ -1,7 +1,7 @@
 # jkt48-recent
 
 [AUTO] Riwayat live member JKT48 di **IDN Live** dan **SHOWROOM**, dipantau oleh program di GitHub Actions dengan jeda 30 detik setelah tiap siklus polling.
-Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 21.31 WIB.
+Data publik, bebas dipakai. Terakhir diperbarui: 2 Jan 2027, 21.36 WIB.
 
 ## Interval pembaruan
 
@@ -46,12 +46,12 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 
 | Member | Platform | Caption | Mulai (WIB) | Penonton |
 |---|---|---|---|---|
-| Jazzy | IDN Live | ini jeji | 2 Jan 2027, 20.00 | 13.539 |
-| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 8.046 |
-| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 5.412 |
-| Indah | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 20.49 | 8.108 |
-| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 5.955 |
-| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 2.988 |
+| Levi | IDN Live | hai | 2 Jan 2027, 20.39 | 8.785 |
+| Sona | IDN Live | ak di paris | 2 Jan 2027, 20.44 | 6.090 |
+| Indah | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 20.49 | 8.927 |
+| Greesel | IDN Live | helow | 2 Jan 2027, 20.59 | 6.894 |
+| Maxine | IDN Live | baru | 2 Jan 2027, 21.03 | 3.602 |
+| Gracie | IDN Live | Ayo ngobrol bareng! | 2 Jan 2027, 21.32 | 670 |
 
 ## Live terakhir — Jan 2027
 
@@ -60,6 +60,7 @@ Jika statistik tersedia, `estimated_gift_value_idr` berisi estimasi nilai gift d
 | Oniel | IDN Live | 😁 | 2 Jan 2027, 20.38 | 6m | 2.044 | 0 | — | — | 0 |
 | Oniel | IDN Live | 😁 | 2 Jan 2027, 20.01 | 32m | 9.696 | 0 | — | — | 0 |
 | Oniel | IDN Live | 😁 | 2 Jan 2027, 20.01 | 37m | 10.697 | 0 | — | — | 0 |
+| Jazzy | IDN Live | ini jeji | 2 Jan 2027, 20.00 | 91m | 13.590 | 0 | — | — | 0 |
 | Lulu | IDN Live | hi | 2 Jan 2027, 19.47 | 90m | 12.002 | 0 | — | — | 0 |
 | Maira | IDN Live | Kangen maira?, join aja | 2 Jan 2027, 19.02 | 65m | 6.096 | 0 | — | — | 0 |
 | Fera | SHOWROOM |  | 2 Jan 2027, 18.59 | 66m | 3.272 | 933 | 13.108 | 312 | 1.235 |
